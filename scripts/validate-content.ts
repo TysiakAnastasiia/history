@@ -15,6 +15,7 @@ import {
   quotesFile,
   theoryFile,
   topicsFile,
+  trapsFile,
   type TopicPack,
 } from '../src/lib/schema.ts'
 import { SUBJECTS } from '../src/lib/subjects.ts'
@@ -67,6 +68,7 @@ for (const subject of SUBJECTS) {
       theory: load(`${d.name}/theory.json`, theoryFile, []),
       questions: load(`${d.name}/questions.json`, questionsFile, []),
       maps: load(`${d.name}/maps.json`, mapsFile, []),
+      traps: load(`${d.name}/traps.json`, trapsFile, []),
       quotes: load(`${d.name}/quotes.json`, quotesFile, []),
       journey: load(`${d.name}/journey.json`, journeyFile, null),
     }))

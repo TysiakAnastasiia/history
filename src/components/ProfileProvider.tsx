@@ -1,6 +1,8 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { ProfileContext } from '../lib/profile'
 import { applyAnswers } from '../lib/progress'
+import { subjectOf, topicOf } from '../lib/subjects'
+import { creditXp, withSubjectXp } from '../lib/xp'
 import { Loading } from './Loading'
 import { DEFAULT_PROFILE, localStore, type Profile, type Store } from '../lib/storage'
 
@@ -17,7 +19,7 @@ export function ProfileProvider({
 
   useEffect(() => {
     store.load().then((p) => {
-      setProfile(p)
+      setProfile(withSubjectXp(p))
       setLoaded(true)
     })
   }, [store])
@@ -52,18 +54,24 @@ export function ProfileProvider({
     html.classList.toggle('big-text', profile.bigText)
   }, [profile.theme, profile.bigText])
 
-  const update = useCallback((f: (p: Profile) => Profile) => setProfile(f), [])
+  const update = useCallback(
+    (f: (p: Profile) => Profile) => setProfile((p) => creditXp(p, f(p))),
+    [],
+  )
 
   const answer = useCallback(
     (questionId: string, game: string, correct: boolean) => {
       const s = correct ? streak + 1 : 0
       const xp = correct ? 10 + Math.min(s - 1, 5) * 2 : 0
       setStreak(s)
-      setProfile((p) => ({
-        ...applyAnswers(p, [{ id: questionId, ok: correct }]),
-        xp: p.xp + xp,
-        bestStreak: Math.max(p.bestStreak, s),
-      }))
+      setProfile((p) => {
+        const next = {
+          ...applyAnswers(p, [{ id: questionId, ok: correct }]),
+          xp: p.xp + xp,
+          bestStreak: Math.max(p.bestStreak, s),
+        }
+        return creditXp(p, next, subjectOf(topicOf(questionId)).id)
+      })
       void store.attempt(questionId, game, correct)
       return xp
     },

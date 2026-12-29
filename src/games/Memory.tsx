@@ -4,8 +4,10 @@ import { MathText } from '../components/MathText'
 import { Mascot } from '../components/Mascot'
 import { BackBar, Button, Card, LinkButton, Screen, Title } from '../components/ui'
 import { loadAll } from '../content'
+import { recordKey } from '../lib/games'
 import { useProfile } from '../lib/profile'
 import type { Fact, FormulaCard } from '../lib/schema'
+import type { SubjectId } from '../lib/subjects'
 import { playResult } from '../lib/sound'
 import { shuffle } from '../lib/util'
 import { eventsWithDistinctYears, noYears } from './facts'
@@ -44,22 +46,29 @@ const pickFormulas = (cards: FormulaCard[]): CardData[] =>
       ]),
   )
 
-/** Тексти й рекорд для двох варіантів гри */
-const MODES = {
-  dates: {
-    record: 'memory',
+/** Тексти гри: у якого предмета які пари */
+const TEXT: Record<SubjectId, { name: string; memorize: string; play: string }> = {
+  'hist-ua': {
     name: 'Картки на пам’ять',
     memorize: 'Запам’ятай, яка дата до якої події. Потім картки перевернуться.',
     play: 'Відкривай по дві картки: дату й подію.',
   },
-  formulas: {
-    record: 'memory-math',
+  math: {
+    name: 'Пари формул',
+    memorize: 'Запам’ятай, яка формула до якої назви. Потім картки перевернуться.',
+    play: 'Відкривай по дві картки: формулу й назву.',
+  },
+  ukr: {
+    name: 'Пари правил',
+    memorize: 'Запам’ятай, який приклад до якого правила. Потім картки перевернуться.',
+    play: 'Відкривай по дві картки: правило й приклад.',
+  },
+  phys: {
     name: 'Пари формул',
     memorize: 'Запам’ятай, яка формула до якої назви. Потім картки перевернуться.',
     play: 'Відкривай по дві картки: формулу й назву.',
   },
 }
-type Mode = keyof typeof MODES
 
 type Phase = 'memorize' | 'play' | 'done'
 
@@ -77,7 +86,7 @@ export function Memory() {
   return (
     <MemoryRound
       key={round}
-      mode="dates"
+      subject="hist-ua"
       pick={() => pickPairs(facts)}
       onRestart={() => setRound((r) => r + 1)}
     />
@@ -85,12 +94,13 @@ export function Memory() {
 }
 
 export function MemoryFormulas() {
-  const cards = use(loadAll('math')).flatMap((p) => p.theory.flatMap((s) => s.cards ?? []))
+  const { subject } = useProfile().profile
+  const cards = use(loadAll(subject)).flatMap((p) => p.theory.flatMap((s) => s.cards ?? []))
   const [round, setRound] = useState(0)
   return (
     <MemoryRound
       key={round}
-      mode="formulas"
+      subject={subject}
       pick={() => pickFormulas(cards)}
       onRestart={() => setRound((r) => r + 1)}
     />
@@ -98,16 +108,16 @@ export function MemoryFormulas() {
 }
 
 function MemoryRound({
-  mode,
+  subject,
   pick,
   onRestart,
 }: {
-  mode: Mode
+  subject: SubjectId
   pick: () => CardData[]
   onRestart: () => void
 }) {
-  const text = MODES[mode]
-  const RECORD = text.record
+  const text = TEXT[subject]
+  const RECORD = recordKey('memory', subject)
   const { profile, update } = useProfile()
   const [cards] = useState(pick)
   const [phase, setPhase] = useState<Phase>('memorize')

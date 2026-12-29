@@ -185,6 +185,12 @@ export function achievements(p: Profile, learned: number, activeSubjects: number
     have: Math.min(have, goal),
     goal,
   })
+  const records = (start: string) =>
+    Object.entries(p.gameRecords)
+      .filter(([k]) => k.startsWith(start))
+      .map(([, v]) => v)
+  const bosses = Object.keys(p.gameRecords).filter((k) => /^journey:\d+:boss$/.test(k)).length
+  const bestOf = (game: string, base = 0) => Math.max(base, ...records(`${game}-`))
   return [
     a('🐣', 'Перший крок', 'Дати першу відповідь', p.answered, 1),
     a('💯', 'Сотня', '100 відповідей', p.answered, 100),
@@ -197,13 +203,13 @@ export function achievements(p: Profile, learned: number, activeSubjects: number
     a('📗', 'Перша тема', 'Вивчити тему повністю', learned, 1),
     a('📚', 'Полиця знань', 'Вивчити 10 тем', learned, 10),
     a('🧭', 'Багатоборець', 'Розв’язувати питання з двох предметів', activeSubjects, 2),
-    a('⚡', 'Блискавка', '20 правильних у бліці', p.blitz, 20),
+    a('⚡', 'Блискавка', '20 правильних у бліці', bestOf('blitz', p.blitz), 20),
     a('🎓', 'Генеральна репетиція', '40 балів на пробному НМТ з історії', p.examBest, 40),
     a(
       '🧠',
       'Пам’ять слона',
-      'Знайти всі пари формул без помилок',
-      p.gameRecords['memory-math'] === 0 ? 1 : 0,
+      'Знайти всі пари формул чи правил без помилок',
+      records('memory-').some((v) => v === 0) ? 1 : 0,
       1,
     ),
     a(
@@ -213,6 +219,8 @@ export function achievements(p: Profile, learned: number, activeSubjects: number
       p.answered >= 50 && p.mistakes.length === 0 ? 1 : 0,
       1,
     ),
+    a('🔎', 'Пильне око', 'Знайти 8 помилок із 8', bestOf('traps'), 8),
+    a('🐉', 'Переможець босів', 'Здолати трьох босів у подорожах', bosses, 3),
     a('💎', 'Колекціонер', 'Зберегти 5 цікавих фактів', p.favorites.length, 5),
   ]
 }

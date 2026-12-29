@@ -11,6 +11,7 @@ import {
   quotesFile,
   theoryFile,
   topicsFile,
+  trapsFile,
   type MapLayer,
   type Media,
   type Question,
@@ -27,12 +28,19 @@ import {
 import mediaJson from '../content/hist-ua/media.json'
 import histTopics from '../content/hist-ua/topics.json'
 import mathTopics from '../content/math/topics.json'
+import physTopics from '../content/phys/topics.json'
+import ukrTopics from '../content/ukr/topics.json'
 import contentIndex from './generated/content-index.json'
 
 export { localNumber, sectionKey, subjectOf, topicOf }
 
 /** Усі теми програми з наскрізними номерами: історія 1–32, математика 101–125 */
-const TOPIC_FILES: Partial<Record<SubjectId, unknown>> = { 'hist-ua': histTopics, math: mathTopics }
+const TOPIC_FILES: Partial<Record<SubjectId, unknown>> = {
+  'hist-ua': histTopics,
+  math: mathTopics,
+  ukr: ukrTopics,
+  phys: physTopics,
+}
 const TOPICS = SUBJECTS.flatMap((s) =>
   topicsFile.parse(TOPIC_FILES[s.id] ?? []).map((t) => ({ ...t, n: s.base + t.n })),
 )
@@ -92,6 +100,7 @@ const lazy: Record<string, Loader> = import.meta.glob(
     '../content/*/topic-*/questions.json',
     '../content/*/topic-*/maps.json',
     '../content/*/topic-*/quotes.json',
+    '../content/*/topic-*/traps.json',
     '../content/*/topic-*/journey.json',
   ],
   { import: 'default' },
@@ -116,8 +125,9 @@ export function loadPack(n: number): Promise<TopicPack> {
       fileOf(n, 'questions'),
       fileOf(n, 'maps'),
       fileOf(n, 'quotes'),
+      fileOf(n, 'traps'),
       lazy[pathOf(n, 'journey')]?.() ?? Promise.resolve(null),
-    ]).then(([facts, theory, questions, maps, quotes, journey]) => {
+    ]).then(([facts, theory, questions, maps, quotes, traps, journey]) => {
       const pack: TopicPack = {
         topic: n,
         facts: factsFile.parse(facts),
@@ -126,6 +136,7 @@ export function loadPack(n: number): Promise<TopicPack> {
         questions: questionsFile.parse(questions).map((q) => ({ ...q, topic: n })),
         maps: mapsFile.parse(maps),
         quotes: quotesFile.parse(quotes),
+        traps: trapsFile.parse(traps),
         journey: journeyFile.parse(journey),
       }
       for (const q of pack.questions) BY_ID[q.id] = q

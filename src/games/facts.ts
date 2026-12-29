@@ -27,3 +27,8 @@ export const personName = (title: string) =>
     .replace(/^(Митрополит|Іконописець|Літописець|Князь|Княгиня)\s+/i, '')
     .replace(/\s*\([^)]*\)/g, '')
     .trim()
+
+/** Один термін чи діяч може бути в кількох темах — у грі лишаємо одного */
+export const uniqueByTitle = (facts: Fact[]) => [
+  ...new Map(facts.map((f) => [f.title.toLowerCase(), f])).values(),
+]

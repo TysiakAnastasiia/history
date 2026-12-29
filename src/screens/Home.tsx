@@ -5,7 +5,7 @@ import { MathText } from '../components/MathText'
 import { RankBar } from '../components/RankBar'
 import { Aside, LinkButton, Screen, SectionTitle, Title } from '../components/ui'
 import { factOfDay, hasTopic, readyTopics, subjectOf, topicOf } from '../content'
-import { gamesCount } from '../lib/games'
+import { gamesCount, JOURNEY } from '../lib/games'
 import { examPlan } from '../lib/plan'
 import { useProfile } from '../lib/profile'
 import { dayKey, dayStreak } from '../lib/progress'
@@ -82,7 +82,7 @@ export function Home() {
       )}
       <LinkButton to="/mix">
         <Icon name="shuffle" />
-        {history ? 'Мікс з усіх тем' : 'Мікс задач'}
+        {history ? 'Мікс з усіх тем' : 'Мікс із готових тем'}
         <Aside>{topicsWord(readyTopics(subject.id).length)}</Aside>
       </LinkButton>
       <LinkButton to="/blitz">
@@ -109,12 +109,10 @@ export function Home() {
       )}
 
       <SectionTitle>Ігри</SectionTitle>
-      {history && (
-        <LinkButton to="/games/journey">
-          <Icon name="map" /> Подорож епохами
-          <Aside>шлях і боси епох</Aside>
-        </LinkButton>
-      )}
+      <LinkButton to="/games/journey">
+        <Icon name="map" /> {JOURNEY[subject.id].name}
+        <Aside>{history ? 'шлях і боси епох' : 'артефакти й боси'}</Aside>
+      </LinkButton>
       <LinkButton to="/games">
         <Icon name="games" /> Усі ігри
         <Aside>{gamesCount(subject.id)}</Aside>

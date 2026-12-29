@@ -1,0 +1,725 @@
+[
+  {
+    "id": "math.t06.q001",
+    "type": "single",
+    "topic": 6,
+    "section": "s1",
+    "status": "draft",
+    "prompt": "Вирази кут $135^\\circ$ у радіанах.",
+    "short": "$\\frac{3\\pi}{4}$.",
+    "why": "$\\frac{135}{180}\\pi=\\frac{3\\pi}{4}$.",
+    "mnemonic": "$45^\\circ$ — це $\\frac{\\pi}{4}$, а $135^\\circ$ — три таких кути.",
+    "quick": true,
+    "options": [
+      {
+        "text": "$\\dfrac{2\\pi}{3}$",
+        "note": "Це $120^\\circ$."
+      },
+      {
+        "text": "$\\dfrac{3\\pi}{4}$"
+      },
+      {
+        "text": "$\\dfrac{4\\pi}{3}$",
+        "note": "Дріб перевернули: це $240^\\circ$."
+      },
+      {
+        "text": "$\\dfrac{5\\pi}{6}$",
+        "note": "Це $150^\\circ$."
+      },
+      {
+        "text": "$\\dfrac{3\\pi}{2}$",
+        "note": "Це $270^\\circ$: поділили 135 на 90 замість 180."
+      }
+    ],
+    "answer": 1
+  },
+  {
+    "id": "math.t06.q002",
+    "type": "number",
+    "topic": 6,
+    "section": "s1",
+    "status": "draft",
+    "prompt": "Вирази кут $\\dfrac{7\\pi}{6}$ у градусах.",
+    "short": "$210^\\circ$.",
+    "why": "Замість $\\pi$ підставляємо $180^\\circ$.",
+    "mnemonic": "Спершу поділи 180 на знаменник, потім помнож на чисельник.",
+    "steps": ["$\\frac{7\\cdot 180^\\circ}{6}=7\\cdot 30^\\circ=210^\\circ$"],
+    "answer": 210,
+    "unit": "°"
+  },
+  {
+    "id": "math.t06.q003",
+    "type": "single",
+    "topic": 6,
+    "section": "s1",
+    "status": "draft",
+    "prompt": "У якій координатній чверті лежить кут 4 радіани?",
+    "short": "III.",
+    "why": "$\\pi\\approx 3{,}14<4<4{,}71\\approx\\frac{3\\pi}{2}$, отже, це третя чверть.",
+    "mnemonic": "Один радіан — трохи більше за $57^\\circ$. Чотири — приблизно $229^\\circ$.",
+    "quick": true,
+    "options": [
+      {
+        "text": "I",
+        "note": "4 радіани сприйняли як 4 градуси."
+      },
+      {
+        "text": "II",
+        "note": "II чверть закінчується на $\\pi\\approx 3{,}14$, а 4 — більше."
+      },
+      {
+        "text": "III"
+      },
+      {
+        "text": "IV",
+        "note": "IV чверть починається з $\\frac{3\\pi}{2}\\approx 4{,}71$, а 4 — менше."
+      },
+      {
+        "text": "на межі чвертей",
+        "note": "Межі чвертей кратні $\\frac{\\pi}{2}$, а 4 — ні."
+      }
+    ],
+    "answer": 2
+  },
+  {
+    "id": "math.t06.q004",
+    "type": "single",
+    "topic": 6,
+    "section": "s1",
+    "status": "draft",
+    "prompt": "Значення якого виразу додатне?",
+    "short": "$\\tg 200^\\circ$.",
+    "why": "Кут у III чверті: синус і косинус обидва від’ємні, а їхня частка додатна.",
+    "mnemonic": "Синус — це висота, косинус — «праворуч чи ліворуч». Тангенс додатний у I і III чвертях.",
+    "quick": true,
+    "options": [
+      {
+        "text": "$\\tg 200^\\circ$"
+      },
+      {
+        "text": "$\\sin 200^\\circ$",
+        "note": "III чверть лежить під віссю абсцис, тому синус від’ємний."
+      },
+      {
+        "text": "$\\cos 100^\\circ$",
+        "note": "II чверть лежить ліворуч від осі ординат, тому косинус від’ємний."
+      },
+      {
+        "text": "$\\ctg 300^\\circ$",
+        "note": "У IV чверті синус і косинус різних знаків, тому котангенс від’ємний."
+      },
+      {
+        "text": "$\\cos 200^\\circ$",
+        "note": "III чверть лежить ліворуч від осі ординат, тому косинус від’ємний."
+      }
+    ],
+    "answer": 0
+  },
+  {
+    "id": "math.t06.q005",
+    "type": "single",
+    "topic": 6,
+    "section": "s1",
+    "status": "draft",
+    "prompt": "Обчисли $\\sin 150^\\circ$.",
+    "short": "$\\frac{1}{2}$.",
+    "why": "$\\sin 150^\\circ=\\sin(180^\\circ-150^\\circ)=\\sin 30^\\circ=\\frac{1}{2}$.",
+    "mnemonic": "Синуси кутів, що в сумі дають $180^\\circ$, однакові.",
+    "quick": true,
+    "options": [
+      {
+        "text": "$-\\dfrac{1}{2}$",
+        "note": "У II чверті синус додатний: точка над віссю абсцис."
+      },
+      {
+        "text": "$\\dfrac{\\sqrt{3}}{2}$",
+        "note": "Це $\\sin 60^\\circ$ або $\\sin 120^\\circ$."
+      },
+      {
+        "text": "$-\\dfrac{\\sqrt{3}}{2}$",
+        "note": "Це $\\cos 150^\\circ$."
+      },
+      {
+        "text": "$\\dfrac{1}{2}$"
+      },
+      {
+        "text": "$1$",
+        "note": "Це $\\sin 90^\\circ$."
+      }
+    ],
+    "answer": 3
+  },
+  {
+    "id": "math.t06.q006",
+    "type": "single",
+    "topic": 6,
+    "section": "s1",
+    "status": "draft",
+    "prompt": "Обчисли $\\cos\\dfrac{13\\pi}{6}$.",
+    "short": "$\\frac{\\sqrt{3}}{2}$.",
+    "why": "$\\frac{13\\pi}{6}=2\\pi+\\frac{\\pi}{6}$, а повний оберт нічого не змінює: $\\cos\\frac{\\pi}{6}=\\frac{\\sqrt{3}}{2}$.",
+    "mnemonic": "Викидай повні оберти: віднімай $2\\pi$, тобто тут $\\frac{12\\pi}{6}$.",
+    "quick": true,
+    "options": [
+      {
+        "text": "$-\\dfrac{\\sqrt{3}}{2}$",
+        "note": "Повний оберт знака не змінює. Мінус з’явився б після зсуву на $\\pi$."
+      },
+      {
+        "text": "$\\dfrac{\\sqrt{3}}{2}$"
+      },
+      {
+        "text": "$\\dfrac{1}{2}$",
+        "note": "Це $\\sin\\frac{\\pi}{6}$: синус і косинус переплутали."
+      },
+      {
+        "text": "$-\\dfrac{1}{2}$",
+        "note": "Переплутали синус із косинусом і ще й змінили знак."
+      },
+      {
+        "text": "$\\dfrac{\\sqrt{2}}{2}$",
+        "note": "Це $\\cos\\frac{\\pi}{4}$."
+      }
+    ],
+    "answer": 1
+  },
+  {
+    "id": "math.t06.q007",
+    "type": "number",
+    "topic": 6,
+    "section": "s1",
+    "status": "draft",
+    "prompt": "Обчисли $4\\sin\\dfrac{\\pi}{6}-2\\cos\\pi+\\tg\\dfrac{\\pi}{4}$.",
+    "short": "5.",
+    "why": "Підставляємо табличні значення.",
+    "mnemonic": "Кут $\\pi$ — крайня ліва точка кола, тому $\\cos\\pi=-1$. Мінус на мінус дає плюс.",
+    "steps": [
+      "$\\sin\\frac{\\pi}{6}=\\frac{1}{2}$, $\\cos\\pi=-1$, $\\tg\\frac{\\pi}{4}=1$",
+      "$4\\cdot\\frac{1}{2}-2\\cdot(-1)+1=2+2+1=5$"
+    ],
+    "answer": 5
+  },
+  {
+    "id": "math.t06.q008",
+    "type": "number",
+    "topic": 6,
+    "section": "s1",
+    "status": "draft",
+    "prompt": "Знайди найбільше значення виразу $5-3\\cos x$.",
+    "short": "8.",
+    "why": "Косинус набуває значень від $-1$ до 1.",
+    "mnemonic": "Межі такого виразу — $5\\pm 3$. Найбільше — з плюсом.",
+    "steps": ["$-1\\le\\cos x\\le 1$", "Вираз найбільший, коли $\\cos x=-1$", "$5-3\\cdot(-1)=8$"],
+    "answer": 8
+  },
+  {
+    "id": "math.t06.q009",
+    "type": "single",
+    "topic": 6,
+    "section": "s2",
+    "status": "draft",
+    "prompt": "Спрости вираз $\\sin(90^\\circ+\\alpha)$.",
+    "short": "$\\cos\\alpha$.",
+    "why": "Вертикальна вісь ($90^\\circ$) — функція змінюється. II чверть, синус додатний — плюс.",
+    "mnemonic": "«Правило коня»: кивни головою вздовж осі. Вертикальна вісь — «так, змінюється», горизонтальна — «ні, не змінюється».",
+    "quick": true,
+    "options": [
+      {
+        "text": "$\\cos\\alpha$"
+      },
+      {
+        "text": "$-\\cos\\alpha$",
+        "note": "Кут $90^\\circ+\\alpha$ — у II чверті, а там синус додатний."
+      },
+      {
+        "text": "$\\sin\\alpha$",
+        "note": "Від $90^\\circ$ синус змінюється на косинус."
+      },
+      {
+        "text": "$-\\sin\\alpha$",
+        "note": "Від $90^\\circ$ функція змінюється, а синус у II чверті додатний."
+      },
+      {
+        "text": "$1+\\sin\\alpha$",
+        "note": "Синус суми — не сума синусів, хоча $\\sin 90^\\circ=1$."
+      }
+    ],
+    "answer": 0
+  },
+  {
+    "id": "math.t06.q010",
+    "type": "single",
+    "topic": 6,
+    "section": "s2",
+    "status": "draft",
+    "prompt": "Спрости вираз $\\cos\\left(\\dfrac{3\\pi}{2}-\\alpha\\right)$.",
+    "short": "$-\\sin\\alpha$.",
+    "why": "$\\frac{3\\pi}{2}$ — вертикальна вісь, тож косинус стає синусом. Кут у III чверті, косинус там від’ємний.",
+    "mnemonic": "Два запитання: чи змінюється функція (дивись на вісь) і який знак (дивись на чверть початкової функції).",
+    "options": [
+      {
+        "text": "$\\sin\\alpha$",
+        "note": "Кут у III чверті, а там косинус від’ємний."
+      },
+      {
+        "text": "$\\cos\\alpha$",
+        "note": "Від $\\frac{3\\pi}{2}$ косинус змінюється на синус."
+      },
+      {
+        "text": "$-\\cos\\alpha$",
+        "note": "Знак правильний, але від $\\frac{3\\pi}{2}$ функція змінюється."
+      },
+      {
+        "text": "$-\\sin\\alpha$"
+      },
+      {
+        "text": "$-\\ctg\\alpha$",
+        "note": "Косинус міняється із синусом. Котангенс — пара для тангенса."
+      }
+    ],
+    "answer": 3
+  },
+  {
+    "id": "math.t06.q011",
+    "type": "single",
+    "topic": 6,
+    "section": "s2",
+    "status": "draft",
+    "prompt": "Спрости вираз $\\dfrac{\\sin(\\pi-\\alpha)}{\\cos(-\\alpha)}$.",
+    "short": "$\\tg\\alpha$.",
+    "why": "$\\sin(\\pi-\\alpha)=\\sin\\alpha$, $\\cos(-\\alpha)=\\cos\\alpha$, а їхня частка — $\\tg\\alpha$.",
+    "mnemonic": "Косинус «з’їдає» мінус, синус і тангенс виносять його наперед.",
+    "quick": true,
+    "options": [
+      {
+        "text": "$-\\tg\\alpha$",
+        "note": "Косинус парний: мінус у дужках просто зникає. А синус у II чверті додатний."
+      },
+      {
+        "text": "$\\tg\\alpha$"
+      },
+      {
+        "text": "$\\ctg\\alpha$",
+        "note": "Дріб перевернули."
+      },
+      {
+        "text": "$-\\ctg\\alpha$",
+        "note": "Функції від $\\pi$ не змінюються, і мінуса тут немає."
+      },
+      {
+        "text": "$1$",
+        "note": "Синус замінили на косинус, а від $\\pi$ функція не змінюється."
+      }
+    ],
+    "answer": 1
+  },
+  {
+    "id": "math.t06.q012",
+    "type": "number",
+    "topic": 6,
+    "section": "s2",
+    "status": "draft",
+    "prompt": "Обчисли $\\dfrac{6\\sin 50^\\circ}{\\cos 40^\\circ}$.",
+    "short": "6.",
+    "why": "Кути 50° і 40° доповнюють один одного до 90°.",
+    "mnemonic": "Нетабличні кути завжди мають скоротитися. Шукай зв’язок між ними: сума 90° або 180°, один удвічі більший.",
+    "steps": [
+      "$\\sin 50^\\circ=\\sin(90^\\circ-40^\\circ)=\\cos 40^\\circ$",
+      "$\\frac{6\\cos 40^\\circ}{\\cos 40^\\circ}=6$"
+    ],
+    "answer": 6
+  },
+  {
+    "id": "math.t06.q013",
+    "type": "matching",
+    "topic": 6,
+    "section": "s2",
+    "status": "draft",
+    "prompt": "До кожного виразу (1–3) добери його значення (А–Д).",
+    "short": "1 — Г, 2 — Б, 3 — В.",
+    "why": "$240^\\circ=180^\\circ+60^\\circ$ — III чверть: синус і косинус від’ємні, тангенс додатний.",
+    "mnemonic": "Від $180^\\circ$ функція не змінюється, лишається визначити знак.",
+    "steps": [
+      "$\\sin 240^\\circ=-\\sin 60^\\circ=-\\frac{\\sqrt{3}}{2}$",
+      "$\\cos 240^\\circ=-\\cos 60^\\circ=-\\frac{1}{2}$",
+      "$\\tg 240^\\circ=\\tg 60^\\circ=\\sqrt{3}$"
+    ],
+    "left": ["$\\sin 240^\\circ$", "$\\cos 240^\\circ$", "$\\tg 240^\\circ$"],
+    "right": [
+      "$\\dfrac{1}{2}$",
+      "$-\\dfrac{1}{2}$",
+      "$\\sqrt{3}$",
+      "$-\\dfrac{\\sqrt{3}}{2}$",
+      "$\\dfrac{\\sqrt{3}}{2}$"
+    ],
+    "answer": [3, 1, 2]
+  },
+  {
+    "id": "math.t06.q014",
+    "type": "number",
+    "topic": 6,
+    "section": "s3",
+    "status": "draft",
+    "prompt": "Відомо, що $\\sin\\alpha=0{,}8$ і $90^\\circ<\\alpha<180^\\circ$. Знайди $\\cos\\alpha$.",
+    "short": "$-0{,}6$.",
+    "why": "Основна тотожність дає модуль, чверть — знак.",
+    "mnemonic": "Трійка 3, 4, 5 дає число, а чверть — знак. Не забудь другий крок.",
+    "steps": [
+      "$\\cos^2\\alpha=1-0{,}64=0{,}36$",
+      "II чверть: косинус від’ємний",
+      "$\\cos\\alpha=-0{,}6$"
+    ],
+    "answer": -0.6
+  },
+  {
+    "id": "math.t06.q015",
+    "type": "single",
+    "topic": 6,
+    "section": "s3",
+    "status": "draft",
+    "prompt": "Відомо, що $\\cos\\alpha=\\dfrac{12}{13}$ і $270^\\circ<\\alpha<360^\\circ$. Знайди $\\tg\\alpha$.",
+    "short": "$-\\frac{5}{12}$.",
+    "why": "Спершу синус, потім тангенс.",
+    "mnemonic": "Намалюй трикутник 5, 12, 13: тангенс — 5 до 12. Залишилося поставити знак чверті.",
+    "steps": [
+      "$\\sin^2\\alpha=1-\\frac{144}{169}=\\frac{25}{169}$",
+      "IV чверть: $\\sin\\alpha=-\\frac{5}{13}$",
+      "$\\tg\\alpha=-\\frac{5}{13}:\\frac{12}{13}=-\\frac{5}{12}$"
+    ],
+    "options": [
+      {
+        "text": "$\\dfrac{5}{12}$",
+        "note": "Забули про чверть: у IV чверті тангенс від’ємний."
+      },
+      {
+        "text": "$-\\dfrac{12}{5}$",
+        "note": "Це $\\ctg\\alpha$."
+      },
+      {
+        "text": "$-\\dfrac{5}{13}$",
+        "note": "Це $\\sin\\alpha$. Його ще треба поділити на косинус."
+      },
+      {
+        "text": "$-\\dfrac{5}{12}$"
+      },
+      {
+        "text": "$\\dfrac{12}{5}$",
+        "note": "Дріб перевернули й загубили мінус."
+      }
+    ],
+    "answer": 3
+  },
+  {
+    "id": "math.t06.q016",
+    "type": "single",
+    "topic": 6,
+    "section": "s3",
+    "status": "draft",
+    "prompt": "Відомо, що $\\tg\\alpha=2$. Знайди $\\cos^2\\alpha$.",
+    "short": "$\\frac{1}{5}$.",
+    "why": "$1+\\tg^2\\alpha=\\frac{1}{\\cos^2\\alpha}$, тому $\\cos^2\\alpha=\\frac{1}{1+4}=\\frac{1}{5}$.",
+    "mnemonic": "Намалюй трикутник із катетами 2 і 1: гіпотенуза $\\sqrt{5}$, косинус $\\frac{1}{\\sqrt{5}}$.",
+    "quick": true,
+    "options": [
+      {
+        "text": "$\\dfrac{1}{3}$",
+        "note": "Додали $1+\\tg\\alpha$, а треба $1+\\tg^2\\alpha$."
+      },
+      {
+        "text": "$\\dfrac{1}{5}$"
+      },
+      {
+        "text": "$5$",
+        "note": "Це $\\frac{1}{\\cos^2\\alpha}$: забули перевернути. Косинус у квадраті не більший за 1."
+      },
+      {
+        "text": "$\\dfrac{4}{5}$",
+        "note": "Це $\\sin^2\\alpha$."
+      },
+      {
+        "text": "$\\dfrac{1}{4}$",
+        "note": "Це $\\ctg^2\\alpha$: одиницю в формулі загубили."
+      }
+    ],
+    "answer": 1
+  },
+  {
+    "id": "math.t06.q017",
+    "type": "number",
+    "topic": 6,
+    "section": "s3",
+    "status": "draft",
+    "prompt": "Відомо, що $\\tg\\alpha=3$. Знайди значення виразу $\\dfrac{2\\sin\\alpha+\\cos\\alpha}{\\sin\\alpha-\\cos\\alpha}$.",
+    "short": "3,5.",
+    "why": "Ділимо чисельник і знаменник на $\\cos\\alpha$.",
+    "mnemonic": "Лайфхак: заміни $\\sin\\alpha$ на 3, а $\\cos\\alpha$ на 1. Важливе лише їхнє відношення.",
+    "steps": [
+      "$\\frac{2\\tg\\alpha+1}{\\tg\\alpha-1}$",
+      "$\\frac{2\\cdot 3+1}{3-1}=\\frac{7}{2}=3{,}5$"
+    ],
+    "answer": 3.5
+  },
+  {
+    "id": "math.t06.q018",
+    "type": "single",
+    "topic": 6,
+    "section": "s3",
+    "status": "draft",
+    "prompt": "Спрости вираз $\\dfrac{1-\\cos^2\\alpha}{\\cos^2\\alpha}$.",
+    "short": "$\\tg^2\\alpha$.",
+    "why": "$1-\\cos^2\\alpha=\\sin^2\\alpha$, а $\\frac{\\sin^2\\alpha}{\\cos^2\\alpha}=\\tg^2\\alpha$.",
+    "mnemonic": "Бачиш одиницю поруч із квадратом синуса чи косинуса — застосовуй основну тотожність.",
+    "quick": true,
+    "options": [
+      {
+        "text": "$\\ctg^2\\alpha$",
+        "note": "Дріб перевернули."
+      },
+      {
+        "text": "$\\dfrac{1}{\\cos^2\\alpha}$",
+        "note": "Відняти $\\cos^2\\alpha$ забули: чисельник — $\\sin^2\\alpha$, а не 1."
+      },
+      {
+        "text": "$\\tg^2\\alpha$"
+      },
+      {
+        "text": "$0$",
+        "note": "Скоротили $\\cos^2\\alpha$ як множник, а це доданок: вийшло $1-1$."
+      },
+      {
+        "text": "$\\sin^2\\alpha$",
+        "note": "Це лише чисельник."
+      }
+    ],
+    "answer": 2
+  },
+  {
+    "id": "math.t06.q019",
+    "type": "matching",
+    "topic": 6,
+    "section": "s3",
+    "status": "draft",
+    "prompt": "До кожного виразу (1–3) добери тотожно рівний йому (А–Д).",
+    "short": "1 — В, 2 — А, 3 — Г.",
+    "why": "Усе виражаємо через синус і косинус.",
+    "mnemonic": "Не знаєш, із чого почати, — заміни тангенс і котангенс на дроби із синуса й косинуса.",
+    "steps": [
+      "$\\sin^2\\alpha\\cdot\\frac{1}{\\sin^2\\alpha}=1$",
+      "$\\frac{\\sin\\alpha}{\\cos\\alpha}\\cdot\\cos\\alpha=\\sin\\alpha$",
+      "$1-2\\sin^2\\alpha=\\cos 2\\alpha$"
+    ],
+    "left": [
+      "$\\sin^2\\alpha\\,(1+\\ctg^2\\alpha)$",
+      "$\\tg\\alpha\\cdot\\cos\\alpha$",
+      "$1-2\\sin^2\\alpha$"
+    ],
+    "right": ["$\\sin\\alpha$", "$\\cos\\alpha$", "$1$", "$\\cos 2\\alpha$", "$\\sin 2\\alpha$"],
+    "answer": [2, 0, 3]
+  },
+  {
+    "id": "math.t06.q020",
+    "type": "single",
+    "topic": 6,
+    "section": "s4",
+    "status": "draft",
+    "prompt": "Обчисли $2\\sin 15^\\circ\\cos 15^\\circ$.",
+    "short": "$\\frac{1}{2}$.",
+    "why": "$2\\sin\\alpha\\cos\\alpha=\\sin 2\\alpha$, тому маємо $\\sin 30^\\circ=\\frac{1}{2}$.",
+    "mnemonic": "Кути $15^\\circ$, $22{,}5^\\circ$, $75^\\circ$ просять подвоєння.",
+    "quick": true,
+    "options": [
+      {
+        "text": "$1$",
+        "note": "Так було б для $2\\sin 45^\\circ\\cos 45^\\circ$."
+      },
+      {
+        "text": "$\\dfrac{\\sqrt{3}}{2}$",
+        "note": "Це $\\cos 30^\\circ$, а формула дає синус."
+      },
+      {
+        "text": "$\\dfrac{1}{4}$",
+        "note": "Загубили двійку перед добутком."
+      },
+      {
+        "text": "$\\dfrac{1}{2}$"
+      },
+      {
+        "text": "$2$",
+        "note": "$\\sin^2 15^\\circ+\\cos^2 15^\\circ=1$, а тут добуток, а не сума квадратів."
+      }
+    ],
+    "answer": 3
+  },
+  {
+    "id": "math.t06.q021",
+    "type": "number",
+    "topic": 6,
+    "section": "s4",
+    "status": "draft",
+    "prompt": "Відомо, що $\\cos\\alpha=0{,}6$. Знайди $\\cos 2\\alpha$.",
+    "short": "$-0{,}28$.",
+    "why": "Відомий лише косинус, тому беремо формулу, де є тільки він.",
+    "mnemonic": "Три формули для $\\cos 2\\alpha$: обирай ту, у якій є саме те, що дано.",
+    "steps": ["$\\cos 2\\alpha=2\\cos^2\\alpha-1$", "$2\\cdot 0{,}36-1=-0{,}28$"],
+    "answer": -0.28
+  },
+  {
+    "id": "math.t06.q022",
+    "type": "number",
+    "topic": 6,
+    "section": "s4",
+    "status": "draft",
+    "prompt": "Відомо, що $\\sin\\alpha+\\cos\\alpha=1{,}2$. Знайди $\\sin 2\\alpha$.",
+    "short": "0,44.",
+    "why": "Підносимо рівність до квадрата.",
+    "mnemonic": "Сума в квадраті мінус 1 — і все.",
+    "steps": [
+      "$\\sin^2\\alpha+2\\sin\\alpha\\cos\\alpha+\\cos^2\\alpha=1{,}44$",
+      "$1+\\sin 2\\alpha=1{,}44$",
+      "$\\sin 2\\alpha=0{,}44$"
+    ],
+    "answer": 0.44
+  },
+  {
+    "id": "math.t06.q023",
+    "type": "single",
+    "topic": 6,
+    "section": "s4",
+    "status": "draft",
+    "prompt": "Обчисли $\\cos 50^\\circ\\cos 10^\\circ-\\sin 50^\\circ\\sin 10^\\circ$.",
+    "short": "$\\frac{1}{2}$.",
+    "why": "$\\cos\\alpha\\cos\\beta-\\sin\\alpha\\sin\\beta=\\cos(\\alpha+\\beta)$, тому маємо $\\cos 60^\\circ=\\frac{1}{2}$.",
+    "mnemonic": "Косинус «упертий»: знак у формулі протилежний до знака в дужках.",
+    "quick": true,
+    "options": [
+      {
+        "text": "$\\cos 40^\\circ$",
+        "note": "Взяли косинус різниці. Мінус між добутками — це косинус суми."
+      },
+      {
+        "text": "$\\dfrac{\\sqrt{3}}{2}$",
+        "note": "Це $\\sin 60^\\circ$, а формула дає косинус."
+      },
+      {
+        "text": "$\\dfrac{1}{2}$"
+      },
+      {
+        "text": "$-\\dfrac{1}{2}$",
+        "note": "$60^\\circ$ — I чверть, косинус додатний."
+      },
+      {
+        "text": "$1$",
+        "note": "Це не основна тотожність: кути різні, і між добутками мінус."
+      }
+    ],
+    "answer": 2
+  },
+  {
+    "id": "math.t06.q024",
+    "type": "single",
+    "topic": 6,
+    "section": "s4",
+    "status": "draft",
+    "prompt": "Обчисли $\\sin 75^\\circ$.",
+    "short": "$\\frac{\\sqrt{6}+\\sqrt{2}}{4}$.",
+    "why": "Подаємо $75^\\circ$ як суму табличних кутів.",
+    "mnemonic": "$75^\\circ=45^\\circ+30^\\circ$, $15^\\circ=45^\\circ-30^\\circ$, $105^\\circ=60^\\circ+45^\\circ$.",
+    "steps": [
+      "$\\sin(45^\\circ+30^\\circ)=\\sin 45^\\circ\\cos 30^\\circ+\\cos 45^\\circ\\sin 30^\\circ$",
+      "$\\frac{\\sqrt{2}}{2}\\cdot\\frac{\\sqrt{3}}{2}+\\frac{\\sqrt{2}}{2}\\cdot\\frac{1}{2}=\\frac{\\sqrt{6}+\\sqrt{2}}{4}$"
+    ],
+    "options": [
+      {
+        "text": "$\\dfrac{\\sqrt{6}+\\sqrt{2}}{4}$"
+      },
+      {
+        "text": "$\\dfrac{\\sqrt{6}-\\sqrt{2}}{4}$",
+        "note": "Це $\\sin 15^\\circ$ або $\\cos 75^\\circ$."
+      },
+      {
+        "text": "$\\dfrac{\\sqrt{2}+1}{2}$",
+        "note": "Додали $\\sin 45^\\circ$ і $\\sin 30^\\circ$. Синус суми — не сума синусів, до того ж вийшло більше за 1."
+      },
+      {
+        "text": "$\\dfrac{\\sqrt{6}}{4}$",
+        "note": "Перемножили $\\sin 45^\\circ\\cos 30^\\circ$ і забули другий доданок."
+      },
+      {
+        "text": "$\\dfrac{\\sqrt{2}}{4}$",
+        "note": "Перемножили синуси: $\\sin 45^\\circ\\sin 30^\\circ$."
+      }
+    ],
+    "answer": 0
+  },
+  {
+    "id": "math.t06.q025",
+    "type": "single",
+    "topic": 6,
+    "section": "s4",
+    "status": "draft",
+    "prompt": "Спрости вираз $(\\sin\\alpha+\\cos\\alpha)^2-\\sin 2\\alpha$.",
+    "short": "1.",
+    "why": "$\\sin^2\\alpha+2\\sin\\alpha\\cos\\alpha+\\cos^2\\alpha-\\sin 2\\alpha=1$.",
+    "mnemonic": "$(\\sin\\alpha\\pm\\cos\\alpha)^2=1\\pm\\sin 2\\alpha$ — варто запам’ятати.",
+    "quick": true,
+    "options": [
+      {
+        "text": "$1-\\sin 2\\alpha$",
+        "note": "Загубили подвоєний добуток, коли розкривали дужки."
+      },
+      {
+        "text": "$1+\\sin 2\\alpha$",
+        "note": "Це лише перший доданок — квадрат суми."
+      },
+      {
+        "text": "$0$",
+        "note": "Подвоєні добутки знищилися, але лишилося $\\sin^2\\alpha+\\cos^2\\alpha=1$."
+      },
+      {
+        "text": "$1$"
+      },
+      {
+        "text": "$\\cos 2\\alpha$",
+        "note": "$\\cos 2\\alpha$ — це різниця квадратів, а тут сума: $\\sin^2\\alpha+\\cos^2\\alpha$."
+      }
+    ],
+    "answer": 3
+  },
+  {
+    "id": "math.t06.q026",
+    "type": "single",
+    "topic": 6,
+    "section": "s4",
+    "status": "draft",
+    "prompt": "Спрости вираз $\\cos^4\\alpha-\\sin^4\\alpha$.",
+    "short": "$\\cos 2\\alpha$.",
+    "why": "Це різниця квадратів, де одна з дужок дорівнює 1.",
+    "mnemonic": "Підстав $\\alpha=90^\\circ$: вираз дорівнює $0-1=-1$. З варіантів таке значення має лише $\\cos 2\\alpha$, бо $\\cos 180^\\circ=-1$.",
+    "steps": [
+      "$(\\cos^2\\alpha-\\sin^2\\alpha)(\\cos^2\\alpha+\\sin^2\\alpha)$",
+      "$\\cos 2\\alpha\\cdot 1=\\cos 2\\alpha$"
+    ],
+    "options": [
+      {
+        "text": "$1$",
+        "note": "Так було б для $\\cos^2\\alpha+\\sin^2\\alpha$."
+      },
+      {
+        "text": "$\\cos 2\\alpha$"
+      },
+      {
+        "text": "$-\\cos 2\\alpha$",
+        "note": "Переплутали порядок: від косинуса віднімають синус."
+      },
+      {
+        "text": "$\\sin 2\\alpha$",
+        "note": "$\\sin 2\\alpha$ — це подвоєний добуток, а не різниця квадратів."
+      },
+      {
+        "text": "$\\cos^2 2\\alpha$",
+        "note": "Різниця четвертих степенів — це не квадрат різниці квадратів."
+      }
+    ],
+    "answer": 1
+  }
+]

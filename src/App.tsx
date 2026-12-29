@@ -6,6 +6,7 @@ import { Battleship } from './games/Battleship'
 import { Chronology } from './games/Chronology'
 import { Crossword } from './games/Crossword'
 import { FillGap } from './games/FillGap'
+import { FindError } from './games/FindError'
 import { Fortress } from './games/Fortress'
 import { Hangman } from './games/Hangman'
 import { Journey } from './games/Journey'
@@ -52,6 +53,7 @@ export default function App() {
           <Route path="/facts" element={<Facts />} />
           <Route path="/games/memory" element={<Memory />} />
           <Route path="/games/formulas" element={<MemoryFormulas />} />
+          <Route path="/games/find-error" element={<FindError />} />
           <Route path="/games/hangman" element={<Hangman />} />
           <Route path="/games/chronology" element={<Chronology />} />
           <Route path="/games/whoami" element={<WhoAmI />} />

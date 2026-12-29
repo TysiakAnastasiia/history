@@ -77,6 +77,19 @@ export const figureSchema = z.object({
   circles: z.array(z.object({ center: z.string(), r: z.number().positive() })).default([]),
 })
 
+/** «Знайди помилку»: розв’язання чи текст рядками, рівно в одному рядку помилка */
+export const trapSchema = z.object({
+  id,
+  prompt: text,
+  lines: z.array(text).min(3).max(6),
+  /** індекс рядка з помилкою */
+  wrong: z.number().int().min(0),
+  /** цей рядок без помилки */
+  right: text,
+  why: text,
+  status,
+})
+
 /** Картка «формула → коли → лайфхак → приклад». Формули — KaTeX між знаками $…$ */
 export const cardSchema = z.object({
   title: text,
@@ -101,8 +114,8 @@ const line = z.object({
 })
 export const journeySchema = z.object({
   title: text,
-  /** межі карти епохи: [довгота мін, широта мін, довгота макс, широта макс] */
-  view: z.tuple([z.number(), z.number(), z.number(), z.number()]),
+  /** межі карти епохи: [довгота мін, широта мін, довгота макс, широта макс]; без view — умовна стежка замість карти */
+  view: z.tuple([z.number(), z.number(), z.number(), z.number()]).optional(),
   intro: z.array(line).min(1),
   characters: z.record(
     id,
@@ -110,7 +123,9 @@ export const journeySchema = z.object({
       name: text,
       role: text,
       /** зовнішність портрета */
-      look: lookEnum,
+      look: lookEnum.optional(),
+      /** емодзі замість портрета (не історія) */
+      emoji: text.optional(),
       /** колір одягу (CSS) */
       color: z.string().optional(),
     }),
@@ -121,7 +136,7 @@ export const journeySchema = z.object({
         id,
         place: text,
         year: z.union([z.number().int(), text]),
-        at: lonLat,
+        at: lonLat.optional(),
         character: id,
         lines: z.array(line).min(1),
         /** запитання персонажа: варіанти відповіді з реакцією на кожен */
@@ -136,7 +151,7 @@ export const journeySchema = z.object({
             ),
         }),
         outro: z.array(line).default([]),
-        reward: z.object({ name: text, about: text, image: id.optional() }),
+        reward: z.object({ name: text, about: text, image: id.optional(), emoji: text.optional() }),
       }),
     )
     .min(1),
@@ -144,7 +159,7 @@ export const journeySchema = z.object({
     character: id,
     place: text,
     year: z.union([z.number().int(), text]),
-    at: lonLat,
+    at: lonLat.optional(),
     intro: z.array(line).min(1),
     /** id питань формату НМТ */
     questions: z.array(id).min(3),
@@ -300,6 +315,7 @@ export const theoryFile = z.array(sectionSchema)
 export const questionsFile = z.array(questionSchema)
 export const mediaFile = z.array(mediaSchema)
 export const quotesFile = z.array(quoteSchema)
+export const trapsFile = z.array(trapSchema)
 export const journeyFile = journeySchema.nullable()
 export const mapsFile = z.array(mapLayerSchema)
 
@@ -312,6 +328,7 @@ export type SingleQuestion = Extract<Question, { type: 'single' }>
 export type Media = z.infer<typeof mediaSchema>
 export type Figure = z.infer<typeof figureSchema>
 export type FormulaCard = z.infer<typeof cardSchema>
+export type Trap = z.infer<typeof trapSchema>
 export type Quote = z.infer<typeof quoteSchema>
 export type Journey = z.infer<typeof journeySchema>
 export type Look = z.infer<typeof lookEnum>
@@ -326,6 +343,7 @@ export interface TopicPack {
   questions: Question[]
   maps: MapLayer[]
   quotes: Quote[]
+  traps: Trap[]
   journey: Journey | null
 }
 
@@ -359,6 +377,12 @@ export function crossCheck(packs: TopicPack[], media: Media[] = []): string[] {
     p.funFacts.forEach((f) => unique(where, f.id))
     p.questions.forEach((q) => unique(where, q.id))
     p.quotes.forEach((q) => unique(where, q.id))
+    for (const t of p.traps) {
+      unique(where, t.id)
+      if (t.wrong >= t.lines.length) errors.push(`${where}, ${t.id}: немає рядка ${t.wrong}`)
+      else if (t.lines[t.wrong] === t.right)
+        errors.push(`${where}, ${t.id}: виправлений рядок такий самий, як помилковий`)
+    }
     p.maps.forEach((l) => unique(where, l.id))
     for (const l of p.maps) {
       const inner = new Set<string>()
@@ -370,6 +394,10 @@ export function crossCheck(packs: TopicPack[], media: Media[] = []): string[] {
     if (p.journey) {
       const j = p.journey
       const chars = new Set(Object.keys(j.characters))
+      if (j.view && ![...j.scenes, j.boss].every((x) => x.at))
+        errors.push(`${where}, journey: є карта (view), але не всі місця мають at`)
+      for (const [k, c] of Object.entries(j.characters))
+        if (!c.look && !c.emoji) errors.push(`${where}, journey: «${k}» без look і emoji`)
       const who = (w: string) => w === 'guide' || chars.has(w)
       const lines = [
         ...j.intro,

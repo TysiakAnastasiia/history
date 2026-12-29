@@ -45,7 +45,7 @@ export const SUBJECTS: Subject[] = [
     title: ['Українська', 'мова'],
     short: 'Українська',
     icon: '✍️',
-    ready: false,
+    ready: true,
   },
   {
     id: 'phys',
@@ -54,7 +54,7 @@ export const SUBJECTS: Subject[] = [
     title: ['Фізика', ''],
     short: 'Фізика',
     icon: '⚛️',
-    ready: false,
+    ready: true,
   },
 ]
 

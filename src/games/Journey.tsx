@@ -3,9 +3,10 @@ import { use, useEffect, useMemo, useRef, useState, type ReactNode } from 'react
 import { MediaFigure } from '../components/MediaFigure'
 import { Quiz } from '../components/Quiz'
 import { BackBar, Button, Card, LinkButton, Screen, Title } from '../components/ui'
-import { BY_ID, INDEX, loadPack, MEDIA, topicsOf } from '../content'
+import { BY_ID, INDEX, loadPack, localNumber, MEDIA, topicsOf } from '../content'
+import { JOURNEY } from '../lib/games'
 import { useProfile } from '../lib/profile'
-import type { Journey as JourneyData, LonLat, Question, TopicPack } from '../lib/schema'
+import type { Journey as JourneyData, Question, TopicPack } from '../lib/schema'
 import { playResult } from '../lib/sound'
 import { BASEMAP } from '../maps/basemap'
 import { project, viewBox } from '../maps/geo'
@@ -37,22 +38,21 @@ export function Journey() {
 
 function Eras({ onOpen }: { onOpen: (topic: number) => void }) {
   const { profile } = useProfile()
-  const withStory = topicsOf('hist-ua').filter((t) => INDEX[t.n]?.journey)
+  const text = JOURNEY[profile.subject]
+  const topics = topicsOf(profile.subject)
+  const withStory = topics.filter((t) => INDEX[t.n]?.journey)
   const done = (n: number) => !!profile.gameRecords[bossKey(n)]
   // епоха відкрита, якщо всі попередні епохи із сюжетом пройдено
   const open = (n: number) => withStory.filter((t) => t.n < n).every((t) => done(t.n))
 
   return (
     <Screen>
-      <BackBar to="/games">Подорож епохами</BackBar>
-      <Title>Подорож епохами</Title>
-      <p className="text-muted">
-        Ти — мандрівник у часі, кіт-козак — твій провідник. Зустрічай князів і літописців,
-        відповідай на їхні запитання й збирай артефакти епох.
-      </p>
+      <BackBar to="/games">Ігри</BackBar>
+      <Title>{text.name}</Title>
+      <p className="text-muted">{text.intro}</p>
       <ol className="relative mt-2 flex flex-col gap-3 pl-8">
         <span className="bg-line absolute top-2 bottom-2 left-3 w-0.5" aria-hidden />
-        {topicsOf('hist-ua').map((t) => {
+        {(profile.subject === 'hist-ua' ? topics : withStory).map((t) => {
           const story = !!INDEX[t.n]?.journey
           const ok = story && open(t.n)
           const fin = done(t.n)
@@ -75,7 +75,7 @@ function Eras({ onOpen }: { onOpen: (topic: number) => void }) {
                   ok ? 'hover:border-fg/25' : 'opacity-50'
                 }`}
               >
-                <span className="text-muted text-sm tabular-nums">{t.n}</span>
+                <span className="text-muted text-sm tabular-nums">{localNumber(t.n)}</span>
                 <span className="min-w-0 flex-1 font-medium">{t.title}</span>
                 <span className="text-muted shrink-0 text-xs">
                   {!story ? 'скоро' : fin ? 'пройдено ✓' : ok ? 'вирушити →' : 'зачинено'}
@@ -148,7 +148,9 @@ function Chapter({
 
   return (
     <Screen wide>
-      <HeaderBack onClick={onBack}>Подорож епохами · {story.title}</HeaderBack>
+      <HeaderBack onClick={onBack}>
+        {JOURNEY[profile.subject].name} · {story.title}
+      </HeaderBack>
       <Title>{story.title}</Title>
 
       {!introSeen ? (
@@ -183,7 +185,7 @@ function Chapter({
                     i === current ? 'border-accent ring-accent ring-1' : ''
                   } ${open ? 'hover:border-fg/25' : 'opacity-45'}`}
                 >
-                  <Portrait look={c.look} color={c.color} size={40} />
+                  <Face c={c} size={40} />
                   <span className="min-w-0 flex-1">
                     <span className="block text-sm font-semibold">
                       {s.place}, {s.year}
@@ -205,11 +207,7 @@ function Chapter({
                   : 'border-line bg-glass opacity-45'
               }`}
             >
-              <Portrait
-                look={story.characters[story.boss.character].look}
-                color={story.characters[story.boss.character].color}
-                size={40}
-              />
+              <Face c={story.characters[story.boss.character]} size={40} />
               <span className="min-w-0 flex-1">
                 <span className="block text-sm font-semibold">
                   Бос: {story.characters[story.boss.character].name}
@@ -229,6 +227,39 @@ function Chapter({
   )
 }
 
+/** Обличчя персонажа: намальований портрет (історія) або емодзі */
+function Face({ c, size }: { c: JourneyData['characters'][string]; size: number }) {
+  if (c.look) return <Portrait look={c.look} color={c.color} size={size} />
+  return (
+    <span
+      className="flex shrink-0 items-center justify-center rounded-full border border-white/20"
+      style={{ width: size, height: size, background: c.color ?? '#4a6a95', fontSize: size * 0.55 }}
+      aria-hidden
+    >
+      {c.emoji}
+    </span>
+  )
+}
+
+const PATH_BOX = { x: 0, y: 0, w: 400, h: 225 }
+/** Тло умовної стежки — аркуш у клітинку */
+function Backdrop() {
+  return (
+    <>
+      <rect width={400} height={225} fill="var(--map-land)" />
+      <path
+        d={[
+          ...Array.from({ length: 26 }, (_, i) => `M${i * 16} 0V225`),
+          ...Array.from({ length: 15 }, (_, i) => `M0 ${i * 16}H400`),
+        ].join('')}
+        stroke="var(--map-coast)"
+        strokeWidth="0.4"
+        opacity="0.35"
+      />
+    </>
+  )
+}
+
 /** Карта епохи з пронумерованими місцями подій */
 function JourneyMap({
   story,
@@ -245,11 +276,20 @@ function JourneyMap({
   onScene: (i: number) => void
   onBoss: () => void
 }) {
-  const vb = viewBox(story.view)
-  const r = vb.w / 42
+  const flat = !story.view
+  const vb = story.view ? viewBox(story.view) : PATH_BOX
+  const r = vb.w / (flat ? 24 : 42)
   // кілька сцен в одному місті — розводимо маркери по колу
   const points = useMemo(() => {
-    const all: LonLat[] = [...story.scenes.map((s) => s.at), story.boss.at]
+    // без карти — звивиста стежка: місця просто чергуються вгорі й унизу
+    if (!story.view) {
+      const n = story.scenes.length + 1
+      return Array.from(
+        { length: n },
+        (_, i) => [45 + (i * 310) / (n - 1), i % 2 ? 75 : 150] as const,
+      )
+    }
+    const all = [...story.scenes, story.boss].map((s) => s.at!)
     const groups = new Map<string, number[]>()
     all.forEach((p, i) => {
       const k = p.map((x) => x.toFixed(1)).join(',')
@@ -279,26 +319,26 @@ function JourneyMap({
         aria-label="Карта епохи"
       >
         <rect x={vb.x} y={vb.y} width={vb.w} height={vb.h} fill="var(--map-sea)" />
+        {flat && <Backdrop />}
         <path
-          d={BASEMAP.land}
+          d={flat ? '' : BASEMAP.land}
           fill="var(--map-land)"
           stroke="var(--map-coast)"
           strokeWidth="0.8"
           vectorEffect="non-scaling-stroke"
         />
-        {BASEMAP.lakes.map((l) => (
-          <path key={l.name} d={l.d} fill="var(--map-sea)" />
-        ))}
-        {BASEMAP.rivers.map((rv) => (
-          <path
-            key={rv.name}
-            d={rv.d}
-            fill="none"
-            stroke="var(--map-water)"
-            strokeWidth="1"
-            vectorEffect="non-scaling-stroke"
-          />
-        ))}
+        {!flat && BASEMAP.lakes.map((l) => <path key={l.name} d={l.d} fill="var(--map-sea)" />)}
+        {!flat &&
+          BASEMAP.rivers.map((rv) => (
+            <path
+              key={rv.name}
+              d={rv.d}
+              fill="none"
+              stroke="var(--map-water)"
+              strokeWidth="1"
+              vectorEffect="non-scaling-stroke"
+            />
+          ))}
         {/* шлях мандрівника */}
         <path
           d={path}
@@ -354,9 +394,10 @@ function JourneyMap({
               </text>
               {i === current && (
                 <text
-                  x={x + r * 1.5}
-                  y={y - r * 0.6}
-                  fontSize={r * 1.05}
+                  x={flat ? 200 : x + r * 1.5}
+                  y={flat ? 208 : y - r * 0.6}
+                  textAnchor={flat ? 'middle' : undefined}
+                  fontSize={flat ? 11 : r * 1.05}
                   fontWeight={600}
                   fill="var(--fg)"
                   stroke="var(--map-land)"
@@ -426,8 +467,8 @@ function Collection({ pack, story }: { pack: TopicPack; story: JourneyData }) {
                   loading="lazy"
                 />
               ) : (
-                <div className="bg-glass border-line flex aspect-square w-full items-center justify-center rounded-xl border text-3xl">
-                  {has ? '🏺' : '?'}
+                <div className="bg-glass border-line flex aspect-square w-full items-center justify-center rounded-xl border text-5xl">
+                  {has ? (s.reward.emoji ?? '🏺') : '?'}
                 </div>
               )}
               <span className="text-xs leading-snug font-semibold">
@@ -453,7 +494,7 @@ function Speaker({ who, characters }: { who: string; characters: JourneyData['ch
       />
     )
   const c = characters[who]
-  return <Portrait look={c.look} color={c.color} size={48} />
+  return <Face c={c} size={48} />
 }
 
 function Bubble({ line, characters }: { line: Line; characters: JourneyData['characters'] }) {
@@ -636,7 +677,7 @@ function SceneView({
             {img ? (
               <MediaFigure id={img} className="max-w-xs" />
             ) : (
-              <div className="text-6xl">🏺</div>
+              <div className="text-6xl">{scene.reward.emoji ?? '🏺'}</div>
             )}
             <h2 className="font-display text-3xl font-medium">{scene.reward.name}</h2>
             <p className="text-muted">{scene.reward.about}</p>

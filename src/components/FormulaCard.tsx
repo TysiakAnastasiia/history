@@ -7,8 +7,9 @@ export function FormulaCard({ card }: { card: Data }) {
   return (
     <article className="border-line bg-glass rounded-2xl border p-4">
       <h2 className="text-lg font-semibold">{card.title}</h2>
-      <div className="my-3 overflow-x-auto py-1 text-center text-xl">
-        <MathText>{card.formula}</MathText>
+      <div className="formula my-3 overflow-x-auto py-1 text-center text-xl">
+        {/* кілька формул через кому — окремі шматки: на телефоні переносяться цілими */}
+        <MathText>{card.formula.replaceAll(',\\quad ', ',$ $')}</MathText>
       </div>
       {card.figure && <Figure fig={card.figure} className="mb-3" />}
       <p className="leading-relaxed">

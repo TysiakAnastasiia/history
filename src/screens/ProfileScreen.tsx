@@ -103,7 +103,7 @@ export function ProfileScreen() {
 
       <SectionTitle>Прогрес по предметах</SectionTitle>
       {progress.map((s) => (
-        <SubjectCard key={s.subject.id} s={s} />
+        <SubjectCard key={s.subject.id} s={s} profile={profile} />
       ))}
 
       <SectionTitle>Активність</SectionTitle>
@@ -128,7 +128,7 @@ export function ProfileScreen() {
 
 function Identity({ profile, set }: { profile: Profile; set: Set }) {
   const [editing, setEditing] = useState(!profile.name)
-  const r = rankOf(profile.xp)
+  const r = rankOf(profile)
   return (
     <Card>
       <div className="flex items-center gap-4">
@@ -144,14 +144,14 @@ function Identity({ profile, set }: { profile: Profile; set: Set }) {
           </h1>
           {profile.status && <p className="truncate">{profile.status}</p>}
           <p className="text-muted text-sm">
-            {r.icon} {r.name} · {profile.xp} XP
+            {r.icon} {r.name} · усього {profile.xp} XP
           </p>
         </div>
       </div>
       <div className="mt-4 flex items-center gap-3">
         <ProgressBar value={r.progress} />
         <span className="text-muted text-sm">
-          {r.next ? `до «${r.next.name}» ${r.next.from - profile.xp} XP` : 'найвище звання'}
+          {r.next ? `до «${r.next.name}» ${r.left} XP` : 'найвище звання'}
         </span>
       </div>
 
@@ -347,7 +347,8 @@ function Stat({ value, label }: { value: ReactNode; label: string }) {
   )
 }
 
-function SubjectCard({ s }: { s: SubjectProgress }) {
+function SubjectCard({ s, profile }: { s: SubjectProgress; profile: Profile }) {
+  const r = rankOf(profile, s.subject.id)
   if (s.total === 0)
     return (
       <div className="glass flex min-h-14 items-center gap-3 px-5 py-3 opacity-50">
@@ -369,7 +370,16 @@ function SubjectCard({ s }: { s: SubjectProgress }) {
         <span className="flex">
           <ProgressBar value={s.value} />
         </span>
-        <span className="text-muted mt-2 block text-sm">
+        <span className="mt-2 block text-sm">
+          {r.icon} {r.name} · {r.xp} XP
+          {r.next && (
+            <span className="text-muted">
+              {' '}
+              · до «{r.next.name}» {r.left}
+            </span>
+          )}
+        </span>
+        <span className="text-muted mt-1 block text-sm">
           Вивчено {s.learned} з {s.total} {plural(s.total, 'теми', 'тем', 'тем')} · розв’язано{' '}
           {s.solved} {plural(s.solved, 'питання', 'питання', 'питань')}
         </span>

@@ -1,0 +1,71 @@
+[
+  {
+    "id": "math.t06.trap-001",
+    "prompt": "Відомо, що $\\cos\\alpha=-\\dfrac{4}{5}$ і $180^\\circ<\\alpha<270^\\circ$. Знайди $\\sin\\alpha$.",
+    "lines": [
+      "$\\sin^2\\alpha=1-\\cos^2\\alpha$",
+      "$\\sin^2\\alpha=1-\\frac{16}{25}=\\frac{9}{25}$",
+      "Кут у III чверті, там синус додатний",
+      "$\\sin\\alpha=\\frac{3}{5}$"
+    ],
+    "wrong": 2,
+    "right": "Кут у III чверті, там синус від’ємний",
+    "why": "III чверть лежить нижче від осі абсцис. Правильна відповідь: $-\\frac{3}{5}$.",
+    "status": "draft"
+  },
+  {
+    "id": "math.t06.trap-002",
+    "prompt": "Обчисли $\\cos 120^\\circ$.",
+    "lines": [
+      "$120^\\circ=90^\\circ+30^\\circ$",
+      "Вісь вертикальна, тому $\\cos$ змінюється на $\\sin$",
+      "II чверть, косинус від’ємний: $\\cos 120^\\circ=-\\sin 30^\\circ$",
+      "$-\\sin 30^\\circ=-\\frac{\\sqrt{3}}{2}$"
+    ],
+    "wrong": 3,
+    "right": "$-\\sin 30^\\circ=-\\frac{1}{2}$",
+    "why": "$\\frac{\\sqrt{3}}{2}$ — це $\\sin 60^\\circ$. А $\\sin 30^\\circ=\\frac{1}{2}$.",
+    "status": "draft"
+  },
+  {
+    "id": "math.t06.trap-003",
+    "prompt": "Відомо, що $\\sin\\alpha=\\dfrac{1}{3}$. Знайди $\\cos 2\\alpha$.",
+    "lines": [
+      "$\\cos 2\\alpha=1-2\\sin^2\\alpha$",
+      "$\\sin^2\\alpha=\\frac{1}{9}$",
+      "$\\cos 2\\alpha=1-\\frac{2}{9}$",
+      "$\\cos 2\\alpha=\\frac{8}{9}$"
+    ],
+    "wrong": 3,
+    "right": "$\\cos 2\\alpha=\\frac{7}{9}$",
+    "why": "$1=\\frac{9}{9}$, а $9-2=7$. Число $\\frac{8}{9}$ — це $\\cos^2\\alpha$.",
+    "status": "draft"
+  },
+  {
+    "id": "math.t06.trap-004",
+    "prompt": "Спрости $\\sin(\\pi+\\alpha)+\\sin(-\\alpha)$.",
+    "lines": [
+      "$\\sin(\\pi+\\alpha)=-\\sin\\alpha$",
+      "$\\sin(-\\alpha)=\\sin\\alpha$",
+      "$-\\sin\\alpha+\\sin\\alpha=0$"
+    ],
+    "wrong": 1,
+    "right": "$\\sin(-\\alpha)=-\\sin\\alpha$",
+    "why": "Синус — непарна функція, мінус виходить наперед. Правильна відповідь: $-2\\sin\\alpha$.",
+    "status": "draft"
+  },
+  {
+    "id": "math.t06.trap-005",
+    "prompt": "Обчисли $\\sin 40^\\circ\\cos 20^\\circ+\\cos 40^\\circ\\sin 20^\\circ$.",
+    "lines": [
+      "Це формула синуса суми",
+      "$\\sin(40^\\circ+20^\\circ)=\\sin 60^\\circ$",
+      "$\\sin 60^\\circ=\\frac{1}{2}$",
+      "Відповідь: $\\frac{1}{2}$"
+    ],
+    "wrong": 2,
+    "right": "$\\sin 60^\\circ=\\frac{\\sqrt{3}}{2}$",
+    "why": "$\\frac{1}{2}$ — це $\\cos 60^\\circ$ або $\\sin 30^\\circ$. Правильна відповідь: $\\frac{\\sqrt{3}}{2}$.",
+    "status": "draft"
+  }
+]

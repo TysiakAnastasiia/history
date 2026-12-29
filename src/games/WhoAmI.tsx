@@ -3,22 +3,26 @@ import { use, useState } from 'react'
 import { Mascot } from '../components/Mascot'
 import { BackBar, Button, Card, LinkButton, Screen, Title } from '../components/ui'
 import { loadAll } from '../content'
+import { recordKey } from '../lib/games'
 import { useProfile } from '../lib/profile'
 import type { Fact } from '../lib/schema'
 import { playResult } from '../lib/sound'
 import { shuffle } from '../lib/util'
-import { personName } from './facts'
+import { personName, uniqueByTitle } from './facts'
 
 /** «Хто я?»: вгадати діяча за підказками, що відкриваються по одній */
-const RECORD = 'whoami' // найдовша серія вгаданих поспіль
+const GAME = 'whoami' // найдовша серія вгаданих поспіль
 const OPTIONS = 4
 
 const withHints = (f: Fact) => f.kind === 'person' && (f.hints?.length ?? 0) >= 3
 
 export function WhoAmI() {
-  const persons = use(loadAll())
-    .flatMap((p) => p.facts)
-    .filter(withHints)
+  const { subject } = useProfile().profile
+  const persons = uniqueByTitle(
+    use(loadAll(subject))
+      .flatMap((p) => p.facts)
+      .filter(withHints),
+  )
   const [deck, setDeck] = useState(() => shuffle(persons))
   const [i, setI] = useState(0)
   const [streak, setStreak] = useState(0)
@@ -62,6 +66,7 @@ function Round({
   onNext: (won: boolean) => void
 }) {
   const { profile, update } = useProfile()
+  const RECORD = recordKey(GAME, profile.subject)
   const hints = person.hints!
   const [shown, setShown] = useState(1)
   /** неправильні варіанти, які вже вибирали (закреслені) */

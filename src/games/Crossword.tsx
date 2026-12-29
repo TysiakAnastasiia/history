@@ -2,15 +2,17 @@ import { motion } from 'motion/react'
 import { use, useMemo, useRef, useState, type KeyboardEvent } from 'react'
 import { Mascot } from '../components/Mascot'
 import { BackBar, Button, Card, LinkButton, Screen, Title } from '../components/ui'
-import { loadAll, readyTopics, topicTitle } from '../content'
+import { loadAll, localNumber, readyTopics, topicTitle } from '../content'
+import { recordKey } from '../lib/games'
 import { useProfile } from '../lib/profile'
 import type { TopicPack } from '../lib/schema'
+import { subjectXp } from '../lib/xp'
 import { playResult } from '../lib/sound'
 import { cellsOf, generate, type Crossword as CW, type Entry, type Placed } from './crossword-gen'
 import { personName } from './facts'
 
 /** Кросворд із термінів і діячів програми; режими «по темі» і «змішаний» */
-const RECORD = 'crossword' // скільки кросвордів розгадано
+const GAME = 'crossword' // скільки кросвордів розгадано
 const HINT_COST = 5
 const LETTER = /^[А-ЩЬЮЯҐЄІЇ]$/
 
@@ -34,8 +36,9 @@ function entriesOf(packs: TopicPack[]): Entry[] {
 }
 
 export function Crossword() {
-  const packs = use(loadAll())
-  const topics = readyTopics('hist-ua')
+  const { subject } = useProfile().profile
+  const packs = use(loadAll(subject))
+  const topics = readyTopics(subject)
   const [mode, setMode] = useState<number | 'mix'>('mix')
   const [seed, setSeed] = useState(0)
   // на вузькому екрані — лише слова до 10 літер, щоб клітинки не були дрібними
@@ -71,7 +74,7 @@ export function Crossword() {
                 : 'border-line bg-glass hover:border-fg/25'
             }`}
           >
-            {m === 'mix' ? 'Змішаний' : `Тема ${m}: ${topicTitle(m).split(' (')[0]}`}
+            {m === 'mix' ? 'Змішаний' : `Тема ${localNumber(m)}: ${topicTitle(m).split(' (')[0]}`}
           </button>
         ))}
       </div>
@@ -86,6 +89,7 @@ export function Crossword() {
 
 function Board({ cw, onNew }: { cw: CW; onNew: () => void }) {
   const { profile, update } = useProfile()
+  const RECORD = recordKey(GAME, profile.subject)
   const [letters, setLetters] = useState<Record<string, string>>({})
   const [active, setActive] = useState(0) // індекс слова
   const [wrong, setWrong] = useState<Set<string>>(new Set())
@@ -240,7 +244,7 @@ function Board({ cw, onNew }: { cw: CW; onNew: () => void }) {
   }
 
   const hint = () => {
-    if (profile.xp < HINT_COST) return
+    if (subjectXp(profile) < HINT_COST) return
     const cell = cellsOf(word).find(([r, c]) => letters[k(r, c)] !== solution[k(r, c)])
     if (!cell) return
     update((p) => ({ ...p, xp: Math.max(0, p.xp - HINT_COST) }))
@@ -447,7 +451,7 @@ function Board({ cw, onNew }: { cw: CW; onNew: () => void }) {
             <Button
               className="justify-center rounded-full disabled:opacity-50"
               onClick={hint}
-              disabled={profile.xp < HINT_COST}
+              disabled={subjectXp(profile) < HINT_COST}
             >
               Підказати літеру (−{HINT_COST} XP)
             </Button>

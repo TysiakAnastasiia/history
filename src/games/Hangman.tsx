@@ -3,23 +3,28 @@ import { use, useCallback, useEffect, useMemo, useState, type ReactNode } from '
 import { Mascot } from '../components/Mascot'
 import { BackBar, Button, Card, LinkButton, Screen, Title } from '../components/ui'
 import { loadAll } from '../content'
+import { recordKey } from '../lib/games'
 import { useProfile } from '../lib/profile'
 import type { Fact } from '../lib/schema'
 import { playResult } from '../lib/sound'
 import { shuffle } from '../lib/util'
+import { uniqueByTitle } from './facts'
 
-/** Шибениця: вгадати історичний термін за визначенням */
+/** Шибениця: вгадати термін предмета за визначенням */
 const MAX_MISTAKES = 6
-const RECORD = 'hangman' // найдовша серія вгаданих слів поспіль
+const GAME = 'hangman' // найдовша серія вгаданих слів поспіль
 
 const ALPHABET = 'АБВГҐДЕЄЖЗИІЇЙКЛМНОПРСТУФХЦЧШЩЬЮЯ'.split('')
 /** Символи, які не треба вгадувати */
 const isLetter = (ch: string) => ALPHABET.includes(ch)
 
 export function Hangman() {
-  const terms = use(loadAll())
-    .flatMap((p) => p.facts)
-    .filter((f) => f.kind === 'term' && f.details)
+  const { subject } = useProfile().profile
+  const terms = uniqueByTitle(
+    use(loadAll(subject))
+      .flatMap((p) => p.facts)
+      .filter((f) => f.kind === 'term' && f.details),
+  )
   const [deck, setDeck] = useState(() => shuffle(terms))
   const [i, setI] = useState(0)
   const [streak, setStreak] = useState(0)
@@ -53,6 +58,7 @@ function Word({
   onNext: (won: boolean) => void
 }) {
   const { profile, update } = useProfile()
+  const RECORD = recordKey(GAME, profile.subject)
   const word = term.title.toUpperCase()
   const letters = useMemo(() => new Set(word.split('').filter(isLetter)), [word])
   const [tried, setTried] = useState<string[]>([])
@@ -84,7 +90,7 @@ function Word({
         playResult(true, profile.sound)
       } else if (nowMistakes >= MAX_MISTAKES) playResult(false, profile.sound)
     },
-    [over, tried, letters, update, streak, profile.sound],
+    [over, tried, letters, update, streak, profile.sound, RECORD],
   )
 
   // фізична клавіатура (українська розкладка) і Enter — далі

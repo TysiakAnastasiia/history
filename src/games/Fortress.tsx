@@ -1,8 +1,10 @@
 import { AnimatePresence, motion, useAnimationControls } from 'motion/react'
 import { use, useCallback, useEffect, useRef, useState } from 'react'
+import { MathText } from '../components/MathText'
 import { Mascot } from '../components/Mascot'
 import { BackBar, Button, Card, LinkButton, Screen, Title } from '../components/ui'
 import { loadAll } from '../content'
+import { recordKey } from '../lib/games'
 import { useProfile } from '../lib/profile'
 import type { SingleQuestion } from '../lib/schema'
 import { playResult } from '../lib/sound'
@@ -18,7 +20,7 @@ const W = 400 // ширина поля в одиницях SVG
 const H = 170
 const WALL_X = 62 // де закінчується стіна
 const LANES = [118, 136, 154]
-const RECORD = 'fortress'
+const GAME = 'fortress'
 
 interface Kind {
   name: string
@@ -54,6 +56,9 @@ const HEAVY = (name: string, color: string, hp = 2): Kind => ({
 })
 const KHAN: Kind = { name: 'Хан', hp: 5, speed: 0.6, color: '#b3463c', size: 1.45, damage: 2 }
 
+/** Хто нападає не в історії: ті самі воїни, але зі шкільними страхами */
+const FEARS = ['Сумніви', 'Дедлайни', 'Страхи перед НМТ']
+
 /** Народ і склад хвилі */
 function waveInfo(wave: number): { people: string; kinds: Kind[] } {
   if (wave <= 2) return { people: 'Печеніги', kinds: [LIGHT('Печеніг', '#8a6a45')] }
@@ -84,9 +89,12 @@ interface Fx {
 }
 
 export function Fortress() {
-  const questions = use(loadAll())
+  const { subject } = useProfile().profile
+  const questions = use(loadAll(subject))
     .flatMap((p) => p.questions)
     .filter((q): q is SingleQuestion => q.type === 'single' && !q.image && !q.map)
+    // у задачних предметах — лише короткі питання: вороги не чекають
+    .filter((q) => subject === 'hist-ua' || (q.quick && !q.figure))
   const [round, setRound] = useState(0)
   if (questions.length < 10)
     return (
@@ -100,6 +108,7 @@ export function Fortress() {
 
 function Game({ questions, onRestart }: { questions: SingleQuestion[]; onRestart: () => void }) {
   const { profile, update } = useProfile()
+  const RECORD = recordKey(GAME, profile.subject)
   const record = profile.gameRecords[RECORD]
   const shake = useAnimationControls()
 
@@ -227,7 +236,7 @@ function Game({ questions, onRestart }: { questions: SingleQuestion[]; onRestart
       xp: p.xp + s.killed * 3,
       gameRecords: { ...p.gameRecords, [RECORD]: Math.max(p.gameRecords[RECORD] ?? 0, s.cleared) },
     }))
-  }, [phase, update])
+  }, [phase, update, RECORD])
 
   /** Влучити в найближчого ворога; повертає true, якщо було в кого стріляти */
   const hitNearest = (st: typeof g.current) => {
@@ -444,7 +453,10 @@ function Game({ questions, onRestart }: { questions: SingleQuestion[]; onRestart
                   paintOrder="stroke"
                   fontFamily="Cormorant Garamond, serif"
                 >
-                  Хвиля {s.wave} · {info.people}
+                  Хвиля {s.wave} ·{' '}
+                  {profile.subject === 'hist-ua'
+                    ? info.people
+                    : FEARS[Math.min(2, (s.wave - 1) >> 1)]}
                   {s.wave % 5 === 0 ? ' і хан' : ''}
                 </text>
               </motion.g>
@@ -496,7 +508,9 @@ function Game({ questions, onRestart }: { questions: SingleQuestion[]; onRestart
         <Card
           className={`transition-colors ${flash === 'ok' ? 'border-accent' : flash === 'bad' ? 'border-bad' : ''}`}
         >
-          <h2 className="mb-3 text-lg leading-snug font-semibold">{q.prompt}</h2>
+          <h2 className="mb-3 text-lg leading-snug font-semibold">
+            <MathText>{q.prompt}</MathText>
+          </h2>
           <div className="grid gap-2 sm:grid-cols-2">
             {order.map((k, pos) => (
               <Button
@@ -506,7 +520,7 @@ function Game({ questions, onRestart }: { questions: SingleQuestion[]; onRestart
                 className="min-h-12 py-2 text-sm disabled:opacity-50"
               >
                 <span className="text-muted w-4 shrink-0 text-xs">{pos + 1}</span>
-                {q.options[k].text}
+                <MathText>{q.options[k].text}</MathText>
               </Button>
             ))}
           </div>

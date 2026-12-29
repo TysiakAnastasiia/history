@@ -4,7 +4,10 @@ import type { SubjectId } from './subjects'
 export type Theme = 'system' | 'light' | 'dark'
 
 export interface Profile {
+  /** усього, з усіх предметів */
   xp: number
+  /** XP за предметами: від них залежать звання */
+  xpBy: Partial<Record<SubjectId, number>>
   /** рекорд бліцу */
   blitz: number
   /** найдовша серія правильних відповідей */
@@ -50,6 +53,7 @@ export interface Profile {
 
 export const DEFAULT_PROFILE: Profile = {
   xp: 0,
+  xpBy: {},
   blitz: 0,
   bestStreak: 0,
   read: [],

@@ -3,6 +3,14 @@ import { Icon } from '../components/Icon'
 import { BackBar, Screen, Title } from '../components/ui'
 import { useProfile } from '../lib/profile'
 import { gamesOf } from '../lib/games'
+import type { SubjectId } from '../lib/subjects'
+
+const ABOUT: Record<SubjectId, string> = {
+  'hist-ua': 'Граючи, повторюєш дати, діячів і терміни.',
+  math: 'Граючи, запам’ятовуєш формули й типові пастки.',
+  ukr: 'Граючи, запам’ятовуєш правила й винятки.',
+  phys: 'Граючи, запам’ятовуєш формули й закони.',
+}
 
 export function Games() {
   const { profile } = useProfile()
@@ -11,10 +19,7 @@ export function Games() {
       <BackBar />
       <Title>Ігри</Title>
       <p className="text-muted">
-        {profile.subject === 'math'
-          ? 'Граючи, запам’ятовуєш формули. '
-          : 'Граючи, повторюєш дати, діячів і терміни. '}
-        З кожною новою темою в іграх автоматично більше матеріалу.
+        {ABOUT[profile.subject]} З кожною новою темою в іграх автоматично більше матеріалу.
       </p>
       <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
         {gamesOf(profile.subject).map((g) => {
