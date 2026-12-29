@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { BackBar, Card, Screen, Title } from '../components/ui'
-import { FUN_FACTS, topicTitle } from '../content'
+import { funFacts, localNumber, topicTitle } from '../content'
+import { MathText } from '../components/MathText'
 import { useProfile } from '../lib/profile'
 
 type Filter = 'all' | 'fav' | number
@@ -9,8 +10,9 @@ type Filter = 'all' | 'fav' | number
 export function Facts() {
   const { profile, update } = useProfile()
   const [filter, setFilter] = useState<Filter>('all')
-  const topics = [...new Set(FUN_FACTS.map((f) => f.topic))].sort((a, b) => a - b)
-  const list = FUN_FACTS.filter((f) =>
+  const facts = funFacts(profile.subject)
+  const topics = [...new Set(facts.map((f) => f.topic))].sort((a, b) => a - b)
+  const list = facts.filter((f) =>
     filter === 'all'
       ? true
       : filter === 'fav'
@@ -46,8 +48,8 @@ export function Facts() {
       <Title>Цікаві факти</Title>
       <div className="flex flex-wrap gap-2">
         {chip('all', 'Усі')}
-        {chip('fav', `★ Обране (${profile.favorites.length})`)}
-        {topics.map((t) => chip(t, `Тема ${t}`))}
+        {chip('fav', `★ Обране (${facts.filter((f) => profile.favorites.includes(f.id)).length})`)}
+        {topics.map((t) => chip(t, `Тема ${localNumber(t)}`))}
       </div>
       {list.length === 0 && (
         <p className="text-muted mt-4">
@@ -59,7 +61,9 @@ export function Facts() {
         return (
           <Card key={f.id}>
             <div className="flex gap-3">
-              <p className="flex-1 leading-relaxed">{f.text}</p>
+              <p className="flex-1 leading-relaxed">
+                <MathText>{f.text}</MathText>
+              </p>
               <button
                 onClick={() => toggleFav(f.id)}
                 aria-label={fav ? 'Прибрати з обраного' : 'Додати в обране'}

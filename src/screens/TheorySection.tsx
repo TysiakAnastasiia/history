@@ -1,10 +1,12 @@
 import { use, useState } from 'react'
 import { Navigate, useParams } from 'react-router-dom'
+import { FormulaCard } from '../components/FormulaCard'
 import { MapExplorer } from '../components/MapExplorer'
+import { MathText } from '../components/MathText'
 import { MediaFigure } from '../components/MediaFigure'
 import { Quiz } from '../components/Quiz'
 import { BackBar, Button, Card, LinkButton, Screen } from '../components/ui'
-import { BY_ID, hasTopic, loadPack, topicTitle } from '../content'
+import { BY_ID, hasTopic, loadPack, sectionKey, topicTitle } from '../content'
 import type { TopicPack } from '../lib/schema'
 import { useProfile } from '../lib/profile'
 
@@ -28,7 +30,10 @@ function SectionView({ pack, idx }: { pack: TopicPack; idx: number }) {
   const nextSection = pack.theory[idx + 1]
   const check = s.check.map((id) => BY_ID[id]).filter(Boolean)
   const markRead = () =>
-    update((p) => (p.read.includes(s.id) ? p : { ...p, read: [...p.read, s.id] }))
+    update((p) => {
+      const key = sectionKey(n, s.id)
+      return p.read.includes(key) ? p : { ...p, read: [...p.read, key] }
+    })
   const after = nextSection ? `/topic/${n}/theory/${nextSection.id}` : `/topic/${n}`
   const afterLabel = nextSection ? 'Наступний розділ' : 'До теми'
 
@@ -55,9 +60,18 @@ function SectionView({ pack, idx }: { pack: TopicPack; idx: number }) {
             <h1 className="mb-4 text-2xl font-semibold">{s.title}</h1>
             <div className="flex flex-col gap-3 text-[1.05rem] leading-relaxed">
               {s.body.map((p, k) => (
-                <p key={k}>{p}</p>
+                <p key={k}>
+                  <MathText>{p}</MathText>
+                </p>
               ))}
             </div>
+            {s.cards && (
+              <div className="mt-5 flex flex-col gap-4">
+                {s.cards.map((c) => (
+                  <FormulaCard key={c.title} card={c} />
+                ))}
+              </div>
+            )}
             {s.media && s.media.length > 0 && (
               <div className="mt-5 grid gap-5 sm:grid-cols-2">
                 {s.media.map((m) => (
@@ -73,7 +87,7 @@ function SectionView({ pack, idx }: { pack: TopicPack; idx: number }) {
             {s.remember && (
               <div className="bg-accent/15 border-accent mt-5 rounded-2xl border-l-4 p-4">
                 <div className="text-sm font-semibold">Запам’ятай</div>
-                {s.remember}
+                <MathText>{s.remember}</MathText>
               </div>
             )}
           </Card>
@@ -88,7 +102,7 @@ function SectionView({ pack, idx }: { pack: TopicPack; idx: number }) {
               Перевір себе · {check.length}
             </Button>
           ) : (
-            <LinkButton to={after} variant="primary">
+            <LinkButton to={after} variant="primary" onClick={markRead}>
               {afterLabel}
             </LinkButton>
           )}

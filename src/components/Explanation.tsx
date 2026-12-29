@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { MAPS } from '../content'
 import type { Question } from '../lib/schema'
 import { LETTERS, type Response } from '../lib/scoring'
+import { MathText } from './MathText'
 
 /** Пояснення: «Коротко», «Чому так», «Чому інші неправильні» / правильна відповідь, «Як запам'ятати», «Читати далі» */
 export function Explanation({
@@ -16,12 +17,29 @@ export function Explanation({
 }) {
   return (
     <dl className="flex flex-col gap-3 leading-relaxed">
-      <Block title="Коротко">{q.short}</Block>
-      <Block title="Чому так">{q.why}</Block>
+      <Block title="Коротко">
+        <MathText>{q.short}</MathText>
+      </Block>
+      <Block title="Чому так">
+        <MathText>{q.why}</MathText>
+      </Block>
+      {q.steps && (
+        <Block title="Розв’язання">
+          <ol className="flex list-decimal flex-col gap-1.5 pl-5">
+            {q.steps.map((s, k) => (
+              <li key={k}>
+                <MathText>{s}</MathText>
+              </li>
+            ))}
+          </ol>
+        </Block>
+      )}
       <Details q={q} response={response} />
       {q.mnemonic && (
         <div className="bg-accent/15 rounded-2xl p-3">
-          <Block title="Як запам’ятати">{q.mnemonic}</Block>
+          <Block title={q.steps || q.quick ? 'Лайфхак' : 'Як запам’ятати'}>
+            <MathText>{q.mnemonic}</MathText>
+          </Block>
         </div>
       )}
       {readMore && q.section && (
@@ -54,8 +72,10 @@ function Details({ q, response }: { q: Question; response: Response }) {
             <ul className="flex flex-col gap-1.5">
               {wrong.map((o) => (
                 <li key={o.k} className={picked.includes(o.k) ? 'text-bad' : ''}>
-                  <b className="font-semibold">{o.text}</b>
-                  {picked.includes(o.k) && ' (твій варіант)'} — {o.note}
+                  <b className="font-semibold">
+                    <MathText>{o.text}</MathText>
+                  </b>
+                  {picked.includes(o.k) && ' (твій варіант)'} — <MathText>{o.note ?? ''}</MathText>
                 </li>
               ))}
             </ul>
@@ -72,10 +92,19 @@ function Details({ q, response }: { q: Question; response: Response }) {
                 <b className="font-semibold">
                   {i + 1} — {LETTERS[q.answer[i]]}:
                 </b>{' '}
-                {t} → {q.right[q.answer[i]]}
+                <MathText>{`${t} → ${q.right[q.answer[i]]}`}</MathText>
               </li>
             ))}
           </ul>
+        </Block>
+      )
+    case 'number':
+      return (
+        <Block title="Правильна відповідь">
+          <b className="font-semibold">
+            {String(q.answer).replace('.', ',')}
+            {q.unit && ` ${q.unit}`}
+          </b>
         </Block>
       )
     case 'mapPick': {

@@ -121,6 +121,7 @@ npm run preview       # переглянути зібраний сайт: http:/
 .github/workflows/
   deploy.yml                   збірка на кожен push, публікація на GitHub Pages
   keepalive.yml                щоденний запит до Supabase, щоб проєкт не «засинав»
+content/math/                  математика: та сама будова (topics.json, topic-NN/)
 content/hist-ua/
   topics.json                  список 32 тем
   topic-NN/                    пакет теми (нова тема = нова папка, підхоплюється автоматично)

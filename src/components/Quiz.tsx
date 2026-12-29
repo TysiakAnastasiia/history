@@ -15,6 +15,7 @@ import { playResult } from '../lib/sound'
 import { rnd, shuffle } from '../lib/util'
 import { Explanation } from './Explanation'
 import { QuestionMedia } from './QuestionMedia'
+import { MathText } from './MathText'
 import { Mascot, type Mood } from './Mascot'
 import { QuestionView } from './QuestionView'
 import { Button, Card } from './ui'
@@ -57,8 +58,17 @@ export function Quiz({ questions, mode = 'learn', game, readMore = true, finish 
   }, [blitz, done])
 
   useEffect(() => {
-    if (blitz && done) update((p) => ({ ...p, blitz: Math.max(p.blitz, good) }))
-  }, [blitz, done, good, update])
+    if (blitz && done) {
+      update((p) =>
+        game === 'blitz'
+          ? { ...p, blitz: Math.max(p.blitz, good) }
+          : {
+              ...p,
+              gameRecords: { ...p.gameRecords, [game]: Math.max(p.gameRecords[game] ?? 0, good) },
+            },
+      )
+    }
+  }, [blitz, done, good, game, update])
 
   const next = useCallback(() => {
     setResponse(null)
@@ -145,7 +155,9 @@ export function Quiz({ questions, mode = 'learn', game, readMore = true, finish 
         </div>
         {q.type !== 'single' && <p className="text-muted mb-1 text-sm">{TYPE_LABEL[q.type]}</p>}
         <QuestionMedia q={q} revealed={revealed} />
-        <h2 className="mb-4 text-xl leading-snug font-semibold">{q.prompt}</h2>
+        <h2 className="mb-4 text-xl leading-snug font-semibold">
+          <MathText>{q.prompt}</MathText>
+        </h2>
         <QuestionView
           q={q}
           response={response}

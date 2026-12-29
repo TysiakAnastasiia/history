@@ -1,5 +1,6 @@
 import { MAPS } from '../content'
 import type { Question } from '../lib/schema'
+import { Figure } from './Figure'
 import { MapView } from './MapView'
 import { MediaFigure } from './MediaFigure'
 
@@ -9,6 +10,7 @@ export function QuestionMedia({ q, revealed }: { q: Question; revealed: boolean 
   return (
     <>
       {q.image && <MediaFigure id={q.image} caption={revealed} className="mb-4" />}
+      {q.figure && <Figure fig={q.figure} className="mb-4" />}
       {q.map && layer && (
         <div className="mb-4">
           <MapView layer={layer} mode="show" show={q.map.show} />

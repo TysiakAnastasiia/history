@@ -79,9 +79,9 @@ export function Login({ sb, onGuest }: { sb: SupabaseClient; onGuest: () => void
                     НМТ · тренажер
                   </p>
                   <h1 className="font-display text-[clamp(3rem,13vw,4.5rem)] leading-[0.92] font-medium tracking-tight">
-                    Історія
+                    Готуйся
                     <br />
-                    <span className="text-accent-text italic">України</span>
+                    <span className="text-accent-text italic">до НМТ</span>
                   </h1>
                 </div>
                 <Mascot size={150} />

@@ -1,6 +1,6 @@
 // Контент вантажиться по темах: одразу — лише покажчик (src/generated/content-index.json),
 // а теорія, питання й карти теми — окремим файлом, коли тему відкривають.
-// Нова тема = нова папка content/hist-ua/topic-NN (покажчик оновлює npm run validate).
+// Нова тема = нова папка content/<предмет>/topic-NN (покажчик оновлює npm run validate).
 import {
   factsFile,
   funFactsFile,
@@ -16,20 +16,38 @@ import {
   type Question,
   type TopicPack,
 } from './lib/schema'
+import {
+  SUBJECTS,
+  subjectOf,
+  localNumber,
+  sectionKey,
+  topicOf,
+  type SubjectId,
+} from './lib/subjects'
 import mediaJson from '../content/hist-ua/media.json'
-import topicsJson from '../content/hist-ua/topics.json'
+import histTopics from '../content/hist-ua/topics.json'
+import mathTopics from '../content/math/topics.json'
 import contentIndex from './generated/content-index.json'
 
-export const TOPICS = topicsFile.parse(topicsJson)
+export { localNumber, sectionKey, subjectOf, topicOf }
+
+/** Усі теми програми з наскрізними номерами: історія 1–32, математика 101–125 */
+const TOPIC_FILES: Partial<Record<SubjectId, unknown>> = { 'hist-ua': histTopics, math: mathTopics }
+const TOPICS = SUBJECTS.flatMap((s) =>
+  topicsFile.parse(TOPIC_FILES[s.id] ?? []).map((t) => ({ ...t, n: s.base + t.n })),
+)
+export const topicsOf = (subject: SubjectId) => TOPICS.filter((t) => subjectOf(t.n).id === subject)
 export const topicTitle = (n: number) => TOPICS.find((t) => t.n === n)?.title ?? `Тема ${n}`
 
 /** Покажчик: які теми мають контент і скільки в них питань і розділів */
 export const INDEX: Record<number, { questions: number; sections: number; journey?: boolean }> =
   Object.fromEntries(Object.entries(contentIndex.topics).map(([n, v]) => [Number(n), v]))
 export const hasTopic = (n: number) => n in INDEX
-
-/** Номер теми з id питання: «hist-ua.t03.q001» → 3 */
-export const topicOf = (id: string) => Number(/\.t(\d+)\./.exec(id)?.[1] ?? 0)
+/** Теми предмета, які вже мають контент */
+export const readyTopics = (subject: SubjectId) =>
+  Object.keys(INDEX)
+    .map(Number)
+    .filter((n) => subjectOf(n).id === subject)
 
 /** Зображення з авторами й ліцензіями (public/media/…) — маленький файл, вантажиться одразу */
 export const MEDIA: Record<string, Media> = Object.fromEntries(
@@ -37,21 +55,30 @@ export const MEDIA: Record<string, Media> = Object.fromEntries(
 )
 
 // Цікаві факти невеликі й потрібні на головній («Факт дня») — вантажимо одразу
-const funFiles: Record<string, unknown> = import.meta.glob('../content/hist-ua/topic-*/fun.json', {
+const funFiles: Record<string, unknown> = import.meta.glob('../content/*/topic-*/fun.json', {
   eager: true,
   import: 'default',
 })
-const dirOf = (path: string) => Number(/topic-(\d+)/.exec(path)![1])
+/** «../content/math/topic-18/fun.json» → 118 */
+function topicOfPath(path: string) {
+  const [, subject, n] = /content\/([^/]+)\/topic-(\d+)/.exec(path)!
+  return (SUBJECTS.find((s) => s.id === subject)?.base ?? 0) + Number(n)
+}
 
-export const FUN_FACTS = Object.entries(funFiles)
-  .flatMap(([path, data]) => funFactsFile.parse(data).map((f) => ({ ...f, topic: dirOf(path) })))
+const ALL_FUN = Object.entries(funFiles)
+  .flatMap(([path, data]) =>
+    funFactsFile.parse(data).map((f) => ({ ...f, topic: topicOfPath(path) })),
+  )
   .sort((a, b) => a.topic - b.topic)
+export const funFacts = (subject: SubjectId) =>
+  ALL_FUN.filter((f) => subjectOf(f.topic).id === subject)
 
 /** «Факт дня»: один і той самий упродовж доби, наступного дня — інший */
-export function factOfDay(date = new Date()) {
-  if (FUN_FACTS.length === 0) return null
+export function factOfDay(subject: SubjectId, date = new Date()) {
+  const facts = funFacts(subject)
+  if (facts.length === 0) return null
   const day = Math.floor(Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()) / 86_400_000)
-  return FUN_FACTS[day % FUN_FACTS.length]
+  return facts[day % facts.length]
 }
 
 // ---- Теми, що вантажаться за потреби ----
@@ -60,18 +87,18 @@ type Loader = () => Promise<unknown>
 // Параметри glob мають бути записані прямо у виклику — Vite розбирає їх статично
 const lazy: Record<string, Loader> = import.meta.glob(
   [
-    '../content/hist-ua/topic-*/facts.json',
-    '../content/hist-ua/topic-*/theory.json',
-    '../content/hist-ua/topic-*/questions.json',
-    '../content/hist-ua/topic-*/maps.json',
-    '../content/hist-ua/topic-*/quotes.json',
-    '../content/hist-ua/topic-*/journey.json',
+    '../content/*/topic-*/facts.json',
+    '../content/*/topic-*/theory.json',
+    '../content/*/topic-*/questions.json',
+    '../content/*/topic-*/maps.json',
+    '../content/*/topic-*/quotes.json',
+    '../content/*/topic-*/journey.json',
   ],
   { import: 'default' },
 )
-const fileOf = (n: number, name: string) =>
-  lazy[`../content/hist-ua/topic-${String(n).padStart(2, '0')}/${name}.json`]?.() ??
-  Promise.resolve([])
+const pathOf = (n: number, name: string) =>
+  `../content/${subjectOf(n).id}/topic-${String(localNumber(n)).padStart(2, '0')}/${name}.json`
+const fileOf = (n: number, name: string) => lazy[pathOf(n, name)]?.() ?? Promise.resolve([])
 
 /** Питання й шари карт уже завантажених тем — для пошуку за id */
 export const BY_ID: Record<string, Question> = {}
@@ -89,15 +116,14 @@ export function loadPack(n: number): Promise<TopicPack> {
       fileOf(n, 'questions'),
       fileOf(n, 'maps'),
       fileOf(n, 'quotes'),
-      lazy[`../content/hist-ua/topic-${String(n).padStart(2, '0')}/journey.json`]?.() ??
-        Promise.resolve(null),
+      lazy[pathOf(n, 'journey')]?.() ?? Promise.resolve(null),
     ]).then(([facts, theory, questions, maps, quotes, journey]) => {
       const pack: TopicPack = {
         topic: n,
         facts: factsFile.parse(facts),
-        funFacts: FUN_FACTS.filter((f) => f.topic === n),
+        funFacts: ALL_FUN.filter((f) => f.topic === n),
         theory: theoryFile.parse(theory),
-        questions: questionsFile.parse(questions),
+        questions: questionsFile.parse(questions).map((q) => ({ ...q, topic: n })),
         maps: mapsFile.parse(maps),
         quotes: quotesFile.parse(quotes),
         journey: journeyFile.parse(journey),
@@ -111,12 +137,8 @@ export function loadPack(n: number): Promise<TopicPack> {
   return p
 }
 
-let all: Promise<TopicPack[]> | null = null
-/** Усі теми з контентом — для бліцу, міксу й пробного НМТ */
-export function loadAll(): Promise<TopicPack[]> {
-  all ??= Promise.all(Object.keys(INDEX).map((n) => loadPack(Number(n))))
-  return all
-}
+/** Усі готові теми предмета — для бліцу, міксу, ігор і пробного НМТ */
+export const loadAll = (subject: SubjectId = 'hist-ua') => loadTopics(readyTopics(subject))
 
 const topicsCache = new Map<string, Promise<TopicPack[]>>()
 /** Лише потрібні теми (наприклад, ті, де є помилки) */
@@ -131,4 +153,15 @@ export function loadTopics(ns: number[]): Promise<TopicPack[]> {
     topicsCache.set(key, p)
   }
   return p
+}
+
+/** Розділи теорії, до яких належать питання «Перевір себе» (для відновлення прогресу) */
+export async function sectionsOfQuestions(ids: string[]): Promise<string[]> {
+  const asked = new Set(ids)
+  const packs = await loadTopics([...asked].map(topicOf))
+  return packs.flatMap((p) =>
+    p.theory
+      .filter((s) => s.check.some((id) => asked.has(id)))
+      .map((s) => sectionKey(p.topic, s.id)),
+  )
 }

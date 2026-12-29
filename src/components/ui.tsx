@@ -50,15 +50,17 @@ export function LinkButton({
   to,
   variant = 'glass',
   className,
+  onClick,
   children,
 }: {
   to: string
   variant?: Variant
   className?: string
+  onClick?: () => void
   children: ReactNode
 }) {
   return (
-    <Link to={to} className={cx(base, variants[variant], className)}>
+    <Link to={to} onClick={onClick} className={cx(base, variants[variant], className)}>
       {children}
     </Link>
   )

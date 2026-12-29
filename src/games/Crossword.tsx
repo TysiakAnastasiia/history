@@ -2,7 +2,7 @@ import { motion } from 'motion/react'
 import { use, useMemo, useRef, useState, type KeyboardEvent } from 'react'
 import { Mascot } from '../components/Mascot'
 import { BackBar, Button, Card, LinkButton, Screen, Title } from '../components/ui'
-import { INDEX, loadAll, topicTitle } from '../content'
+import { loadAll, readyTopics, topicTitle } from '../content'
 import { useProfile } from '../lib/profile'
 import type { TopicPack } from '../lib/schema'
 import { playResult } from '../lib/sound'
@@ -35,7 +35,7 @@ function entriesOf(packs: TopicPack[]): Entry[] {
 
 export function Crossword() {
   const packs = use(loadAll())
-  const topics = Object.keys(INDEX).map(Number)
+  const topics = readyTopics('hist-ua')
   const [mode, setMode] = useState<number | 'mix'>('mix')
   const [seed, setSeed] = useState(0)
   // на вузькому екрані — лише слова до 10 літер, щоб клітинки не були дрібними

@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { ProfileContext } from '../lib/profile'
+import { applyAnswers } from '../lib/progress'
 import { Loading } from './Loading'
 import { DEFAULT_PROFILE, localStore, type Profile, type Store } from '../lib/storage'
 
@@ -59,12 +60,9 @@ export function ProfileProvider({
       const xp = correct ? 10 + Math.min(s - 1, 5) * 2 : 0
       setStreak(s)
       setProfile((p) => ({
-        ...p,
+        ...applyAnswers(p, [{ id: questionId, ok: correct }]),
         xp: p.xp + xp,
         bestStreak: Math.max(p.bestStreak, s),
-        mistakes: correct
-          ? p.mistakes.filter((m) => m !== questionId)
-          : [...new Set([...p.mistakes, questionId])],
       }))
       void store.attempt(questionId, game, correct)
       return xp

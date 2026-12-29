@@ -44,6 +44,52 @@ export const quoteSchema = z.object({
   status,
 })
 
+/**
+ * Рисунок до задачі. Координати довільні (y — вниз), масштаб підбирається сам.
+ * Підписи — звичайний текст.
+ */
+export const figureSchema = z.object({
+  points: z.record(
+    z.string(),
+    z.object({ at: z.tuple([z.number(), z.number()]), label: z.string().optional() }),
+  ),
+  segments: z.array(
+    z.object({
+      from: z.string(),
+      to: z.string(),
+      label: z.string().optional(),
+      dashed: z.boolean().optional(),
+      /** виділити кольором (шукане або головне) */
+      accent: z.boolean().optional(),
+    }),
+  ),
+  angles: z
+    .array(
+      z.object({
+        at: z.string(),
+        from: z.string(),
+        to: z.string(),
+        label: z.string().optional(),
+        right: z.boolean().optional(),
+      }),
+    )
+    .default([]),
+  circles: z.array(z.object({ center: z.string(), r: z.number().positive() })).default([]),
+})
+
+/** Картка «формула → коли → лайфхак → приклад». Формули — KaTeX між знаками $…$ */
+export const cardSchema = z.object({
+  title: text,
+  formula: text,
+  /** коротка формула для гри «Пари формул» (влазить на картку) */
+  pair: text.optional(),
+  /** коли застосовувати */
+  when: text,
+  hack: text.optional(),
+  example: text.optional(),
+  figure: figureSchema.optional(),
+})
+
 const lonLat = z.tuple([z.number().min(-180).max(180), z.number().min(-90).max(90)])
 
 /** «Подорож епохами»: сюжет епохи — персонажі, сцени на карті, бос */
@@ -162,6 +208,8 @@ export const sectionSchema = z.object({
   id,
   title: text,
   body: z.array(text).min(1),
+  /** формули й лайфхаки (математика, фізика) */
+  cards: z.array(cardSchema).optional(),
   remember: text.optional(),
   /** id питань для блоку «Перевір себе» */
   check: z.array(id),
@@ -179,7 +227,8 @@ const option = z.object({
 
 const questionBase = z.object({
   id,
-  topic: z.number().int().min(1).max(32),
+  /** у файлі — номер у предметі; після завантаження — наскрізний (див. subjects.ts) */
+  topic: z.number().int().min(1),
   /** розділ теорії для «Читати далі» */
   section: id.optional(),
   facts: z.array(id).optional(),
@@ -191,6 +240,11 @@ const questionBase = z.object({
   why: text,
   /** «Як запам'ятати» */
   mnemonic: text.optional(),
+  /** розв’язання по кроках (задачі) */
+  steps: z.array(text).min(1).optional(),
+  figure: figureSchema.optional(),
+  /** коротке питання, яке встигають у бліці (для задач; в історії підходять усі) */
+  quick: z.boolean().optional(),
   /** зображення до питання (id з media.json) */
   image: id.optional(),
   /** картосхема до питання: шар і що на ньому показати (без підписів) */
@@ -202,8 +256,9 @@ const index = z.number().int().min(0)
 export const questionSchema = z.discriminatedUnion('type', [
   questionBase.extend({
     type: z.literal('single'),
-    options: z.array(option).length(4),
-    answer: index.max(3),
+    /** 4 варіанти; у математиці на НМТ — 5 */
+    options: z.array(option).min(4).max(5),
+    answer: index.max(4),
   }),
   questionBase.extend({
     type: z.literal('multi3of7'),
@@ -212,16 +267,23 @@ export const questionSchema = z.discriminatedUnion('type', [
   }),
   questionBase.extend({
     type: z.literal('matching'),
-    left: z.array(text).length(4),
+    /** 4 рядки; у математиці на НМТ — 3 */
+    left: z.array(text).min(3).max(4),
     right: z.array(text).length(5),
     /** answer[i] — індекс у right для left[i] */
-    answer: z.array(index.max(4)).length(4),
+    answer: z.array(index.max(4)).min(3).max(4),
   }),
   questionBase.extend({
     type: z.literal('sequence'),
     items: z.array(text).length(4),
     /** правильний порядок: індекси items */
     answer: z.array(index.max(3)).length(4),
+  }),
+  questionBase.extend({
+    /** Коротка відповідь: число (ціле чи десятковий дріб) */
+    type: z.literal('number'),
+    answer: z.number(),
+    unit: text.optional(),
   }),
   questionBase.extend({
     /** «Покажіть на карті»: натиснути потрібну область шару */
@@ -248,6 +310,8 @@ export type Section = z.infer<typeof sectionSchema>
 export type Question = z.infer<typeof questionSchema>
 export type SingleQuestion = Extract<Question, { type: 'single' }>
 export type Media = z.infer<typeof mediaSchema>
+export type Figure = z.infer<typeof figureSchema>
+export type FormulaCard = z.infer<typeof cardSchema>
 export type Quote = z.infer<typeof quoteSchema>
 export type Journey = z.infer<typeof journeySchema>
 export type Look = z.infer<typeof lookEnum>
@@ -264,6 +328,12 @@ export interface TopicPack {
   quotes: Quote[]
   journey: Journey | null
 }
+
+const figureRefs = (f: Figure) => [
+  ...f.segments.flatMap((s) => [s.from, s.to]),
+  ...f.angles.flatMap((a) => [a.at, a.from, a.to]),
+  ...f.circles.map((c) => c.center),
+]
 
 /** Перевірки, які не виражаються схемою: унікальні id і посилання між файлами. */
 export function crossCheck(packs: TopicPack[], media: Media[] = []): string[] {
@@ -332,6 +402,11 @@ export function crossCheck(packs: TopicPack[], media: Media[] = []): string[] {
         if (!mediaIds.has(m)) errors.push(`${where}, розділ ${s.id}: немає зображення «${m}»`)
       for (const m of s.maps ?? [])
         if (!layers.has(m)) errors.push(`${where}, розділ ${s.id}: немає карти «${m}»`)
+      for (const c of s.cards ?? [])
+        if (c.figure && !figureRefs(c.figure).every((x) => x in c.figure!.points))
+          errors.push(
+            `${where}, розділ ${s.id}, «${c.title}»: рисунок посилається на невідому точку`,
+          )
     }
     for (const q of p.questions) {
       if (q.topic !== p.topic) errors.push(`${where}, ${q.id}: topic = ${q.topic}`)
@@ -356,6 +431,13 @@ export function crossCheck(packs: TopicPack[], media: Media[] = []): string[] {
       }
       if (Array.isArray(q.answer) && new Set(q.answer).size !== q.answer.length)
         errors.push(`${where}, ${q.id}: у відповіді повторюються індекси`)
+      const names = q.figure && new Set(Object.keys(q.figure.points))
+      if (names && !figureRefs(q.figure!).every((x) => names.has(x)))
+        errors.push(`${where}, ${q.id}: рисунок посилається на невідому точку`)
+      if (q.type === 'single' && q.answer >= q.options.length)
+        errors.push(`${where}, ${q.id}: немає варіанта ${q.answer}`)
+      if (q.type === 'matching' && q.answer.length !== q.left.length)
+        errors.push(`${where}, ${q.id}: відповідей не стільки, скільки рядків`)
       if (q.type === 'single' || q.type === 'multi3of7') {
         const right = Array.isArray(q.answer) ? q.answer : [q.answer]
         q.options.forEach((o, k) => {

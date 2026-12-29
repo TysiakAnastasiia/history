@@ -3,7 +3,7 @@ import { use, useEffect, useMemo, useRef, useState, type ReactNode } from 'react
 import { MediaFigure } from '../components/MediaFigure'
 import { Quiz } from '../components/Quiz'
 import { BackBar, Button, Card, LinkButton, Screen, Title } from '../components/ui'
-import { BY_ID, INDEX, loadPack, MEDIA, TOPICS } from '../content'
+import { BY_ID, INDEX, loadPack, MEDIA, topicsOf } from '../content'
 import { useProfile } from '../lib/profile'
 import type { Journey as JourneyData, LonLat, Question, TopicPack } from '../lib/schema'
 import { playResult } from '../lib/sound'
@@ -37,7 +37,7 @@ export function Journey() {
 
 function Eras({ onOpen }: { onOpen: (topic: number) => void }) {
   const { profile } = useProfile()
-  const withStory = TOPICS.filter((t) => INDEX[t.n]?.journey)
+  const withStory = topicsOf('hist-ua').filter((t) => INDEX[t.n]?.journey)
   const done = (n: number) => !!profile.gameRecords[bossKey(n)]
   // епоха відкрита, якщо всі попередні епохи із сюжетом пройдено
   const open = (n: number) => withStory.filter((t) => t.n < n).every((t) => done(t.n))
@@ -52,7 +52,7 @@ function Eras({ onOpen }: { onOpen: (topic: number) => void }) {
       </p>
       <ol className="relative mt-2 flex flex-col gap-3 pl-8">
         <span className="bg-line absolute top-2 bottom-2 left-3 w-0.5" aria-hidden />
-        {TOPICS.map((t) => {
+        {topicsOf('hist-ua').map((t) => {
           const story = !!INDEX[t.n]?.journey
           const ok = story && open(t.n)
           const fin = done(t.n)

@@ -8,16 +8,25 @@ import type { Question } from './schema'
  * - matching: для кожного рядка 1–4 індекс букви (null — не вибрано)
  * - sequence: індекси items у вибраному порядку
  * - mapPick: id області на карті
+ * - number: введений текст
  */
 export type Response = number | string | (number | null)[] | null
+
+/** «12,5» → 12.5; порожнє чи не число → null */
+export function parseNumber(s: string): number | null {
+  const t = s.trim().replace(/\s/g, '').replace(',', '.').replace(/^[−–]/, '-')
+  return /^-?(\d+\.?\d*|\.\d+)$/.test(t) ? Number(t) : null
+}
 
 export function maxPoints(q: Question): number {
   switch (q.type) {
     case 'single':
     case 'mapPick':
       return 1
+    case 'number':
+      return 2
     case 'matching':
-      return 4
+      return q.left.length
     case 'sequence':
     case 'multi3of7':
       return 3
@@ -30,6 +39,10 @@ export function score(q: Question, r: Response): number {
     case 'single':
     case 'mapPick':
       return r === q.answer ? 1 : 0
+    case 'number': {
+      const x = parseNumber(String(r))
+      return x !== null && Math.abs(x - q.answer) < 1e-9 ? 2 : 0
+    }
     case 'multi3of7': {
       // 1 бал за кожен правильний варіант; вибрати можна не більше трьох
       const picked = (r as number[]).slice(0, 3)
@@ -56,6 +69,8 @@ export function isComplete(q: Question, r: Response): boolean {
       return typeof r === 'number'
     case 'mapPick':
       return typeof r === 'string'
+    case 'number':
+      return typeof r === 'string' && parseNumber(r) !== null
     case 'multi3of7':
       return (r as number[]).length === 3
     case 'matching':
@@ -71,6 +86,7 @@ export const TYPE_LABEL: Record<Question['type'], string> = {
   sequence: 'Установіть послідовність',
   multi3of7: 'Три правильні відповіді із семи',
   mapPick: 'Покажіть на картосхемі',
+  number: 'Впишіть відповідь',
 }
 
 export const LETTERS = ['А', 'Б', 'В', 'Г', 'Д', 'Е', 'Є']
@@ -84,7 +100,8 @@ export function displayOrder(q: Question, shuffle: (a: number[]) => number[]): n
     case 'sequence':
       return shuffle(q.items.map((_, k) => k))
     case 'matching':
-      return [0, 1, 2, 3]
+      return q.left.map((_, k) => k)
+    case 'number':
     case 'mapPick':
       return []
   }

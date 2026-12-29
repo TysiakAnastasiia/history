@@ -1,23 +1,23 @@
 import { motion } from 'motion/react'
 import { use, useCallback, useEffect, useState } from 'react'
+import { MathText } from '../components/MathText'
 import { Mascot } from '../components/Mascot'
 import { BackBar, Button, Card, LinkButton, Screen, Title } from '../components/ui'
 import { loadAll } from '../content'
 import { useProfile } from '../lib/profile'
-import type { Fact } from '../lib/schema'
+import type { Fact, FormulaCard } from '../lib/schema'
 import { playResult } from '../lib/sound'
 import { shuffle } from '../lib/util'
 import { eventsWithDistinctYears, noYears } from './facts'
 
-/** Картки на пам’ять: 30 секунд запам’ятати, потім знайти пари «дата + подія» */
+/** Картки на пам’ять: 30 секунд запам’ятати, потім знайти пари «дата + подія» чи «формула + назва» */
 const PAIRS = 6
 const MEMORIZE = 30
-const RECORD = 'memory'
 
 interface CardData {
   key: string
   pair: string // id факту: дві картки з однаковим pair — пара
-  kind: 'year' | 'event'
+  kind: 'year' | 'event' | 'formula'
   text: string
 }
 
@@ -32,6 +32,35 @@ function pickPairs(facts: Fact[]): CardData[] {
   )
 }
 
+/** Пари «назва + формула»: беремо лише короткі формули, що влазять на картку */
+const shortCards = (cards: FormulaCard[]) => cards.filter((c) => c.pair)
+const pickFormulas = (cards: FormulaCard[]): CardData[] =>
+  shuffle(
+    shuffle(shortCards(cards))
+      .slice(0, PAIRS)
+      .flatMap((c) => [
+        { key: `${c.title}-f`, pair: c.title, kind: 'formula' as const, text: c.pair! },
+        { key: `${c.title}-n`, pair: c.title, kind: 'event' as const, text: c.title },
+      ]),
+  )
+
+/** Тексти й рекорд для двох варіантів гри */
+const MODES = {
+  dates: {
+    record: 'memory',
+    name: 'Картки на пам’ять',
+    memorize: 'Запам’ятай, яка дата до якої події. Потім картки перевернуться.',
+    play: 'Відкривай по дві картки: дату й подію.',
+  },
+  formulas: {
+    record: 'memory-math',
+    name: 'Пари формул',
+    memorize: 'Запам’ятай, яка формула до якої назви. Потім картки перевернуться.',
+    play: 'Відкривай по дві картки: формулу й назву.',
+  },
+}
+type Mode = keyof typeof MODES
+
 type Phase = 'memorize' | 'play' | 'done'
 
 export function Memory() {
@@ -45,12 +74,42 @@ export function Memory() {
         <p className="text-muted">Поки що замало подій із датами для гри.</p>
       </Screen>
     )
-  return <MemoryRound key={round} facts={facts} onRestart={() => setRound((r) => r + 1)} />
+  return (
+    <MemoryRound
+      key={round}
+      mode="dates"
+      pick={() => pickPairs(facts)}
+      onRestart={() => setRound((r) => r + 1)}
+    />
+  )
 }
 
-function MemoryRound({ facts, onRestart }: { facts: Fact[]; onRestart: () => void }) {
+export function MemoryFormulas() {
+  const cards = use(loadAll('math')).flatMap((p) => p.theory.flatMap((s) => s.cards ?? []))
+  const [round, setRound] = useState(0)
+  return (
+    <MemoryRound
+      key={round}
+      mode="formulas"
+      pick={() => pickFormulas(cards)}
+      onRestart={() => setRound((r) => r + 1)}
+    />
+  )
+}
+
+function MemoryRound({
+  mode,
+  pick,
+  onRestart,
+}: {
+  mode: Mode
+  pick: () => CardData[]
+  onRestart: () => void
+}) {
+  const text = MODES[mode]
+  const RECORD = text.record
   const { profile, update } = useProfile()
-  const [cards] = useState(() => pickPairs(facts))
+  const [cards] = useState(pick)
   const [phase, setPhase] = useState<Phase>('memorize')
   const [left, setLeft] = useState(MEMORIZE)
   const [open, setOpen] = useState<string[]>([]) // відкриті зараз (до 2)
@@ -87,7 +146,7 @@ function MemoryRound({ facts, onRestart }: { facts: Fact[]; onRestart: () => voi
       })
       setPhase('done')
     },
-    [update],
+    [update, RECORD],
   )
 
   const flip = (c: CardData) => {
@@ -139,7 +198,8 @@ function MemoryRound({ facts, onRestart }: { facts: Fact[]; onRestart: () => voi
   return (
     <Screen>
       <BackBar to="/games">
-        Картки на пам’ять{record !== undefined && ` · рекорд: ${record} помилок`}
+        {text.name}
+        {record !== undefined && ` · рекорд: ${record} помилок`}
       </BackBar>
       <div className="flex items-end justify-between gap-4">
         <Title>{phase === 'memorize' ? 'Запам’ятай' : 'Знайди пари'}</Title>
@@ -148,9 +208,7 @@ function MemoryRound({ facts, onRestart }: { facts: Fact[]; onRestart: () => voi
         </span>
       </div>
       <p className="text-muted">
-        {phase === 'memorize'
-          ? 'Запам’ятай, яка дата до якої події. Потім картки перевернуться.'
-          : `Відкривай по дві картки: дату й подію. Помилок: ${mistakes}`}
+        {phase === 'memorize' ? text.memorize : `${text.play} Помилок: ${mistakes}`}
       </p>
 
       <div className="grid grid-cols-3 gap-2.5 sm:grid-cols-4">
@@ -181,6 +239,10 @@ function MemoryRound({ facts, onRestart }: { facts: Fact[]; onRestart: () => voi
                 {faceUp ? (
                   c.kind === 'year' ? (
                     <span className="font-display text-3xl font-medium">{c.text}</span>
+                  ) : c.kind === 'formula' ? (
+                    <span className="text-sm sm:text-base">
+                      <MathText>{c.text}</MathText>
+                    </span>
                   ) : (
                     <span className="text-[0.8rem] leading-snug sm:text-sm">{c.text}</span>
                   )

@@ -6,6 +6,7 @@ import { Mascot } from '../components/Mascot'
 import { QuestionView } from '../components/QuestionView'
 import { BackBar, Button, Card, LinkButton, Screen, Title } from '../components/ui'
 import { loadAll } from '../content'
+import { applyAnswers } from '../lib/progress'
 import { useProfile } from '../lib/profile'
 import type { Question } from '../lib/schema'
 import {
@@ -248,13 +249,11 @@ function Results({
     if (counted.current) return
     counted.current = true
     update((p) => {
-      const right = new Set(tasks.filter((q, k) => points[k] === maxPoints(q)).map((q) => q.id))
-      const wrong = tasks.filter((q) => !right.has(q.id)).map((q) => q.id)
+      const answers = tasks.map((q, k) => ({ id: q.id, ok: points[k] === maxPoints(q) }))
       return {
-        ...p,
+        ...applyAnswers(p, answers),
         xp: p.xp + total * 5,
         examBest: Math.max(p.examBest, total),
-        mistakes: [...new Set([...p.mistakes.filter((m) => !right.has(m)), ...wrong])],
       }
     })
     // eslint-disable-next-line react-hooks/exhaustive-deps

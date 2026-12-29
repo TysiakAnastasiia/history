@@ -11,7 +11,7 @@ import { Hangman } from './games/Hangman'
 import { Journey } from './games/Journey'
 import { WhoAmI } from './games/WhoAmI'
 import { WhoSaid } from './games/WhoSaid'
-import { Memory } from './games/Memory'
+import { Memory, MemoryFormulas } from './games/Memory'
 import { useProfile } from './lib/profile'
 import { Blitz } from './screens/Blitz'
 import { Exam } from './screens/Exam'
@@ -20,6 +20,7 @@ import { Games } from './screens/Games'
 import { Home } from './screens/Home'
 import { Mistakes } from './screens/Mistakes'
 import { Mix } from './screens/Mix'
+import { ProfileScreen } from './screens/ProfileScreen'
 import { TheorySection } from './screens/TheorySection'
 import { Topic } from './screens/Topic'
 import { TopicQuiz } from './screens/TopicQuiz'
@@ -38,7 +39,8 @@ export default function App() {
       <Suspense fallback={<Loading text="Завантажуємо тему…" />}>
         <Routes>
           <Route path="/" element={<Home />} />
-          <Route path="/topics" element={<Topics />} />
+          <Route path="/profile" element={<ProfileScreen />} />
+          <Route path="/topics/:subject?" element={<Topics />} />
           <Route path="/topic/:n" element={<Topic />} />
           {/* key: новий запуск тренування при зміні режиму (усі / помилки) */}
           <Route path="/topic/:n/quiz" element={<TopicQuiz key={pathname + search} />} />
@@ -49,6 +51,7 @@ export default function App() {
           <Route path="/mistakes" element={<Mistakes />} />
           <Route path="/facts" element={<Facts />} />
           <Route path="/games/memory" element={<Memory />} />
+          <Route path="/games/formulas" element={<MemoryFormulas />} />
           <Route path="/games/hangman" element={<Hangman />} />
           <Route path="/games/chronology" element={<Chronology />} />
           <Route path="/games/whoami" element={<WhoAmI />} />

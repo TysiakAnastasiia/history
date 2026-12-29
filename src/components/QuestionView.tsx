@@ -1,7 +1,8 @@
 import type { Question } from '../lib/schema'
-import { LETTERS, type Response } from '../lib/scoring'
+import { LETTERS, maxPoints, score, type Response } from '../lib/scoring'
 import { MAPS } from '../content'
 import { MapView } from './MapView'
+import { MathText } from './MathText'
 import { Button } from './ui'
 
 interface Props {
@@ -44,7 +45,9 @@ export function QuestionView({ q, response, onChange, revealed, order }: Props) 
                 onClick={() => onChange(k)}
               >
                 <span className="text-muted w-4 shrink-0 text-sm">{pos + 1}</span>
-                {q.options[k].text}
+                <span className="min-w-0">
+                  <MathText>{q.options[k].text}</MathText>
+                </span>
               </Button>
             )
           })}
@@ -83,7 +86,9 @@ export function QuestionView({ q, response, onChange, revealed, order }: Props) 
                 onClick={() => toggle(k)}
               >
                 <span className="text-muted w-4 shrink-0 text-sm">{pos + 1}</span>
-                {q.options[k].text}
+                <span className="min-w-0">
+                  <MathText>{q.options[k].text}</MathText>
+                </span>
                 {on && <span className="ml-auto">✓</span>}
               </Button>
             )
@@ -93,7 +98,7 @@ export function QuestionView({ q, response, onChange, revealed, order }: Props) 
     }
 
     case 'matching': {
-      const pairs = (response as (number | null)[] | null) ?? [null, null, null, null]
+      const pairs = (response as (number | null)[] | null) ?? q.left.map(() => null)
       const set = (row: number, letter: number) =>
         onChange(pairs.map((x, i) => (i === row ? (x === letter ? null : letter) : x)))
       return (
@@ -102,7 +107,9 @@ export function QuestionView({ q, response, onChange, revealed, order }: Props) 
             {q.right.map((t, k) => (
               <li key={k} className="flex gap-3">
                 <b className="w-5 shrink-0">{LETTERS[k]}</b>
-                {t}
+                <span className="min-w-0">
+                  <MathText>{t}</MathText>
+                </span>
               </li>
             ))}
           </ol>
@@ -110,7 +117,9 @@ export function QuestionView({ q, response, onChange, revealed, order }: Props) 
             <div key={row} className="flex flex-col gap-2">
               <div className="flex gap-3">
                 <b className="w-5 shrink-0">{row + 1}</b>
-                {t}
+                <span className="min-w-0">
+                  <MathText>{t}</MathText>
+                </span>
               </div>
               <div className="flex gap-2 pl-8" role="group" aria-label={`Відповідь для ${row + 1}`}>
                 {q.right.map((_, k) => {
@@ -141,6 +150,32 @@ export function QuestionView({ q, response, onChange, revealed, order }: Props) 
             </div>
           ))}
         </div>
+      )
+    }
+
+    case 'number': {
+      const ok = revealed && score(q, response) === maxPoints(q)
+      return (
+        <label className="flex flex-col gap-2">
+          <span className="text-muted text-sm">
+            Ціле число або десятковий дріб, наприклад 12 чи 2,5
+          </span>
+          <span className="flex items-center gap-3">
+            <input
+              value={typeof response === 'string' ? response : ''}
+              onChange={(e) => onChange(e.target.value || null)}
+              disabled={revealed}
+              inputMode="decimal"
+              autoComplete="off"
+              maxLength={12}
+              placeholder="Відповідь"
+              className={`glass focus-visible:outline-fg min-h-14 w-full min-w-0 rounded-2xl px-5 text-xl tabular-nums focus-visible:outline-2 focus-visible:outline-offset-2 ${
+                revealed ? (ok ? 'border-accent!' : 'border-bad!') : ''
+              }`}
+            />
+            {q.unit && <span className="text-muted shrink-0">{q.unit}</span>}
+          </span>
+        </label>
       )
     }
 

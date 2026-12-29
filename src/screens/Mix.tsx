@@ -2,13 +2,15 @@ import { use, useState } from 'react'
 import { Quiz } from '../components/Quiz'
 import { BackBar, Button, LinkButton, Screen } from '../components/ui'
 import { loadAll } from '../content'
+import { useProfile } from '../lib/profile'
 import { shuffle } from '../lib/util'
 
 const ROUND = 15
 
 /** Міксований режим: випадкові питання з усіх тем і всіх типів, з поясненнями */
 export function Mix() {
-  const all = use(loadAll()).flatMap((p) => p.questions)
+  const { profile } = useProfile()
+  const all = use(loadAll(profile.subject)).flatMap((p) => p.questions)
   const [round, setRound] = useState(() => ({
     n: 0,
     questions: shuffle(all).slice(0, ROUND),
