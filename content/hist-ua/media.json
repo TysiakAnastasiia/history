@@ -283,7 +283,7 @@
   {
     "id": "t05-kamianets",
     "file": "t05/kamianets.webp",
-    "title": "Кам’янець-Подільська фортеця",
+    "title": "Кам’янець-Подільська фортеця (XIV–XVI ст.)",
     "author": "Rbrechko",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -292,7 +292,7 @@
   {
     "id": "t05-bartholomew",
     "file": "t05/bartholomew.webp",
-    "title": "Костел Святого Варфоломія в Дрогобичі",
+    "title": "Костел Святого Варфоломія в Дрогобичі (1392–XV ст.)",
     "author": "Romankravchuk",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -301,7 +301,7 @@
   {
     "id": "t05-lutsk",
     "file": "t05/lutsk.webp",
-    "title": "Луцький замок (замок Любарта)",
+    "title": "Луцький замок (замок Любарта, друга половина XIV ст.)",
     "author": "Nataliya Shestakova",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -310,7 +310,7 @@
   {
     "id": "t05-sudak",
     "file": "t05/sudak.webp",
-    "title": "Генуезька фортеця в Судаку",
+    "title": "Генуезька фортеця в Судаку (1371–1469)",
     "author": "Artem Topchiy (Art-top)",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
@@ -319,7 +319,7 @@
   {
     "id": "t05-palanok",
     "file": "t05/palanok.webp",
-    "title": "Замок Паланок у Мукачеві",
+    "title": "Замок Паланок у Мукачеві (XIV–XVII ст.)",
     "author": "Vasil stecko",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
@@ -328,7 +328,7 @@
   {
     "id": "t05-khotyn",
     "file": "t05/khotyn.webp",
-    "title": "Хотинська фортеця",
+    "title": "Хотинська фортеця (XIII–XVI ст.)",
     "author": "Rbrechko",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -337,7 +337,7 @@
   {
     "id": "t05-bakhchysarai",
     "file": "t05/bakhchysarai.webp",
-    "title": "Ханський палац у Бахчисараї",
+    "title": "Ханський палац у Бахчисараї (XVI–XVII ст.)",
     "author": "Tiia Monto",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
@@ -355,7 +355,7 @@
   {
     "id": "t05-medzhybizh",
     "file": "t05/medzhybizh.webp",
-    "title": "Меджибізький замок",
+    "title": "Меджибізький замок (друга половина XIV – перша половина XVI ст.)",
     "author": "Катерина Байдужа (SvartKat)",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -441,7 +441,7 @@
   {
     "id": "t06-ostrozky",
     "file": "t06/ostrozky.webp",
-    "title": "Василь-Костянтин Острозький, портрет (фрагмент)",
+    "title": "Василь-Костянтин Острозький, портрет XVI ст. (фрагмент)",
     "author": "Unknown authorUnknown author",
     "license": "Public domain",
     "source": "https://commons.wikimedia.org/wiki/File:Kanstantyn_Vasil_Astroski._%D0%9A%D0%B0%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D1%8B%D0%BD_%D0%92%D0%B0%D1%81%D1%96%D0%BB%D1%8C_%D0%90%D1%81%D1%82%D1%80%D0%BE%D1%81%D0%BA%D1%96_(XVI).jpg"
@@ -457,7 +457,7 @@
   {
     "id": "t06-vyshnevetsky",
     "file": "t06/vyshnevetsky.webp",
-    "title": "Дмитро Вишневецький (Байда), портрет XVIII ст. (фрагмент)",
+    "title": "Дмитро Вишневецький (Байда), уявний портрет XVIII ст. (фрагмент)",
     "author": "Unknown artistUnknown artist",
     "license": "Public domain",
     "source": "https://commons.wikimedia.org/wiki/File:Dmytro_%27Baida%27_Vyshnevetsky_(Portrait,_18th_century,_National_Museum_of_the_History_of_Ukraine).png"
@@ -465,7 +465,7 @@
   {
     "id": "t06-potii",
     "file": "t06/potii.webp",
-    "title": "Іпатій Потій, портрет (фрагмент)",
+    "title": "Іпатій Потій, портрет XVII ст. (фрагмент)",
     "author": "anonymous",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
@@ -532,7 +532,7 @@
   {
     "id": "t07-mohyla",
     "file": "t07/mohyla.webp",
-    "title": "Митрополит Петро Могила",
+    "title": "Митрополит Петро Могила, портрет XVII ст.",
     "author": "Невідомий автор",
     "license": "Public domain",
     "source": "https://commons.wikimedia.org/wiki/File:Petro_Mohyla-_big.jpg"
@@ -627,7 +627,7 @@
   {
     "id": "t08-tymish",
     "file": "t08/tymish.webp",
-    "title": "Тиміш Хмельницький",
+    "title": "Тиміш Хмельницький, портрет невідомого автора",
     "author": "Невідомий автор",
     "license": "Public domain",
     "source": "https://commons.wikimedia.org/wiki/File:Xm_Tym.jpg"
@@ -712,15 +712,15 @@
     "id": "t09-pokrovsky",
     "file": "t09/pokrovsky.webp",
     "title": "Покровський собор у Харкові (1689)",
-    "author": "Ekaterina Polischuk",
+    "author": "Константинъ",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D0%BA%D1%80%D0%BE%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%B7%D0%B8%D0%BC%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE_%D0%B2%D0%B5%D1%87%D0%BE%D1%80%D0%B0.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:63-101-1002_%D0%9F%D0%BE%D0%BA%D1%80%D0%BE%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80._%D0%A5%D0%B0%D1%80%D0%BA%D1%96%D0%B2.jpg"
   },
   {
     "id": "t09-doroshenko",
     "file": "t09/doroshenko.webp",
-    "title": "Петро Дорошенко. Портрет невідомого автора",
+    "title": "Петро Дорошенко. Портрет XIX ст., невідомий автор",
     "author": "Невідомий автор",
     "license": "Public domain",
     "source": "https://commons.wikimedia.org/wiki/File:Petro_Doroshenko_19.jpg"
@@ -746,7 +746,7 @@
   {
     "id": "t10-apostol",
     "file": "t10/apostol.webp",
-    "title": "Гетьман Данило Апостол, портрет",
+    "title": "Гетьман Данило Апостол, гравюра 1728–1730 рр.",
     "author": "Невідомий автор",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -755,7 +755,7 @@
   {
     "id": "t10-prokopovych",
     "file": "t10/prokopovych.webp",
-    "title": "Феофан Прокопович, портрет",
+    "title": "Феофан Прокопович, гравюра XVIII ст.",
     "author": "Невідомий автор",
     "license": "Public domain",
     "source": "https://commons.wikimedia.org/wiki/File:%D0%A4%D0%B5%D0%BE%D1%84%D0%B0%D0%BD_%D0%9F%D1%80%D0%BE%D0%BA%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%87.jpg"
@@ -771,7 +771,7 @@
   {
     "id": "t10-mazepa",
     "file": "t10/mazepa.webp",
-    "title": "Гетьман Іван Мазепа, портрет",
+    "title": "Гетьман Іван Мазепа, портрет XVIII ст. (репродукція початку XX ст.)",
     "author": "Невідомий автор",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
