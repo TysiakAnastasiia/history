@@ -80,10 +80,11 @@
   {
     "id": "t03-pantocrator",
     "file": "t03/pantocrator.webp",
-    "title": "Мозаїка Христа Вседержителя в куполі Софійського собору (перша половина XI ст.)",
-    "author": "невідомий майстер (XI ст.)",
-    "license": "Суспільне надбання",
-    "source": "https://commons.wikimedia.org/wiki/File:Christ_Pantocrator_Kiev.jpg"
+    "title": "Мозаїка Христа Вседержителя в головній бані Софійського собору (перша половина XI ст.), фрагмент фото",
+    "author": "Rasal Hague",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BD%D1%82%D0%BE%D0%BA%D1%80%D0%B0%D1%82%D0%BE%D1%80_(20210903).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   {
     "id": "t03-izbornyk",
@@ -112,7 +113,7 @@
   {
     "id": "t03-tryzub",
     "file": "t03/tryzub.webp",
-    "title": "Тризуб — знак князя Володимира — на камені з Десятинної церкви",
+    "title": "Тризуб — знак князя Володимира — на цеглині з Десятинної церкви",
     "author": "невідомий автор",
     "license": "Суспільне надбання",
     "source": "https://commons.wikimedia.org/wiki/File:Tryzub_(Church_of_the_Tithes).jpg"
@@ -198,9 +199,9 @@
     "id": "t02-solokha-comb",
     "file": "t02/solokha-comb.webp",
     "title": "Золотий гребінь із кургану Солоха (кінець V – початок IV ст. до н. е.)",
-    "author": "Levan Ramishvili",
+    "author": "Невідомий автор",
     "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Scythian_gold_comb_with_the_image_of_a_battle_scene,_from_the_Solokha_kurgan,_430-390_BC_(47362587962).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Scythian_comb.jpg"
   },
   {
     "id": "t02-pectoral",
@@ -229,13 +230,21 @@
     "source": "https://commons.wikimedia.org/wiki/File:Chersonesos_Taurica-2009.jpg"
   },
   {
+    "id": "t02-mizyn-bracelet",
+    "file": "t02/mizyn-bracelet.webp",
+    "title": "Мізинський браслет із бивня мамонта, рисунок 1925 р.",
+    "author": "Невідомий автор",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%B7%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%B1%D1%80%D0%B0%D1%81%D0%BB%D0%B5%D1%82_%D0%91%D1%8E%D0%BB%D0%B5%D1%82%D0%B5%D0%BD%D1%8C_%D0%9A%D0%B0%D0%B1%D1%96%D0%BD%D0%B5%D1%82%D1%83_%D0%B0%D0%BD%D1%82%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%BE%D0%B3%D1%96%D1%97_%D1%82%D0%B0_%D0%B5%D1%82%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D1%96%D1%97_(1925,_%D1%82%D0%B8%D1%82%D1%83%D0%BB).png"
+  },
+  {
     "id": "t04-uspensky-volodymyr",
     "file": "t04/uspensky-volodymyr.webp",
     "title": "Успенський собор у Володимирі (1160)",
-    "author": "Petro Vlasenko",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Dormition_volyn.jpg"
+    "author": "Viacheslav Galievskyi",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Volodymyr-Volynskyi_Volynska-complex_Cathedral_of_the_Dormition_of_the_Theotokos-1.jpg"
   },
   {
     "id": "t04-pantaleon",
@@ -351,5 +360,480 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Medzhybizh_Castle.jpg"
+  },
+  {
+    "id": "t05-stanylia",
+    "file": "t05/stanylia.webp",
+    "title": "Ікона «Юрій Змієборець» зі Станилі біля Дрогобича (початок XIV ст.)",
+    "author": "Невідомий автор",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Georges_de_Lydda.jpg"
+  },
+  {
+    "id": "t05-pidhorodtsi",
+    "file": "t05/pidhorodtsi.webp",
+    "title": "Ікона Богородиці з пророками з церкви в Підгородцях",
+    "author": "Невідомий іконописець",
+    "license": "Суспільне надбання",
+    "source": "https://istzno.dp.ua/news/perelik-pamyatok-arhitekturi-ta-obra"
+  },
+  {
+    "id": "t06-uspenska",
+    "file": "t06/uspenska.webp",
+    "title": "Ансамбль Успенської церкви у Львові з вежею Корнякта (кінець XVI – початок XVII ст.), сучасний вигляд",
+    "author": "Konstantin Brizhnichenko",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%BD%D1%81%D0%B0%D0%BC%D0%B1%D0%BB%D1%8C_%D0%A3%D1%81%D0%BF%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D1%86%D0%B5%D1%80%D0%BA%D0%B2%D0%B8_%D0%9B%D1%8C%D0%B2%D1%96%D0%B2_01.jpg"
+  },
+  {
+    "id": "t06-korniakt-house",
+    "file": "t06/korniakt-house.webp",
+    "title": "Будинок Корнякта на площі Ринок у Львові (кінець XVI ст.), сучасний вигляд",
+    "author": "Aeou",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:6_Market_Square,_Lviv_(01).jpg"
+  },
+  {
+    "id": "t06-chorna",
+    "file": "t06/chorna.webp",
+    "title": "Чорна кам’яниця на площі Ринок у Львові (кінець XVI ст.), сучасний вигляд",
+    "author": "Neovitaha777",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9B%D1%8C%D0%B2%D1%96%D0%B2_%D0%A7%D0%BE%D1%80%D0%BD%D0%B0_%D0%BA%D0%B0%D0%BC%27%D1%8F%D0%BD%D0%B8%D1%86%D1%8F.JPG"
+  },
+  {
+    "id": "t06-potelych",
+    "file": "t06/potelych.webp",
+    "title": "Церква Зішестя Святого Духа в Потеличі (початок XVI ст.), сучасний вигляд",
+    "author": "Rbrechko",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:46-227-0064_Potelych_Wooden_Church_RB.jpg"
+  },
+  {
+    "id": "t06-ostroh",
+    "file": "t06/ostroh.webp",
+    "title": "Кругла (Нова) вежа Острозького замку (кінець XVI ст.), сучасний вигляд",
+    "author": "Anastasia.Yakovchukkk",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D1%83%D0%B3%D0%BB%D0%B0(%D0%9D%D0%BE%D0%B2%D0%B0)_%D0%B2%D0%B5%D0%B6%D0%B0_%D0%B2_%D0%9E%D1%81%D1%82%D1%80%D0%BE%D0%B7%D1%96.jpg"
+  },
+  {
+    "id": "t06-peresop",
+    "file": "t06/peresop.webp",
+    "title": "Мініатюра з євангелістом у Пересопницькому Євангелії (1556–1561)",
+    "author": "Федуско із Самбора",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Peresopnytske_Gospel_04.jpg"
+  },
+  {
+    "id": "t06-biblia",
+    "file": "t06/biblia.webp",
+    "title": "Титульна сторінка Острозької Біблії (1581)",
+    "author": "Ivan Fyodorov",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Ostrog_Bible,_title_page,_1581.jpg"
+  },
+  {
+    "id": "t06-ostrozky",
+    "file": "t06/ostrozky.webp",
+    "title": "Василь-Костянтин Острозький, портрет (фрагмент)",
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Kanstantyn_Vasil_Astroski._%D0%9A%D0%B0%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D1%8B%D0%BD_%D0%92%D0%B0%D1%81%D1%96%D0%BB%D1%8C_%D0%90%D1%81%D1%82%D1%80%D0%BE%D1%81%D0%BA%D1%96_(XVI).jpg"
+  },
+  {
+    "id": "t06-smotrytsky",
+    "file": "t06/smotrytsky.webp",
+    "title": "Мелетій Смотрицький, портрет XVIII ст. (фрагмент)",
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Mialeci_Smatrycki._%D0%9C%D1%8F%D0%BB%D0%B5%D1%86%D1%96_%D0%A1%D0%BC%D0%B0%D1%82%D1%80%D1%8B%D1%86%D0%BA%D1%96_(XVIII).jpg"
+  },
+  {
+    "id": "t06-vyshnevetsky",
+    "file": "t06/vyshnevetsky.webp",
+    "title": "Дмитро Вишневецький (Байда), портрет XVIII ст. (фрагмент)",
+    "author": "Unknown artistUnknown artist",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Dmytro_%27Baida%27_Vyshnevetsky_(Portrait,_18th_century,_National_Museum_of_the_History_of_Ukraine).png"
+  },
+  {
+    "id": "t06-potii",
+    "file": "t06/potii.webp",
+    "title": "Іпатій Потій, портрет (фрагмент)",
+    "author": "anonymous",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hipacy_Pociej.png"
+  },
+  {
+    "id": "t06-korniakt-yard",
+    "file": "t06/korniakt-yard.webp",
+    "title": "Італійський дворик будинку Корнякта у Львові",
+    "author": "SkrylnykVikk22",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:1_%D0%86%D1%82%D0%B0%D0%BB%D1%96%D0%B9%D1%81%D1%8C%D0%BA%D0%B5_%D0%BF%D0%BE%D0%B4%D0%B2%D1%96%D1%80%27%D1%8F.jpg"
+  },
+  {
+    "id": "t06-uspinnia",
+    "file": "t06/uspinnia.webp",
+    "title": "Ікона «Успіння Богородиці», Олексій Горошкович, 1547",
+    "author": "Олексій Горошкович",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%86%D0%BA%D0%BE%D0%BD%D0%B0_%D0%A3%D1%81%D0%BF%D1%96%D0%BD%D0%BD%D1%8F_%D0%91%D0%BE%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B8%D1%86%D1%96_%D0%B0%D0%B2%D1%82%D0%BE%D1%80%D1%81%D1%82%D0%B2%D0%B0_%D0%9E%D0%BB%D0%B5%D0%BA%D1%81%D1%96%D1%8F_%D0%93%D0%BE%D1%80%D0%BE%D1%88%D0%BA%D0%BE%D0%B2%D0%B8%D1%87%D0%B0_%D1%96%D0%B7_%D1%86%D0%B5%D1%80%D0%BA%D0%B2%D0%B8_%D1%83_%D0%A1%D0%BC%D1%96%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%D1%83_%D0%BD%D0%B0%D0%B4_%D0%A1%D1%8F%D0%BD%D0%BE%D0%BC,_%D1%81%D0%B5%D1%80%D0%B5%D0%B4%D0%B8%D0%BD%D0%B0_XVI_%D1%81%D1%82.jpg"
+  },
+  {
+    "id": "t06-apostol",
+    "file": "t06/apostol.webp",
+    "title": "Гравюра «Євангеліст Лука» зі львівського «Апостола» Івана Федоровича, 1574 (фрагмент розвороту)",
+    "author": "Іван Федорович (друкар)",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Ivan_Fedorov_-_Lviv_Apostol_(1574)_Saint_Luke_woodcut_and_opening_spread_-_Vetka_Museum.jpg"
+  },
+  {
+    "id": "t07-zbarazkyi",
+    "file": "t07/zbarazkyi.webp",
+    "title": "Портрет князя Криштофа Збаразького (після 1622 р.)",
+    "author": "Невідомий автор",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Polish_nobleman_Krzysztof_Zbaraski.jpg"
+  },
+  {
+    "id": "t07-virshi",
+    "file": "t07/virshi.webp",
+    "title": "Петро Конашевич-Сагайдачний, гравюра з книги «Вірші на жалісний погреб…» (1622)",
+    "author": "Невідомий автор",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Ukrainian_Hetman_Sahaidachny.jpg"
+  },
+  {
+    "id": "t07-kafa",
+    "file": "t07/kafa.webp",
+    "title": "Здобуття Кафи козаками, гравюра з «Віршів на жалісний погреб…» (1622)",
+    "author": "Невідомий автор",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Ukrainian_cossacks_conquer_Feodosia.png"
+  },
+  {
+    "id": "t07-pidhirtsi",
+    "file": "t07/pidhirtsi.webp",
+    "title": "Замок у Підгірцях (1635–1640)",
+    "author": "Rbrechko",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:46-203-0010_Pidhirtsi_Palace_RB.jpg"
+  },
+  {
+    "id": "t07-mohyla",
+    "file": "t07/mohyla.webp",
+    "title": "Митрополит Петро Могила",
+    "author": "Невідомий автор",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Petro_Mohyla-_big.jpg"
+  },
+  {
+    "id": "t07-subotiv",
+    "file": "t07/subotiv.webp",
+    "title": "Іллінська церква в Суботові (1653)",
+    "author": "Julia_Turchenko",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%86%D0%BB%D0%BB%D1%96%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D1%86%D0%B5%D1%80%D0%BA%D0%B2%D0%B0,_%D0%A1%D1%83%D0%B1%D0%BE%D1%82%D1%96%D0%B2.JPG"
+  },
+  {
+    "id": "t07-boim",
+    "file": "t07/boim.webp",
+    "title": "Каплиця Боїмів у Львові (1609–1617)",
+    "author": "Red 81",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lwow_kaplica_Boimow_2.jpg"
+  },
+  {
+    "id": "t08-subotiv",
+    "file": "t08/subotiv.webp",
+    "title": "Іллінська церква в Суботові (1653), родова усипальниця Хмельницьких",
+    "author": "Maxim Gavrilyuk",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Illinska_Church_in_Subotiv-2022.jpg"
+  },
+  {
+    "id": "t08-kysil",
+    "file": "t08/kysil.webp",
+    "title": "Адам Кисіль. Ілюстрація з альбому «З української старовини» (1900)",
+    "author": "S. I. Vasyl'kovs'ky / Nikolai Samokysh",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:From_Ukrainian_antiquities_-_llustration_3.jpg"
+  },
+  {
+    "id": "t08-bohun",
+    "file": "t08/bohun.webp",
+    "title": "Пам’ятний знак Іванові Богуну",
+    "author": "NewRock(Anna)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bogunivan.jpg"
+  },
+  {
+    "id": "t08-berestechko",
+    "file": "t08/berestechko.webp",
+    "title": "Битва під Берестечком. Картина Франциска Смуглевича",
+    "author": "Franciszek Smuglewicz",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Franciszek_Smuglewicz_-_Bitwa_pod_Beresteczkiem.jpg"
+  },
+  {
+    "id": "t08-batih",
+    "file": "t08/batih.webp",
+    "title": "Пам’ятник на честь Батозької битви 1652 р. біля Четвертинівки",
+    "author": "Андрій Стебелєв",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Batig_Battle_Monument_near_Chetvertynivka_1_Ukraine.JPG"
+  },
+  {
+    "id": "t08-tuhai",
+    "file": "t08/tuhai.webp",
+    "title": "Ян Матейко. Богдан Хмельницький із Тугай-беєм під Львовом (1885)",
+    "author": "Jan Matejko",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Matejko_Khmelnytsky_with_Tugay_Bey.jpg"
+  },
+  {
+    "id": "t08-banner",
+    "file": "t08/banner.webp",
+    "title": "Хоругва Богдана Хмельницького, Музей армії у Стокгольмі",
+    "author": "Håkan Henriksson (Narking)",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bohdan-banner.jpg"
+  },
+  {
+    "id": "t08-monument",
+    "file": "t08/monument.webp",
+    "title": "Пам’ятник Богданові Хмельницькому на Софійській площі в Києві (1888)",
+    "author": "Rbrechko",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:80-391-1247_Kyiv_Khmelnytsky_Monument_RB_18.jpg"
+  },
+  {
+    "id": "t08-tymish",
+    "file": "t08/tymish.webp",
+    "title": "Тиміш Хмельницький",
+    "author": "Невідомий автор",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Xm_Tym.jpg"
+  },
+  {
+    "id": "t08-zbarazh",
+    "file": "t08/zbarazh.webp",
+    "title": "Збаразький замок (1631), сучасний вигляд",
+    "author": "Rbrechko",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:61-224-0001_Zbarazh_Castle_RB.jpg"
+  },
+  {
+    "id": "t08-zhvanets",
+    "file": "t08/zhvanets.webp",
+    "title": "Руїни замку в Жванці, сучасний вигляд",
+    "author": "Dmytro Petishkin",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Zhvanets_Castle_01.jpg"
+  },
+  {
+    "id": "t08-reiestr",
+    "file": "t08/reiestr.webp",
+    "title": "Герб Богдана Хмельницького в реєстрі Війська Запорозького 1649 р.",
+    "author": "Невідомий автор",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%A2%D0%B8%D1%82%D1%83%D0%BB%D1%8C%D0%BD%D0%B0_%D1%81%D1%82%D0%BE%D1%80%D1%96%D0%BD%D0%BA%D0%B0_%D1%80%D0%B5%D1%94%D1%81%D1%82%D1%80%D1%83_%D0%92%D1%96%D0%B9%D1%81%D1%8C%D0%BA%D0%B0_%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D0%BE%D0%B7%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_1649_%D1%80%D0%BE%D0%BA%D1%83.jpg"
+  },
+  {
+    "id": "t09-vyhovsky",
+    "file": "t09/vyhovsky.webp",
+    "title": "Іван Виговський. Портрет роботи Гаврила Васька, XIX ст.",
+    "author": "Havrylo Vasko / After Samiilo Vasyliovych Velychko",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Ivan_Vyhovsky_(Portrait,_19th_century,_after_restoration).jpg"
+  },
+  {
+    "id": "t09-samoilovych",
+    "file": "t09/samoilovych.webp",
+    "title": "Іван Самойлович. Портрет XIX ст., невідомий автор",
+    "author": "Невідомий автор",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Ivan_Samoylovych_(Portrait_%E2%84%961,_19th_century,_Skarzhynska_collection).jpg"
+  },
+  {
+    "id": "t09-sofia-bell",
+    "file": "t09/sofia-bell.webp",
+    "title": "Дзвіниця Софійського собору в Києві (кінець XVII ст.)",
+    "author": "Navigator334",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B7%D0%B2%D1%96%D0%BD%D0%B8%D1%86%D1%8F_%D1%81%D0%BE%D0%B1%D0%BE%D1%80%D1%83_%D0%A1%D0%B2%D1%8F%D1%82%D0%BE%D1%97_%D0%A1%D0%BE%D1%84%D1%96%D1%97_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96,_%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B0.jpg"
+  },
+  {
+    "id": "t09-hondius",
+    "file": "t09/hondius.webp",
+    "title": "Богдан Хмельницький. Гравюра Вільгельма Гондіуса, середина XVII ст.",
+    "author": "Willem Hondius",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Wilhelm_Hondius_Bohdan_Chmielnicki.jpg"
+  },
+  {
+    "id": "t09-pokrova",
+    "file": "t09/pokrova.webp",
+    "title": "Ікона Покрови Богородиці з портретом Богдана Хмельницького, перша половина XVIII ст.",
+    "author": "Невідомий автор",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Pokrova_(Intercession_of_the_Holy_Virgin)_with_the_Portrait_of_Hetman_Bohdan_Khmelnytsky._Kyiv_Region.jpg"
+  },
+  {
+    "id": "t09-troitsky",
+    "file": "t09/troitsky.webp",
+    "title": "Троїцький собор Троїцько-Іллінського монастиря в Чернігові (1679–1689)",
+    "author": "Valerii Sorokin",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%A2%D1%80%D0%BE%D1%97%D1%86%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80.jpg"
+  },
+  {
+    "id": "t09-pokrovsky",
+    "file": "t09/pokrovsky.webp",
+    "title": "Покровський собор у Харкові (1689)",
+    "author": "Ekaterina Polischuk",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D0%BA%D1%80%D0%BE%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%B7%D0%B8%D0%BC%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE_%D0%B2%D0%B5%D1%87%D0%BE%D1%80%D0%B0.jpg"
+  },
+  {
+    "id": "t09-doroshenko",
+    "file": "t09/doroshenko.webp",
+    "title": "Петро Дорошенко. Портрет невідомого автора",
+    "author": "Невідомий автор",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Petro_Doroshenko_19.jpg"
+  },
+  {
+    "id": "t09-bastion",
+    "file": "t09/bastion.webp",
+    "title": "Бастіон Дорошенка в Чигирині, відбудова",
+    "author": "Uk-Kamelot",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B0%D1%81%D1%82%D1%96%D0%BE%D0%BD_%D0%94%D0%BE%D1%80%D0%BE%D1%88%D0%B5%D0%BD%D0%BA%D0%B0.JPG"
+  },
+  {
+    "id": "t10-zhovkva",
+    "file": "t10/zhovkva.webp",
+    "title": "Оборонна синагога в Жовкві (1692–1698)",
+    "author": "Rbrechko",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Zhovkva_Synagogue_RB.jpg"
+  },
+  {
+    "id": "t10-apostol",
+    "file": "t10/apostol.webp",
+    "title": "Гетьман Данило Апостол, портрет",
+    "author": "Невідомий автор",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Daniel_Apostel.jpg"
+  },
+  {
+    "id": "t10-prokopovych",
+    "file": "t10/prokopovych.webp",
+    "title": "Феофан Прокопович, портрет",
+    "author": "Невідомий автор",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%A4%D0%B5%D0%BE%D1%84%D0%B0%D0%BD_%D0%9F%D1%80%D0%BE%D0%BA%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%87.jpg"
+  },
+  {
+    "id": "t10-orlyk",
+    "file": "t10/orlyk.webp",
+    "title": "Перша сторінка Конституції Пилипа Орлика (1710)",
+    "author": "Пилип Орлик",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Philipp_Orlik_Constitution_Original_1st_Page.jpg"
+  },
+  {
+    "id": "t10-mazepa",
+    "file": "t10/mazepa.webp",
+    "title": "Гетьман Іван Мазепа, портрет",
+    "author": "Невідомий автор",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hetman_Mazepa_Ivan_Stepanovich_(1639-1709).jpg"
+  },
+  {
+    "id": "t10-skoropadskyi",
+    "file": "t10/skoropadskyi.webp",
+    "title": "Гетьман Іван Скоропадський (за олійним портретом XVIII ст.)",
+    "author": "Невідомий автор",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Jensen-Mazepa-119-Skoropadskij.jpg"
+  },
+  {
+    "id": "t10-sorochyntsi",
+    "file": "t10/sorochyntsi.webp",
+    "title": "Преображенська церква у Великих Сорочинцях (1732)",
+    "author": "Сергей Худояров",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BE%D1%80%D0%BE%D1%87%D0%B8%D0%BD%D1%86%D1%8B_2_1_(6).jpg"
+  },
+  {
+    "id": "t10-iconostas",
+    "file": "t10/iconostas.webp",
+    "title": "Центральна частина іконостаса Манявського скиту роботи Йова Кондзелевича (1698–1705)",
+    "author": "Mykola Swarnyk",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kondzelevych_BohorodchanyIconostasis.jpg"
+  },
+  {
+    "id": "t10-myhura",
+    "file": "t10/myhura.webp",
+    "title": "Гравюра «І. Мазепа серед своїх добрих справ» (Іван Мигура, 1706)",
+    "author": "Іван Мигура",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Ivan_Mazepa_engravings.jpg"
+  },
+  {
+    "id": "t10-polubotok",
+    "file": "t10/polubotok.webp",
+    "title": "Павло Полуботок, портрет XVIII ст.",
+    "author": "Невідомий автор",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Pavel_Leontievich_Polubotok.jpg"
+  },
+  {
+    "id": "t10-vydubychi",
+    "file": "t10/vydubychi.webp",
+    "title": "Георгіївська церква Видубицького монастиря в Києві (1696–1701)",
+    "author": "D.Rovchak",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%B5%D0%BE%D1%80%D0%B3%D1%96%D1%97%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_(%D0%92%D0%B8%D0%B4%D1%83%D0%B1%D0%B8%D1%86%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80),_%D0%9A%D0%B8%D1%97%D0%B22.jpg"
+  },
+  {
+    "id": "t10-voznesinnia",
+    "file": "t10/voznesinnia.webp",
+    "title": "Ікона «Вознесіння Богородиці» з іконостаса Манявського скиту (1698–1705)",
+    "author": "Йов Кондзелевич",
+    "license": "Суспільне надбання",
+    "source": "https://uahistory.co/zno/history-ukraine-zno-architecture-painting/31.php"
   }
 ]

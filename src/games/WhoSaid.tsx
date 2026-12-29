@@ -111,7 +111,8 @@ function Round({
           {q.text}
           <span className="text-accent-text">»</span>
         </p>
-        <p className="text-muted mt-3 text-sm">{q.source}</p>
+        {/* джерело часто називає автора, тож показуємо його лише після відповіді */}
+        {picked && <p className="text-muted mt-3 text-sm">{q.source}</p>}
       </Card>
 
       <div className="grid grid-cols-2 gap-2.5">
