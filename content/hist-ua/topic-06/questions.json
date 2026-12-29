@@ -5,7 +5,7 @@
     "topic": 6,
     "section": "s1",
     "facts": ["hist-ua.t06.f-1569"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Які держави об’єдналися за Люблінською унією 1569 р.?",
     "options": [
       {
@@ -35,7 +35,7 @@
     "topic": 6,
     "section": "s1",
     "facts": ["hist-ua.t06.t-rich-pospolyta"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Як називалася держава, що постала 1569 р.?",
     "options": [
       {
@@ -65,7 +65,7 @@
     "topic": 6,
     "section": "s1",
     "facts": ["hist-ua.t06.f-1569"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чому Литва погодилася на унію з Польщею?",
     "options": [
       {
@@ -95,7 +95,7 @@
     "topic": 6,
     "section": "s1",
     "facts": ["hist-ua.t06.f-1569"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чого Польща прагнула від унії насамперед?",
     "options": [
       {
@@ -125,7 +125,7 @@
     "topic": 6,
     "section": "s1",
     "facts": ["hist-ua.t06.f-1569"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чому українська й білоруська шляхта здебільшого підтримала Люблінську унію?",
     "options": [
       {
@@ -155,7 +155,7 @@
     "topic": 6,
     "section": "s1",
     "facts": ["hist-ua.t06.t-rich-pospolyta"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Якою була форма правління в Речі Посполитій?",
     "options": [
       {
@@ -185,7 +185,7 @@
     "topic": 6,
     "section": "s1",
     "facts": ["hist-ua.t06.t-seim"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Який орган був вищим у державному управлінні Речі Посполитої?",
     "options": [
       {
@@ -215,7 +215,7 @@
     "topic": 6,
     "section": "s1",
     "facts": ["hist-ua.t06.t-seim", "hist-ua.t06.t-seimyk"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто засідав у палаті послів сейму?",
     "options": [
       {
@@ -245,7 +245,7 @@
     "topic": 6,
     "section": "s1",
     "facts": ["hist-ua.t06.f-1569"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що Велике князівство Литовське зберегло після 1569 р.?",
     "options": [
       {
@@ -275,7 +275,7 @@
     "topic": 6,
     "section": "s1",
     "facts": ["hist-ua.t06.f-1569"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Які три положення відповідають умовам Люблінської унії?",
     "options": [
       {
@@ -315,7 +315,7 @@
     "topic": 6,
     "section": "s1",
     "facts": ["hist-ua.t06.f-1569", "hist-ua.t06.f-1596"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чим Люблінська унія відрізнялася від Берестейської?",
     "options": [
       {
@@ -345,7 +345,7 @@
     "topic": 6,
     "section": "s1",
     "facts": ["hist-ua.t06.f-1569"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Прочитайте уривок: «Королівство Польське і Велике князівство Литовське віднині складають вже одне, неподільне тіло, а також одну, спільну Річ Посполиту, в якій дві держави і два народи поєднались і злились в один народ і в одну державу». Про яку угоду йдеться?",
     "options": [
       {
@@ -375,7 +375,7 @@
     "topic": 6,
     "section": "s2",
     "facts": ["hist-ua.t06.f-1569", "hist-ua.t06.t-voievodstvo"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Які українські землі перейшли від Литви до Польщі 1569 р.?",
     "options": [
       {
@@ -405,7 +405,7 @@
     "topic": 6,
     "section": "s2",
     "facts": ["hist-ua.t06.t-voievodstvo"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що таке воєводство?",
     "options": [
       {
@@ -435,7 +435,7 @@
     "topic": 6,
     "section": "s2",
     "facts": ["hist-ua.t06.t-voievodstvo"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яке місто було центром Руського воєводства?",
     "options": [
       {
@@ -465,7 +465,7 @@
     "topic": 6,
     "section": "s2",
     "facts": ["hist-ua.t06.t-voievodstvo"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Установіть відповідність між воєводством і його центром.",
     "left": ["Волинське", "Подільське", "Руське", "Берестейське"],
     "right": ["Львів", "Острог", "Берестя", "Луцьк", "Кам’янець"],
@@ -480,7 +480,7 @@
     "topic": 6,
     "section": "s2",
     "facts": ["hist-ua.t06.f-1569"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що стало наслідком Люблінської унії для українських земель?",
     "options": [
       {
@@ -510,7 +510,7 @@
     "topic": 6,
     "section": "s2",
     "facts": ["hist-ua.t06.f-1569"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Які три наслідки мала Люблінська унія для українських земель?",
     "options": [
       {
@@ -550,7 +550,7 @@
     "topic": 6,
     "section": "s2",
     "facts": ["hist-ua.t06.t-voievodstvo"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яке воєводство після 1569 р. залишилося у складі Великого князівства Литовського?",
     "options": [
       {
@@ -580,7 +580,7 @@
     "topic": 6,
     "section": "s2",
     "facts": ["hist-ua.t06.t-voievodstvo"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто очолював воєводства Речі Посполитої?",
     "options": [
       {
@@ -609,7 +609,7 @@
     "type": "single",
     "topic": 6,
     "section": "s3",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Які стани в Речі Посполитій були привілейованими?",
     "options": [
       {
@@ -638,7 +638,7 @@
     "type": "single",
     "topic": 6,
     "section": "s3",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто такі зем’яни?",
     "options": [
       {
@@ -667,7 +667,7 @@
     "type": "matching",
     "topic": 6,
     "section": "s3",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Установіть відповідність між групою шляхти та її ознакою.",
     "left": ["князі", "пани", "зем’яни", "панцерні слуги"],
     "right": [
@@ -688,7 +688,7 @@
     "topic": 6,
     "section": "s3",
     "facts": ["hist-ua.t06.t-pokhozhi"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Кого називали похожими селянами?",
     "options": [
       {
@@ -718,7 +718,7 @@
     "topic": 6,
     "section": "s3",
     "facts": ["hist-ua.t06.t-panshchyna"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що було головною повинністю кріпаків?",
     "options": [
       {
@@ -748,7 +748,7 @@
     "topic": 6,
     "section": "s3",
     "facts": ["hist-ua.t06.t-statuty", "hist-ua.t06.f-1588"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Який документ остаточно закріпачив селян?",
     "options": [
       {
@@ -778,7 +778,7 @@
     "topic": 6,
     "section": "s3",
     "facts": ["hist-ua.t06.t-statuty", "hist-ua.t06.f-1566"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що дозволяв шляхтичам Другий Литовський статут 1566 р.?",
     "options": [
       {
@@ -807,7 +807,7 @@
     "type": "single",
     "topic": 6,
     "section": "s3",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто входив до міського патриціату?",
     "options": [
       {
@@ -836,7 +836,7 @@
     "type": "multi3of7",
     "topic": 6,
     "section": "s3",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Які три твердження правильно описують українське суспільство XVI ст.?",
     "options": [
       {
@@ -881,7 +881,7 @@
       "hist-ua.t06.f-1569",
       "hist-ua.t06.f-1588"
     ],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Розташуйте події в хронологічній послідовності.",
     "items": [
       "Другий Литовський статут",
@@ -900,7 +900,7 @@
     "topic": 6,
     "section": "s4",
     "facts": ["hist-ua.t06.f-1556", "hist-ua.t06.p-vyshnevetskyi"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто заснував першу відому Січ?",
     "options": [
       {
@@ -930,7 +930,7 @@
     "topic": 6,
     "section": "s4",
     "facts": ["hist-ua.t06.f-1556"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Де 1556 р. постала перша Січ?",
     "options": [
       {
@@ -960,7 +960,7 @@
     "topic": 6,
     "section": "s4",
     "facts": ["hist-ua.t06.f-1556"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Якого року Дмитро Вишневецький заснував Січ?",
     "options": [
       {
@@ -990,7 +990,7 @@
     "topic": 6,
     "section": "s4",
     "facts": ["hist-ua.t06.t-nyzove"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Кого називали низовими козаками?",
     "options": [
       {
@@ -1025,7 +1025,7 @@
       "hist-ua.t06.t-reiestrove",
       "hist-ua.t06.t-starshyna"
     ],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Установіть відповідність між терміном і визначенням.",
     "left": ["низове козацтво", "городове козацтво", "реєстрове козацтво", "козацька старшина"],
     "right": [
@@ -1045,7 +1045,7 @@
     "type": "single",
     "topic": 6,
     "section": "s4",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що спонукало селян і міщан тікати в козаки?",
     "options": [
       {
@@ -1075,7 +1075,7 @@
     "topic": 6,
     "section": "s4",
     "facts": ["hist-ua.t06.t-kurin"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Як називалися довгі будинки, у яких жили січовики?",
     "options": [
       {
@@ -1105,7 +1105,7 @@
     "topic": 6,
     "section": "s4",
     "facts": ["hist-ua.t06.t-zymivnyk"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що таке зимівник?",
     "options": [
       {
@@ -1135,7 +1135,7 @@
     "topic": 6,
     "section": "s4",
     "facts": ["hist-ua.t06.t-sich"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Які три ознаки державності мала Запорозька Січ?",
     "options": [
       {
@@ -1175,7 +1175,7 @@
     "topic": 6,
     "section": "s4",
     "facts": ["hist-ua.t06.p-vyshnevetskyi"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Кого зображено на портреті? Підказка: канівський і черкаський староста, організатор походів на Крим.",
     "options": [
       {
@@ -1206,7 +1206,7 @@
     "topic": 6,
     "section": "s5",
     "facts": ["hist-ua.t06.t-starshyna"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Який орган мав найвищу владу на Січі?",
     "options": [
       {
@@ -1236,7 +1236,7 @@
     "topic": 6,
     "section": "s5",
     "facts": ["hist-ua.t06.t-koshovyi"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Як називали найвищу виборну посаду на Січі?",
     "options": [
       {
@@ -1266,7 +1266,7 @@
     "topic": 6,
     "section": "s5",
     "facts": ["hist-ua.t06.t-starshyna"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Установіть відповідність між посадою та обов’язками.",
     "left": ["писар", "обозний", "суддя", "осавул"],
     "right": [
@@ -1287,7 +1287,7 @@
     "topic": 6,
     "section": "s5",
     "facts": ["hist-ua.t06.t-kleinody"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що таке клейноди?",
     "options": [
       {
@@ -1317,7 +1317,7 @@
     "topic": 6,
     "section": "s5",
     "facts": ["hist-ua.t06.t-kleinody"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Які три предмети належали до козацьких клейнодів?",
     "options": [
       {
@@ -1357,7 +1357,7 @@
     "topic": 6,
     "section": "s5",
     "facts": ["hist-ua.t06.t-tabir"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що козаки називали табором?",
     "options": [
       {
@@ -1386,7 +1386,7 @@
     "type": "single",
     "topic": 6,
     "section": "s5",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Як називали бойовий стрій козацької кінноти, що наступала півколом?",
     "options": [
       {
@@ -1416,7 +1416,7 @@
     "topic": 6,
     "section": "s5",
     "facts": ["hist-ua.t06.t-chaika"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "На чому козаки ходили в морські походи?",
     "options": [
       {
@@ -1445,7 +1445,7 @@
     "type": "single",
     "topic": 6,
     "section": "s5",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Як воювала запорозька піхота, вишикувана в три шеренги?",
     "options": [
       {
@@ -1475,7 +1475,7 @@
     "topic": 6,
     "section": "s5",
     "facts": ["hist-ua.t06.t-starshyna"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що належало до повноважень Січової ради?",
     "options": [
       {
@@ -1505,7 +1505,7 @@
     "topic": 6,
     "section": "s6",
     "facts": ["hist-ua.t06.f-1572"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто створив перший козацький реєстр 1572 р.?",
     "options": [
       {
@@ -1535,7 +1535,7 @@
     "topic": 6,
     "section": "s6",
     "facts": ["hist-ua.t06.f-1578", "hist-ua.t06.p-batorii"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що зробив король Стефан Баторій 1578 р.?",
     "options": [
       {
@@ -1565,7 +1565,7 @@
     "topic": 6,
     "section": "s6",
     "facts": ["hist-ua.t06.t-reiestrove"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Навіщо уряд Речі Посполитої створив реєстр?",
     "options": [
       {
@@ -1595,7 +1595,7 @@
     "topic": 6,
     "section": "s6",
     "facts": ["hist-ua.t06.t-reiestrove"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Які три права мали реєстрові козаки?",
     "options": [
       {
@@ -1635,7 +1635,7 @@
     "topic": 6,
     "section": "s6",
     "facts": ["hist-ua.t06.t-reiestrove"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що розташовувалося в Трахтемирові?",
     "options": [
       {
@@ -1665,7 +1665,7 @@
     "topic": 6,
     "section": "s6",
     "facts": ["hist-ua.t06.t-reiestrove"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чим реєстрові козаки відрізнялися від нереєстрових?",
     "options": [
       {
@@ -1700,7 +1700,7 @@
       "hist-ua.t06.f-1572",
       "hist-ua.t06.f-1578"
     ],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Розташуйте події в хронологічній послідовності.",
     "items": [
       "Утворення Речі Посполитої",
@@ -1718,7 +1718,7 @@
     "type": "single",
     "topic": 6,
     "section": "s6",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яке значення мало козацтво для українських земель у XVI ст.?",
     "options": [
       {
@@ -1748,7 +1748,7 @@
     "topic": 6,
     "section": "s7",
     "facts": ["hist-ua.t06.p-kosynskyi", "hist-ua.t06.f-1591"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто очолив перше козацьке повстання 1591–1593 рр.?",
     "options": [
       {
@@ -1778,7 +1778,7 @@
     "topic": 6,
     "section": "s7",
     "facts": ["hist-ua.t06.p-kosynskyi"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що стало приводом до виступу Криштофа Косинського?",
     "options": [
       {
@@ -1808,7 +1808,7 @@
     "topic": 6,
     "section": "s7",
     "facts": ["hist-ua.t06.f-1593"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Під яким містечком у січні 1593 р. зазнали поразки козаки Косинського?",
     "options": [
       {
@@ -1838,7 +1838,7 @@
     "topic": 6,
     "section": "s7",
     "facts": ["hist-ua.t06.f-1596-solonytsia"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Де 1596 р. розгромили повстанців Наливайка?",
     "options": [
       {
@@ -1868,7 +1868,7 @@
     "topic": 6,
     "section": "s7",
     "facts": ["hist-ua.t06.p-nalyvaiko"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Які землі охопило повстання Северина Наливайка?",
     "options": [
       {
@@ -1898,7 +1898,7 @@
     "topic": 6,
     "section": "s7",
     "facts": ["hist-ua.t06.p-nalyvaiko"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чим Северин Наливайко займався до повстання?",
     "options": [
       {
@@ -1928,7 +1928,7 @@
     "topic": 6,
     "section": "s7",
     "facts": ["hist-ua.t06.f-1591", "hist-ua.t06.f-1594"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Які три причини мали козацькі повстання 1590-х років?",
     "options": [
       {
@@ -1967,7 +1967,7 @@
     "type": "single",
     "topic": 6,
     "section": "s7",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чого домагалися козаки наприкінці XVI ст.?",
     "options": [
       {
@@ -1997,7 +1997,7 @@
     "topic": 6,
     "section": "s7",
     "facts": ["hist-ua.t06.t-pokozachennia"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що означає слово «покозачення»?",
     "options": [
       {
@@ -2027,7 +2027,7 @@
     "topic": 6,
     "section": "s7",
     "facts": ["hist-ua.t06.f-1591", "hist-ua.t06.f-1594"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яке значення мали повстання 1590-х років?",
     "options": [
       {
@@ -2062,7 +2062,7 @@
       "hist-ua.t06.f-1594",
       "hist-ua.t06.f-1597"
     ],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Розташуйте події козацьких повстань у хронологічній послідовності.",
     "items": [
       "Поразка козаків під П’яткою",
@@ -2080,7 +2080,7 @@
     "type": "single",
     "topic": 6,
     "section": "s8",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яким було становище православної церкви в Речі Посполитій XVI ст.?",
     "options": [
       {
@@ -2110,7 +2110,7 @@
     "topic": 6,
     "section": "s8",
     "facts": ["hist-ua.t06.t-reformatsiia"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що таке Реформація?",
     "options": [
       {
@@ -2140,7 +2140,7 @@
     "topic": 6,
     "section": "s8",
     "facts": ["hist-ua.t06.m-peresopnytske", "hist-ua.t06.t-reformatsiia"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яка українська пам’ятка втілила реформаційну ідею перекладу Святого Письма народною мовою?",
     "options": [
       {
@@ -2170,7 +2170,7 @@
     "topic": 6,
     "section": "s8",
     "facts": ["hist-ua.t06.t-bratstva"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що таке братства XVI–XVII ст.?",
     "options": [
       {
@@ -2200,7 +2200,7 @@
     "topic": 6,
     "section": "s8",
     "facts": ["hist-ua.t06.f-1586"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Де й коли відкрили першу братську школу?",
     "options": [
       {
@@ -2230,7 +2230,7 @@
     "topic": 6,
     "section": "s8",
     "facts": ["hist-ua.t06.t-stavropihiia"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що дало Львівському братству право ставропігії?",
     "options": [
       {
@@ -2260,7 +2260,7 @@
     "topic": 6,
     "section": "s8",
     "facts": ["hist-ua.t06.t-bratstva"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Які три напрями охоплювала діяльність братств?",
     "options": [
       {
@@ -2300,7 +2300,7 @@
     "topic": 6,
     "section": "s8",
     "facts": ["hist-ua.t06.t-kontrreformatsiia"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Який орден став рушієм Контрреформації в Речі Посполитій?",
     "options": [
       {
@@ -2330,7 +2330,7 @@
     "topic": 6,
     "section": "s8",
     "facts": ["hist-ua.t06.f-1582"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чому православні не прийняли григоріанського календаря 1582 р.?",
     "options": [
       {
@@ -2359,7 +2359,7 @@
     "type": "single",
     "topic": 6,
     "section": "s8",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Навчання в братських школах було:",
     "options": [
       {
@@ -2389,7 +2389,7 @@
     "topic": 6,
     "section": "s9",
     "facts": ["hist-ua.t06.f-1596"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що проголосила Берестейська унія 1596 р.?",
     "options": [
       {
@@ -2419,7 +2419,7 @@
     "topic": 6,
     "section": "s9",
     "facts": ["hist-ua.t06.t-uhkts"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що греко-католицька церква зберегла від православної? Виберіть три варіанти.",
     "options": [
       {
@@ -2459,7 +2459,7 @@
     "topic": 6,
     "section": "s9",
     "facts": ["hist-ua.t06.t-uhkts"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чию владу визнала греко-католицька церква?",
     "options": [
       {
@@ -2489,7 +2489,7 @@
     "topic": 6,
     "section": "s9",
     "facts": ["hist-ua.t06.p-ostrozkyi"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто очолив боротьбу проти Берестейської унії?",
     "options": [
       {
@@ -2519,7 +2519,7 @@
     "topic": 6,
     "section": "s9",
     "facts": ["hist-ua.t06.p-potii"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Кого називають «батьком унії»?",
     "options": [
       {
@@ -2549,7 +2549,7 @@
     "topic": 6,
     "section": "s9",
     "facts": ["hist-ua.t06.p-rohoza"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто став першим греко-католицьким митрополитом?",
     "options": [
       {
@@ -2579,7 +2579,7 @@
     "topic": 6,
     "section": "s9",
     "facts": ["hist-ua.t06.f-1596"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чого православні єпископи сподівалися від унії?",
     "options": [
       {
@@ -2609,7 +2609,7 @@
     "topic": 6,
     "section": "s9",
     "facts": ["hist-ua.t06.f-1596"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що сталося в Бересті в жовтні 1596 р.?",
     "options": [
       {
@@ -2639,7 +2639,7 @@
     "topic": 6,
     "section": "s9",
     "facts": ["hist-ua.t06.f-1596"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Який наслідок мала Берестейська унія?",
     "options": [
       {
@@ -2669,7 +2669,7 @@
     "topic": 6,
     "section": "s9",
     "facts": ["hist-ua.t06.p-ostrozkyi", "hist-ua.t06.p-potii", "hist-ua.t06.p-rohoza"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Установіть відповідність між діячем і його роллю.",
     "left": ["Михайло Рогоза", "Іпатій Потій", "Василь-Костянтин Острозький", "Петро Скарга"],
     "right": [
@@ -2695,7 +2695,7 @@
       "hist-ua.t06.f-1596",
       "hist-ua.t06.f-1569"
     ],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Розташуйте події в хронологічній послідовності.",
     "items": [
       "Люблінська унія",
@@ -2714,7 +2714,7 @@
     "topic": 6,
     "section": "s9",
     "facts": ["hist-ua.t06.p-potii"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Кого зображено на портреті? Підказка: другий митрополит греко-католицької церкви.",
     "options": [
       {
@@ -2745,7 +2745,7 @@
     "topic": 6,
     "section": "s10",
     "facts": ["hist-ua.t06.p-fedorovych", "hist-ua.t06.f-1574"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Які книги Іван Федорович видав у Львові 1574 р.?",
     "options": [
       {
@@ -2775,7 +2775,7 @@
     "topic": 6,
     "section": "s10",
     "facts": ["hist-ua.t06.m-bibliia", "hist-ua.t06.f-1581"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чим особлива Острозька Біблія 1581 р.?",
     "options": [
       {
@@ -2805,7 +2805,7 @@
     "topic": 6,
     "section": "s10",
     "facts": ["hist-ua.t06.p-herasym"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто був першим ректором Острозької колегії?",
     "options": [
       {
@@ -2835,7 +2835,7 @@
     "topic": 6,
     "section": "s10",
     "facts": ["hist-ua.t06.p-meletii"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яке твердження стосується Мелетія Смотрицького?",
     "options": [
       {
@@ -2865,7 +2865,7 @@
     "topic": 6,
     "section": "s10",
     "facts": ["hist-ua.t06.p-meletii"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Від чийого імені ведеться «Тренос» Мелетія Смотрицького?",
     "options": [
       {
@@ -2895,7 +2895,7 @@
     "topic": 6,
     "section": "s10",
     "facts": ["hist-ua.t06.t-polemichna"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що таке полемічна література?",
     "options": [
       {
@@ -2925,7 +2925,7 @@
     "topic": 6,
     "section": "s10",
     "facts": ["hist-ua.t06.t-polemichna"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Установіть відповідність між автором і твором.",
     "left": ["Герасим Смотрицький", "Мелетій Смотрицький", "Іван Вишенський", "Петро Скарга"],
     "right": [
@@ -2946,7 +2946,7 @@
     "topic": 6,
     "section": "s10",
     "facts": ["hist-ua.t06.p-ostrozkyi"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто заснував Острозьку колегію?",
     "options": [
       {
@@ -2976,7 +2976,7 @@
     "topic": 6,
     "section": "s10",
     "facts": ["hist-ua.t06.p-ostrozkyi"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Які три факти характеризують Василя-Костянтина Острозького?",
     "options": [
       {
@@ -3015,7 +3015,7 @@
     "type": "single",
     "topic": 6,
     "section": "s10",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що становило основу програми братських шкіл?",
     "options": [
       {
@@ -3050,7 +3050,7 @@
       "hist-ua.t06.f-1581",
       "hist-ua.t06.f-1587"
     ],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Розташуйте книги в порядку появи.",
     "items": [
       "«Ключ царства небесного»",
@@ -3069,7 +3069,7 @@
     "topic": 6,
     "section": "s10",
     "facts": ["hist-ua.t06.p-ostrozkyi"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Портрет якого діяча ви бачите? Підказка: київський воєвода, покровитель першої повної церковнослов’янської Біблії.",
     "options": [
       {
@@ -3100,7 +3100,7 @@
     "topic": 6,
     "section": "s10",
     "facts": ["hist-ua.t06.p-meletii"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Кого зображено на портреті? Підказка: автор «Граматики словенської».",
     "options": [
       {
@@ -3131,7 +3131,7 @@
     "topic": 6,
     "section": "s10",
     "facts": ["hist-ua.t06.m-bibliia"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Титульну сторінку якої книги зображено? Її надруковано 1581 р.",
     "options": [
       {
@@ -3162,7 +3162,7 @@
     "topic": 6,
     "section": "s11",
     "facts": ["hist-ua.t06.m-chorna"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яку пам’ятку Львова зображено?",
     "options": [
       {
@@ -3193,7 +3193,7 @@
     "topic": 6,
     "section": "s11",
     "facts": ["hist-ua.t06.m-korniakt-house"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яку споруду на площі Ринок у Львові зображено?",
     "options": [
       {
@@ -3224,7 +3224,7 @@
     "topic": 6,
     "section": "s11",
     "facts": ["hist-ua.t06.m-korniakt-house"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "У якій будівлі розташований цей ренесансний «італійський дворик»?",
     "options": [
       {
@@ -3255,7 +3255,7 @@
     "topic": 6,
     "section": "s11",
     "facts": ["hist-ua.t06.m-uspenska"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Який архітектурний ансамбль зображено?",
     "options": [
       {
@@ -3286,7 +3286,7 @@
     "topic": 6,
     "section": "s11",
     "facts": ["hist-ua.t06.m-potelych"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яку пам’ятку зображено?",
     "options": [
       {
@@ -3317,7 +3317,7 @@
     "topic": 6,
     "section": "s11",
     "facts": ["hist-ua.t06.m-ostroh"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чию резиденцію зображено?",
     "options": [
       {
@@ -3348,7 +3348,7 @@
     "topic": 6,
     "section": "s11",
     "facts": ["hist-ua.t06.m-peresopnytske"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "З якої рукописної книги XVI ст. ця сторінка з євангелістом?",
     "options": [
       {
@@ -3384,7 +3384,7 @@
       "hist-ua.t06.m-uspinnia",
       "hist-ua.t06.m-ostroh"
     ],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Установіть відповідність між пам’яткою та її описом.",
     "left": [
       "Чорна кам’яниця",
@@ -3410,7 +3410,7 @@
     "topic": 6,
     "section": "s11",
     "facts": ["hist-ua.t06.m-uspinnia"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто створив ікону «Успіння Богородиці» 1547 р.?",
     "options": [
       {
@@ -3440,7 +3440,7 @@
     "topic": 6,
     "section": "s11",
     "facts": ["hist-ua.t06.m-apostol"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Де вміщено гравюру «Євангеліст Лука» 1574 р.?",
     "options": [
       {
@@ -3469,7 +3469,7 @@
     "type": "single",
     "topic": 6,
     "section": "s11",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Який стиль визначав обличчя Львова другої половини XVI ст.?",
     "options": [
       {
@@ -3498,7 +3498,7 @@
     "type": "mapPick",
     "topic": 6,
     "section": "s12",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть на картосхемі землі, які 1569 р. перейшли від Литви до Польщі.",
     "layer": "t06-liublin",
     "answer": "transferred",
@@ -3511,7 +3511,7 @@
     "type": "mapPick",
     "topic": 6,
     "section": "s12",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть на картосхемі Велике князівство Литовське після Люблінської унії.",
     "layer": "t06-liublin",
     "answer": "vkl",
@@ -3524,7 +3524,7 @@
     "type": "mapPick",
     "topic": 6,
     "section": "s12",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть на картосхемі Київське воєводство.",
     "layer": "t06-voivodstva",
     "answer": "kyivske",
@@ -3537,7 +3537,7 @@
     "type": "mapPick",
     "topic": 6,
     "section": "s12",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть на картосхемі Волинське воєводство з центром у Луцьку.",
     "layer": "t06-voivodstva",
     "answer": "volynske",
@@ -3550,7 +3550,7 @@
     "type": "mapPick",
     "topic": 6,
     "section": "s12",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть на картосхемі Брацлавське воєводство.",
     "layer": "t06-voivodstva",
     "answer": "bratslavske",
@@ -3563,7 +3563,7 @@
     "type": "mapPick",
     "topic": 6,
     "section": "s12",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть на картосхемі Руське воєводство.",
     "layer": "t06-voivodstva",
     "answer": "ruske",
@@ -3576,7 +3576,7 @@
     "type": "mapPick",
     "topic": 6,
     "section": "s12",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть на картосхемі Подільське воєводство з центром у Кам’янці.",
     "layer": "t06-voivodstva",
     "answer": "podilske",
@@ -3589,7 +3589,7 @@
     "type": "mapPick",
     "topic": 6,
     "section": "s12",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть на картосхемі Запорожжя.",
     "layer": "t06-kozaky",
     "answer": "zaporizhzhia",
@@ -3602,7 +3602,7 @@
     "type": "mapPick",
     "topic": 6,
     "section": "s12",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть на картосхемі місце розгрому війська Наливайка 1596 р.",
     "layer": "t06-kozaky",
     "answer": "solonytsia",
@@ -3615,7 +3615,7 @@
     "type": "mapPick",
     "topic": 6,
     "section": "s12",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть на картосхемі місце поразки Косинського 1593 р.",
     "layer": "t06-kozaky",
     "answer": "piatka",
@@ -3628,7 +3628,7 @@
     "type": "mapPick",
     "topic": 6,
     "section": "s12",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть на картосхемі місто, де надрукували першу повну церковнослов’янську Біблію.",
     "layer": "t06-kultura",
     "answer": "ostroh",
@@ -3641,7 +3641,7 @@
     "type": "mapPick",
     "topic": 6,
     "section": "s12",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть на картосхемі місто, де 1596 р. проголосили церковну унію.",
     "layer": "t06-kultura",
     "answer": "berestia",
@@ -3655,7 +3655,7 @@
     "topic": 6,
     "section": "s12",
     "facts": ["hist-ua.t06.f-1591"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Похід чийого війська позначено на картосхемі?",
     "options": [
       {
@@ -3689,7 +3689,7 @@
     "topic": 6,
     "section": "s12",
     "facts": ["hist-ua.t06.f-1594"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яке повстання показано маршрутом на картосхемі?",
     "options": [
       {
@@ -3723,7 +3723,7 @@
     "topic": 6,
     "section": "s11",
     "facts": ["hist-ua.t06.m-uspinnia"],
-    "status": "draft",
+    "status": "verified",
     "image": "t06-uspinnia",
     "prompt": "Яку пам’ятку зображено?",
     "options": [
@@ -3754,7 +3754,7 @@
     "topic": 6,
     "section": "s11",
     "facts": ["hist-ua.t06.m-apostol"],
-    "status": "draft",
+    "status": "verified",
     "image": "t06-apostol",
     "prompt": "З якої книги ця гравюра?",
     "options": [

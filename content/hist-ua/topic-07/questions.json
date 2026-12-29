@@ -5,7 +5,7 @@
     "topic": 7,
     "section": "s1",
     "facts": ["hist-ua.t07.t-filvarok"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Як називали багатогалузеве панське господарство, що трималося на щотижневій панщині кріпаків і працювало на ринок?",
     "options": [
       {
@@ -35,7 +35,7 @@
     "topic": 7,
     "section": "s1",
     "facts": ["hist-ua.t07.t-filvarok"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чому в Україні швидко поширювалися фільварки?",
     "options": [
       {
@@ -65,7 +65,7 @@
     "topic": 7,
     "section": "s1",
     "facts": ["hist-ua.t07.t-panshchyna"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що таке панщина?",
     "options": [
       {
@@ -95,7 +95,7 @@
     "topic": 7,
     "section": "s1",
     "facts": ["hist-ua.t07.t-kripak"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Кого називали кріпаком?",
     "options": [
       {
@@ -125,7 +125,7 @@
     "topic": 7,
     "section": "s1",
     "facts": ["hist-ua.t07.t-panshchyna"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Скільки днів на тиждень сягала панщина в Галичині й на Волині в першій половині XVII ст.?",
     "options": [
       {
@@ -155,7 +155,7 @@
     "topic": 7,
     "section": "s1",
     "facts": ["hist-ua.t07.t-panshchyna"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Як населення Наддніпрянщини відповідало на запровадження фільварків і панщини?",
     "options": [
       {
@@ -185,7 +185,7 @@
     "topic": 7,
     "section": "s1",
     "facts": ["hist-ua.t07.t-latyfundiia"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Як називали величезні приватні земельні володіння магнатів?",
     "options": [
       {
@@ -215,7 +215,7 @@
     "topic": 7,
     "section": "s1",
     "facts": ["hist-ua.t07.t-chynsh"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чим обов’язки міщан відрізнялися від селянських?",
     "options": [
       {
@@ -245,7 +245,7 @@
     "topic": 7,
     "section": "s1",
     "facts": ["hist-ua.t07.t-manufaktura"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яка риса відрізняла мануфактуру від цехової майстерні?",
     "options": [
       {
@@ -275,7 +275,7 @@
     "topic": 7,
     "section": "s1",
     "facts": ["hist-ua.t07.t-manufaktura", "hist-ua.t07.t-filvarok"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Які три явища характеризують господарство українських земель першої половини XVII ст.?",
     "options": [
       {
@@ -315,7 +315,7 @@
     "topic": 7,
     "section": "s2",
     "facts": ["hist-ua.t07.t-heroichni"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Який період називають «добою героїчних походів»?",
     "options": [
       {
@@ -345,7 +345,7 @@
     "topic": 7,
     "section": "s2",
     "facts": ["hist-ua.t07.f-1616"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яке місто козаки Петра Конашевича-Сагайдачного взяли 1616 р., визволивши бранців?",
     "options": [
       {
@@ -375,7 +375,7 @@
     "topic": 7,
     "section": "s2",
     "facts": ["hist-ua.t07.t-heroichni"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чому козаки самі нападали на турецькі й татарські міста?",
     "options": [
       {
@@ -405,7 +405,7 @@
     "topic": 7,
     "section": "s2",
     "facts": ["hist-ua.t07.t-heroichni"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "До чого призвели козацькі морські походи у відносинах Речі Посполитої з Туреччиною?",
     "options": [
       {
@@ -435,7 +435,7 @@
     "topic": 7,
     "section": "s2",
     "facts": ["hist-ua.t07.t-heroichni"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чому козаків почали вважати «лицарськими людьми»?",
     "options": [
       {
@@ -465,7 +465,7 @@
     "topic": 7,
     "section": "s2",
     "facts": ["hist-ua.t07.t-heroichni"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Які три міста були цілями козацьких морських походів?",
     "options": [
       {
@@ -505,7 +505,7 @@
     "topic": 7,
     "section": "s2",
     "facts": ["hist-ua.t07.t-heroichni"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Визначте три причини морських походів козаків.",
     "options": [
       {
@@ -545,7 +545,7 @@
     "topic": 7,
     "section": "s3",
     "facts": ["hist-ua.t07.p-sahaidachnyi"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Де здобув освіту Петро Конашевич-Сагайдачний?",
     "options": [
       {
@@ -575,7 +575,7 @@
     "topic": 7,
     "section": "s3",
     "facts": ["hist-ua.t07.p-sahaidachnyi"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Як Сагайдачний змінив козацьке військо?",
     "options": [
       {
@@ -605,7 +605,7 @@
     "topic": 7,
     "section": "s3",
     "facts": ["hist-ua.t07.p-sahaidachnyi", "hist-ua.t07.f-1615"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що засвідчив вступ Сагайдачного з усім Військом Запорозьким до Київського братства?",
     "options": [
       {
@@ -635,7 +635,7 @@
     "topic": 7,
     "section": "s3",
     "facts": ["hist-ua.t07.p-sahaidachnyi"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Якої лінії дотримувався Сагайдачний у взаєминах із польською владою?",
     "options": [
       {
@@ -665,7 +665,7 @@
     "topic": 7,
     "section": "s3",
     "facts": ["hist-ua.t07.f-1622"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чому помер Петро Конашевич-Сагайдачний?",
     "options": [
       {
@@ -695,7 +695,7 @@
     "topic": 7,
     "section": "s3",
     "facts": ["hist-ua.t07.p-sahaidachnyi", "hist-ua.t07.t-kolehiia"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Кому, окрім Київського братства, Сагайдачний заповів кошти?",
     "options": [
       {
@@ -725,7 +725,7 @@
     "topic": 7,
     "section": "s3",
     "facts": ["hist-ua.t07.m-virshi"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "З якого видання походить зображений портрет гетьмана?",
     "options": [
       {
@@ -756,7 +756,7 @@
     "topic": 7,
     "section": "s3",
     "facts": ["hist-ua.t07.p-sahaidachnyi"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Які три твердження характеризують Петра Конашевича-Сагайдачного?",
     "options": [
       {
@@ -796,7 +796,7 @@
     "topic": 7,
     "section": "s4",
     "facts": ["hist-ua.t07.f-1618"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "З якою метою козаки Сагайдачного 1618 р. ходили на Москву?",
     "options": [
       {
@@ -826,7 +826,7 @@
     "topic": 7,
     "section": "s4",
     "facts": ["hist-ua.t07.f-1618"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Які землі Річ Посполита здобула за Деулінським перемир’ям?",
     "options": [
       {
@@ -856,7 +856,7 @@
     "topic": 7,
     "section": "s4",
     "facts": ["hist-ua.t07.f-1618"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "У якому році Сагайдачний водив козаків на Москву?",
     "options": [
       {
@@ -886,7 +886,7 @@
     "topic": 7,
     "section": "s4",
     "facts": ["hist-ua.t07.f-1621"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто воював проти Речі Посполитої під Хотином 1621 р.?",
     "options": [
       {
@@ -916,7 +916,7 @@
     "topic": 7,
     "section": "s4",
     "facts": ["hist-ua.t07.f-1621"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чого вимагала козацька рада за участь у війні з Туреччиною?",
     "options": [
       {
@@ -946,7 +946,7 @@
     "topic": 7,
     "section": "s4",
     "facts": ["hist-ua.t07.f-1621"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чим козацька тактика під Хотином відрізнялася від польської?",
     "options": [
       {
@@ -976,7 +976,7 @@
     "topic": 7,
     "section": "s4",
     "facts": ["hist-ua.t07.f-1621"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що передбачав Хотинський мирний договір щодо козаків?",
     "options": [
       {
@@ -1006,7 +1006,7 @@
     "topic": 7,
     "section": "s4",
     "facts": ["hist-ua.t07.f-1621"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Як король розрахувався з козаками після Хотинської битви?",
     "options": [
       {
@@ -1036,7 +1036,7 @@
     "topic": 7,
     "section": "s4",
     "facts": ["hist-ua.t07.f-1621"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яке загальноєвропейське значення мала Хотинська битва?",
     "options": [
       {
@@ -1071,7 +1071,7 @@
       "hist-ua.t07.f-1620",
       "hist-ua.t07.f-1621"
     ],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Розташуйте події доби Сагайдачного в хронологічній послідовності.",
     "items": [
       "Хотинська битва",
@@ -1095,7 +1095,7 @@
       "hist-ua.t07.f-1621",
       "hist-ua.t07.f-1622"
     ],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Установіть відповідність між роком і подією.",
     "left": ["1616", "1618", "1621", "1622"],
     "right": [
@@ -1116,7 +1116,7 @@
     "topic": 7,
     "section": "s5",
     "facts": ["hist-ua.t07.p-zhmailo", "hist-ua.t07.f-1625"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що спричинило козацьке повстання 1625 р.?",
     "options": [
       {
@@ -1146,7 +1146,7 @@
     "topic": 7,
     "section": "s5",
     "facts": ["hist-ua.t07.p-zhmailo"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто очолив козаків у повстанні, що завершилося Куруківською угодою?",
     "options": [
       {
@@ -1176,7 +1176,7 @@
     "topic": 7,
     "section": "s5",
     "facts": ["hist-ua.t07.t-kurukivska"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яким став козацький реєстр за Куруківською угодою?",
     "options": [
       {
@@ -1206,7 +1206,7 @@
     "topic": 7,
     "section": "s5",
     "facts": ["hist-ua.t07.t-kurukivska"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Навіщо за Куруківською угодою тисяча реєстровців мала постійно стояти на Запорожжі?",
     "options": [
       {
@@ -1236,7 +1236,7 @@
     "topic": 7,
     "section": "s5",
     "facts": ["hist-ua.t07.t-kurukivska"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Як за Куруківською угодою козаки отримували гетьмана?",
     "options": [
       {
@@ -1266,7 +1266,7 @@
     "topic": 7,
     "section": "s5",
     "facts": ["hist-ua.t07.p-triasylo", "hist-ua.t07.f-1630"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яка подія лягла в основу поеми Тараса Шевченка «Тарасова ніч»?",
     "options": [
       {
@@ -1296,7 +1296,7 @@
     "topic": 7,
     "section": "s5",
     "facts": ["hist-ua.t07.p-triasylo"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яку частину козацтва представляв гетьман Тарас Федорович (Трясило)?",
     "options": [
       {
@@ -1326,7 +1326,7 @@
     "topic": 7,
     "section": "s5",
     "facts": ["hist-ua.t07.t-pereiaslavska"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Якою була доля Переяславської угоди 1630 р.?",
     "options": [
       {
@@ -1356,7 +1356,7 @@
     "topic": 7,
     "section": "s5",
     "facts": ["hist-ua.t07.t-kodak"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "З якою метою поляки збудували фортецю Кодак?",
     "options": [
       {
@@ -1386,7 +1386,7 @@
     "topic": 7,
     "section": "s5",
     "facts": ["hist-ua.t07.p-sulyma", "hist-ua.t07.f-1635"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чим прославився Іван Сулима?",
     "options": [
       {
@@ -1416,7 +1416,7 @@
     "topic": 7,
     "section": "s5",
     "facts": ["hist-ua.t07.p-sulyma"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Як закінчилося життя Івана Сулими?",
     "options": [
       {
@@ -1446,7 +1446,7 @@
     "topic": 7,
     "section": "s5",
     "facts": ["hist-ua.t07.t-kodak"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що сталося з Кодаком після походу Сулими?",
     "options": [
       {
@@ -1481,7 +1481,7 @@
       "hist-ua.t07.p-sulyma",
       "hist-ua.t07.p-ostrianyn"
     ],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Установіть відповідність між ватажком і подією.",
     "left": ["Марко Жмайло", "Тарас Трясило", "Іван Сулима", "Яків Острянин"],
     "right": [
@@ -1507,7 +1507,7 @@
       "hist-ua.t07.f-1635",
       "hist-ua.t07.f-1637"
     ],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Розташуйте козацькі повстання в хронологічній послідовності за іменами ватажків.",
     "items": [
       "Повстання Павла Павлюка",
@@ -1526,7 +1526,7 @@
     "topic": 7,
     "section": "s5",
     "facts": ["hist-ua.t07.t-kurukivska"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Які три умови містила Куруківська угода?",
     "options": [
       {
@@ -1566,7 +1566,7 @@
     "topic": 7,
     "section": "s6",
     "facts": ["hist-ua.t07.p-pavliuk", "hist-ua.t07.f-1637"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто очолив козацьке повстання 1637 р.?",
     "options": [
       {
@@ -1596,7 +1596,7 @@
     "topic": 7,
     "section": "s6",
     "facts": ["hist-ua.t07.p-ostrianyn", "hist-ua.t07.p-hunia"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Куди врятувалися Яків Острянин і Дмитро Гуня після поразки 1638 р.?",
     "options": [
       {
@@ -1626,7 +1626,7 @@
     "topic": 7,
     "section": "s6",
     "facts": ["hist-ua.t07.t-ordynatsiia", "hist-ua.t07.f-1638"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Який документ ухвалив польський сейм 1638 р. після козацьких повстань?",
     "options": [
       {
@@ -1656,7 +1656,7 @@
     "topic": 7,
     "section": "s6",
     "facts": ["hist-ua.t07.t-ordynatsiia"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто за «Ординацією…» 1638 р. мав керувати реєстровим військом?",
     "options": [
       {
@@ -1686,7 +1686,7 @@
     "topic": 7,
     "section": "s6",
     "facts": ["hist-ua.t07.t-ordynatsiia"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Скільки козаків лишила в реєстрі «Ординація…» 1638 р.?",
     "options": [
       {
@@ -1716,7 +1716,7 @@
     "topic": 7,
     "section": "s6",
     "facts": ["hist-ua.t07.t-zolotyi-spokii"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що означає вислів «золотий спокій»?",
     "options": [
       {
@@ -1746,7 +1746,7 @@
     "topic": 7,
     "section": "s6",
     "facts": ["hist-ua.t07.t-zolotyi-spokii"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чим завершився «золотий спокій»?",
     "options": [
       {
@@ -1776,7 +1776,7 @@
     "topic": 7,
     "section": "s6",
     "facts": ["hist-ua.t07.f-1638"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яке значення мали козацькі повстання 1620–1630-х років?",
     "options": [
       {
@@ -1806,7 +1806,7 @@
     "topic": 7,
     "section": "s6",
     "facts": ["hist-ua.t07.t-ordynatsiia"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Про який документ ідеться: «…На вічні часи позбавляємо козаків старшинства, всяких старовинних судових установ, права, доходів і інших відзнак, набутих ними за вірні послуги від наших предків…»?",
     "options": [
       {
@@ -1836,7 +1836,7 @@
     "topic": 7,
     "section": "s6",
     "facts": ["hist-ua.t07.t-ordynatsiia"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Які три положення містила «Ординація Війська Запорозького» 1638 р.?",
     "options": [
       {
@@ -1881,7 +1881,7 @@
       "hist-ua.t07.t-ordynatsiia",
       "hist-ua.t07.t-punkty"
     ],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Установіть відповідність між документом і його змістом.",
     "left": [
       "Куруківська угода",
@@ -1912,7 +1912,7 @@
       "hist-ua.t07.f-1632",
       "hist-ua.t07.f-1638"
     ],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Розташуйте документи в хронологічній послідовності.",
     "items": [
       "Куруківська угода",
@@ -1931,7 +1931,7 @@
     "topic": 7,
     "section": "s7",
     "facts": ["hist-ua.t07.t-ierarkhiia"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "У якому становищі опинилася православна церква після Берестейської унії?",
     "options": [
       {
@@ -1961,7 +1961,7 @@
     "topic": 7,
     "section": "s7",
     "facts": ["hist-ua.t07.p-hulevychivna", "hist-ua.t07.f-1615"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чим відома Галшка Гулевичівна?",
     "options": [
       {
@@ -1991,7 +1991,7 @@
     "topic": 7,
     "section": "s7",
     "facts": ["hist-ua.t07.f-1620"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто 1620 р. висвятив православного митрополита в Києві?",
     "options": [
       {
@@ -2021,7 +2021,7 @@
     "topic": 7,
     "section": "s7",
     "facts": ["hist-ua.t07.p-boretskyi", "hist-ua.t07.f-1620"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто став київським митрополитом унаслідок відновлення ієрархії 1620 р.?",
     "options": [
       {
@@ -2051,7 +2051,7 @@
     "topic": 7,
     "section": "s7",
     "facts": ["hist-ua.t07.f-1620"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чому польський уряд не покарав православних за самовільне відновлення ієрархії?",
     "options": [
       {
@@ -2081,7 +2081,7 @@
     "topic": 7,
     "section": "s7",
     "facts": ["hist-ua.t07.p-boretskyi"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яку посаду Йов Борецький обіймав у Львові?",
     "options": [
       {
@@ -2111,7 +2111,7 @@
     "topic": 7,
     "section": "s7",
     "facts": ["hist-ua.t07.t-punkty", "hist-ua.t07.f-1632"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що дали православним «Пункти для заспокоєння руського народу» 1632 р.?",
     "options": [
       {
@@ -2141,7 +2141,7 @@
     "topic": 7,
     "section": "s7",
     "facts": ["hist-ua.t07.t-punkty"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Які три права здобули православні за «Пунктами…» 1632 р.?",
     "options": [
       {
@@ -2181,7 +2181,7 @@
     "topic": 7,
     "section": "s7",
     "facts": ["hist-ua.t07.f-1615", "hist-ua.t07.f-1620", "hist-ua.t07.f-1632"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Розташуйте події церковного життя в хронологічній послідовності.",
     "items": [
       "Видання «Пунктів для заспокоєння руського народу»",
@@ -2200,7 +2200,7 @@
     "topic": 7,
     "section": "s8",
     "facts": ["hist-ua.t07.p-mohyla"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "З якої родини походив Петро Могила?",
     "options": [
       {
@@ -2230,7 +2230,7 @@
     "topic": 7,
     "section": "s8",
     "facts": ["hist-ua.t07.f-1632-kolehiia", "hist-ua.t07.t-kolehiia"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Які дві школи об’єдналися 1632 р. в колегію?",
     "options": [
       {
@@ -2260,7 +2260,7 @@
     "topic": 7,
     "section": "s8",
     "facts": ["hist-ua.t07.p-mohyla"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Який храм Петро Могила повернув православним і відновив?",
     "options": [
       {
@@ -2290,7 +2290,7 @@
     "topic": 7,
     "section": "s8",
     "facts": ["hist-ua.t07.t-trebnyk"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що являє собою «Требник» Петра Могили?",
     "options": [
       {
@@ -2320,7 +2320,7 @@
     "topic": 7,
     "section": "s8",
     "facts": ["hist-ua.t07.t-atenei"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Над чим працював гурток учених, відомий як Могилянський Атенеум?",
     "options": [
       {
@@ -2350,7 +2350,7 @@
     "topic": 7,
     "section": "s8",
     "facts": ["hist-ua.t07.p-mohyla"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чого Петро Могила вимагав від священників?",
     "options": [
       {
@@ -2380,7 +2380,7 @@
     "topic": 7,
     "section": "s8",
     "facts": ["hist-ua.t07.p-mohyla"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Які три заходи здійснив Петро Могила?",
     "options": [
       {
@@ -2420,7 +2420,7 @@
     "topic": 7,
     "section": "s8",
     "facts": ["hist-ua.t07.p-mohyla"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "У які роки Петро Могила був київським митрополитом?",
     "options": [
       {
@@ -2450,7 +2450,7 @@
     "topic": 7,
     "section": "s8",
     "facts": ["hist-ua.t07.p-mohyla"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто зображений на портреті: митрополит, реформатор церкви, фундатор колегії?",
     "options": [
       {
@@ -2481,7 +2481,7 @@
     "topic": 7,
     "section": "s9",
     "facts": ["hist-ua.t07.p-rutskyi"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто підтримував становлення греко-католицької церкви?",
     "options": [
       {
@@ -2511,7 +2511,7 @@
     "topic": 7,
     "section": "s9",
     "facts": ["hist-ua.t07.p-rutskyi"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яку обіцянку влада так і не виконала щодо греко-католиків?",
     "options": [
       {
@@ -2541,7 +2541,7 @@
     "topic": 7,
     "section": "s9",
     "facts": ["hist-ua.t07.t-vasyliany"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чим вирізнявся орден василіан?",
     "options": [
       {
@@ -2571,7 +2571,7 @@
     "topic": 7,
     "section": "s9",
     "facts": ["hist-ua.t07.p-rutskyi"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чому не вдалося створити спільний Київський патріархат?",
     "options": [
       {
@@ -2601,7 +2601,7 @@
     "topic": 7,
     "section": "s10",
     "facts": ["hist-ua.t07.p-smotrytskyi", "hist-ua.t07.f-1619"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто автор «Граматики словенської» 1619 р.?",
     "options": [
       {
@@ -2631,7 +2631,7 @@
     "topic": 7,
     "section": "s10",
     "facts": ["hist-ua.t07.p-berynda", "hist-ua.t07.f-1627"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що містив «Лексикон словенороський» Памва Беринди?",
     "options": [
       {
@@ -2661,7 +2661,7 @@
     "topic": 7,
     "section": "s10",
     "facts": ["hist-ua.t07.t-kolehiia"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Якою мовою викладали в Києво-Могилянській колегії?",
     "options": [
       {
@@ -2691,7 +2691,7 @@
     "topic": 7,
     "section": "s10",
     "facts": ["hist-ua.t07.t-kolehiia"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чим Києво-Могилянська колегія вирізнялася серед навчальних закладів Східної Європи?",
     "options": [
       {
@@ -2721,7 +2721,7 @@
     "topic": 7,
     "section": "s10",
     "facts": ["hist-ua.t07.t-vertep"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що відбувалося на нижньому ярусі вертепу?",
     "options": [
       {
@@ -2751,7 +2751,7 @@
     "topic": 7,
     "section": "s10",
     "facts": ["hist-ua.t07.t-intermediia"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Як називали короткі комедійні сценки українською мовою між частинами шкільної драми?",
     "options": [
       {
@@ -2781,7 +2781,7 @@
     "topic": 7,
     "section": "s10",
     "facts": ["hist-ua.t07.t-duma"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Який жанр народної творчості розцвів під впливом козацьких походів?",
     "options": [
       {
@@ -2811,7 +2811,7 @@
     "topic": 7,
     "section": "s10",
     "facts": ["hist-ua.t07.p-smotrytskyi", "hist-ua.t07.p-berynda", "hist-ua.t07.p-mohyla"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Установіть відповідність між діячем і його внеском у культуру.",
     "left": ["Мелетій Смотрицький", "Памво Беринда", "Петро Могила", "Галшка Гулевичівна"],
     "right": [
@@ -2837,7 +2837,7 @@
       "hist-ua.t07.t-shkilna-drama",
       "hist-ua.t07.t-intermediia"
     ],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Установіть відповідність між поняттям і визначенням.",
     "left": ["вертеп", "дума", "шкільна драма", "інтермедія"],
     "right": [
@@ -2858,7 +2858,7 @@
     "topic": 7,
     "section": "s11",
     "facts": ["hist-ua.t07.m-boim"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яку пам’ятку зображено?",
     "options": [
       {
@@ -2889,7 +2889,7 @@
     "topic": 7,
     "section": "s11",
     "facts": ["hist-ua.t07.m-boim"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чому каплицю Боїмів називають «Біблією для неписьменних»?",
     "options": [
       {
@@ -2919,7 +2919,7 @@
     "topic": 7,
     "section": "s11",
     "facts": ["hist-ua.t07.m-pidhirtsi"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яку пам’ятку Львівщини зображено?",
     "options": [
       {
@@ -2950,7 +2950,7 @@
     "topic": 7,
     "section": "s11",
     "facts": ["hist-ua.t07.m-pidhirtsi"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яку перевагу давали бастіонні укріплення?",
     "options": [
       {
@@ -2980,7 +2980,7 @@
     "topic": 7,
     "section": "s11",
     "facts": ["hist-ua.t07.m-subotiv"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яку пам’ятку, пов’язану з Богданом Хмельницьким, зображено?",
     "options": [
       {
@@ -3011,7 +3011,7 @@
     "topic": 7,
     "section": "s11",
     "facts": ["hist-ua.t07.m-subotiv"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що робить Іллінську церкву в Суботові схожою на укріплення?",
     "options": [
       {
@@ -3041,7 +3041,7 @@
     "topic": 7,
     "section": "s11",
     "facts": ["hist-ua.t07.m-zbarazkyi"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "До якого жанру мистецтва належить зображена пам’ятка першої половини XVII ст.?",
     "options": [
       {
@@ -3077,7 +3077,7 @@
       "hist-ua.t07.m-pidhirtsi",
       "hist-ua.t07.m-virshi"
     ],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Установіть відповідність між пам’яткою та її характеристикою.",
     "left": [
       "каплиця Боїмів",
@@ -3108,7 +3108,7 @@
       "hist-ua.t07.m-pidhirtsi",
       "hist-ua.t07.m-subotiv"
     ],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Розташуйте пам’ятки за часом створення.",
     "items": [
       "Гравюра з «Віршів на жалісний погреб…»",
@@ -3126,7 +3126,7 @@
     "type": "mapPick",
     "topic": 7,
     "section": "s12",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть на картосхемі Московське царство.",
     "layer": "t07-states",
     "answer": "moscow",
@@ -3139,7 +3139,7 @@
     "type": "mapPick",
     "topic": 7,
     "section": "s12",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть на картосхемі державу, до складу якої входила більшість українських земель.",
     "layer": "t07-states",
     "answer": "rp",
@@ -3152,7 +3152,7 @@
     "type": "mapPick",
     "topic": 7,
     "section": "s12",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть на картосхемі Кримське ханство.",
     "layer": "t07-states",
     "answer": "krym",
@@ -3165,7 +3165,7 @@
     "type": "mapPick",
     "topic": 7,
     "section": "s12",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть на картосхемі Київське воєводство.",
     "layer": "t07-voivodstva",
     "answer": "kyivske",
@@ -3178,7 +3178,7 @@
     "type": "mapPick",
     "topic": 7,
     "section": "s12",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть на картосхемі Чернігівське воєводство.",
     "layer": "t07-voivodstva",
     "answer": "chernihivske",
@@ -3191,7 +3191,7 @@
     "type": "mapPick",
     "topic": 7,
     "section": "s12",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть на картосхемі Брацлавське воєводство.",
     "layer": "t07-voivodstva",
     "answer": "bratslavske",
@@ -3204,7 +3204,7 @@
     "type": "mapPick",
     "topic": 7,
     "section": "s12",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть на картосхемі Руське воєводство.",
     "layer": "t07-voivodstva",
     "answer": "ruske",
@@ -3217,7 +3217,7 @@
     "type": "mapPick",
     "topic": 7,
     "section": "s12",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть на картосхемі Запорожжя, звідки козаки вирушали в морські походи.",
     "layer": "t07-pokhody",
     "answer": "zaporizhzhia",
@@ -3230,7 +3230,7 @@
     "type": "mapPick",
     "topic": 7,
     "section": "s12",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть на картосхемі місце, де стояла фортеця Кодак.",
     "layer": "t07-povstannia",
     "answer": "kodak",
@@ -3243,7 +3243,7 @@
     "type": "mapPick",
     "topic": 7,
     "section": "s12",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть на картосхемі місце перемоги Тараса Трясила 1630 р.",
     "layer": "t07-povstannia",
     "answer": "pereiaslav",
@@ -3257,7 +3257,7 @@
     "topic": 7,
     "section": "s12",
     "facts": ["hist-ua.t07.f-1618"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Який похід Сагайдачного позначено на картосхемі?",
     "options": [
       {
@@ -3291,7 +3291,7 @@
     "topic": 7,
     "section": "s12",
     "facts": ["hist-ua.t07.f-1621"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яку подію ілюструє маршрут на картосхемі?",
     "options": [
       {
@@ -3325,7 +3325,7 @@
     "topic": 7,
     "section": "s12",
     "facts": ["hist-ua.t07.f-1616"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Куди веде морський маршрут, позначений на картосхемі?",
     "options": [
       {
@@ -3359,7 +3359,7 @@
     "topic": 7,
     "section": "s12",
     "facts": ["hist-ua.t07.p-ostrianyn"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Який рух козаків 1638 р. позначено на картосхемі?",
     "options": [
       {

@@ -5,7 +5,7 @@
     "topic": 8,
     "section": "s1",
     "facts": ["hist-ua.t08.t-nvv"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Коли почалася Національно-визвольна війна українського народу під проводом Богдана Хмельницького?",
     "options": [
       {
@@ -35,7 +35,7 @@
     "topic": 8,
     "section": "s1",
     "facts": ["hist-ua.t08.t-nvv", "hist-ua.t08.t-ordynatsiia"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Які три явища стали причинами Національно-визвольної війни?",
     "options": [
       {
@@ -75,7 +75,7 @@
     "topic": 8,
     "section": "s1",
     "facts": ["hist-ua.t08.t-ordynatsiia"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Який документ 1638 р. обмежив права реєстрових козаків і став однією з причин війни?",
     "options": [
       {
@@ -105,7 +105,7 @@
     "topic": 8,
     "section": "s1",
     "facts": ["hist-ua.t08.t-pokozachennia"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Як називали масовий перехід селян і міщан до козацтва?",
     "options": [
       {
@@ -135,7 +135,7 @@
     "topic": 8,
     "section": "s1",
     "facts": ["hist-ua.t08.t-nvv"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Якою була головна мета Національно-визвольної війни?",
     "options": [
       {
@@ -165,7 +165,7 @@
     "topic": 8,
     "section": "s1",
     "facts": ["hist-ua.t08.t-nvv"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Кому належала керівна роль у Національно-визвольній війні?",
     "options": [
       {
@@ -194,7 +194,7 @@
     "type": "single",
     "topic": 8,
     "section": "s1",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яка обставина в Європі сприяла початку війни саме 1648 р.?",
     "options": [
       {
@@ -224,7 +224,7 @@
     "topic": 8,
     "section": "s2",
     "facts": ["hist-ua.t08.p-khmelnytsky"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Який хутір успадкував Богдан Хмельницький від батька?",
     "options": [
       {
@@ -254,7 +254,7 @@
     "topic": 8,
     "section": "s2",
     "facts": ["hist-ua.t08.p-khmelnytsky"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що стало безпосереднім приводом для втечі Хмельницького на Запорожжя?",
     "options": [
       {
@@ -284,7 +284,7 @@
     "topic": 8,
     "section": "s2",
     "facts": ["hist-ua.t08.p-khmelnytsky"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Де здобув освіту Богдан Хмельницький?",
     "options": [
       {
@@ -314,7 +314,7 @@
     "topic": 8,
     "section": "s2",
     "facts": ["hist-ua.t08.f-1648-sich"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Де розташовувалася Січ, яку повстанці здобули в січні 1648 р.?",
     "options": [
       {
@@ -344,7 +344,7 @@
     "topic": 8,
     "section": "s2",
     "facts": ["hist-ua.t08.f-1648-sich"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що сталося одразу після здобуття Микитинської Січі?",
     "options": [
       {
@@ -374,7 +374,7 @@
     "topic": 8,
     "section": "s2",
     "facts": ["hist-ua.t08.f-1648-zhv"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "З якою державою Хмельницький уклав воєнно-політичний союз на початку війни?",
     "options": [
       {
@@ -404,7 +404,7 @@
     "topic": 8,
     "section": "s2",
     "facts": ["hist-ua.t08.t-ordynatsiia"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Які три вимоги висунули козаки коронному гетьманові М. Потоцькому на початку повстання?",
     "options": [
       {
@@ -444,7 +444,7 @@
     "topic": 8,
     "section": "s2",
     "facts": ["hist-ua.t08.p-khmelnytsky"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Кому встановлено цей пам’ятник на Софійській площі в Києві?",
     "options": [
       {
@@ -475,7 +475,7 @@
     "topic": 8,
     "section": "s3",
     "facts": ["hist-ua.t08.f-1648-zhv"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яка битва стала першою великою перемогою козацького війська у війні?",
     "options": [
       {
@@ -505,7 +505,7 @@
     "topic": 8,
     "section": "s3",
     "facts": ["hist-ua.t08.f-1648-zhv"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Як повелися реєстрові козаки, включені до польського загону навесні 1648 р.?",
     "options": [
       {
@@ -535,7 +535,7 @@
     "topic": 8,
     "section": "s3",
     "facts": ["hist-ua.t08.f-1648-kor"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "У якій битві в полон потрапили обидва польські гетьмани — М. Потоцький і М. Калиновський?",
     "options": [
       {
@@ -565,7 +565,7 @@
     "topic": 8,
     "section": "s3",
     "facts": ["hist-ua.t08.f-1648-pyl"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Під яким містечком польське військо у вересні 1648 р. втекло, залишивши 90 гармат?",
     "options": [
       {
@@ -595,7 +595,7 @@
     "topic": 8,
     "section": "s3",
     "facts": ["hist-ua.t08.p-kryvonis", "hist-ua.t08.p-vyshnevetsky"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто очолив польський каральний похід улітку 1648 р.?",
     "options": [
       {
@@ -625,7 +625,7 @@
     "topic": 8,
     "section": "s3",
     "facts": ["hist-ua.t08.f-1648-lviv"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чим закінчилася облога Львова восени 1648 р.?",
     "options": [
       {
@@ -655,7 +655,7 @@
     "topic": 8,
     "section": "s3",
     "facts": ["hist-ua.t08.p-khmelnytsky"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яку подію описав польський посол у щоденнику: «Академія вітала його промовами й вигуками, як Мойсея, спасителя й визволителя народу від польського рабства»?",
     "options": [
       {
@@ -685,7 +685,7 @@
     "topic": 8,
     "section": "s3",
     "facts": ["hist-ua.t08.p-khmelnytsky"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Як змінилися цілі Хмельницького наприкінці 1648 р.?",
     "options": [
       {
@@ -720,7 +720,7 @@
       "hist-ua.t08.f-1648-pyl",
       "hist-ua.t08.f-1648-lviv"
     ],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Розташуйте події 1648 р. в хронологічній послідовності.",
     "items": [
       "Битва на Жовтих Водах",
@@ -744,7 +744,7 @@
       "hist-ua.t08.f-1648-pyl",
       "hist-ua.t08.f-1651"
     ],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Установіть відповідність між битвою та її особливістю.",
     "left": ["Жовтоводська", "Корсунська", "Пилявецька", "Берестецька"],
     "right": [
@@ -765,7 +765,7 @@
     "topic": 8,
     "section": "s3",
     "facts": ["hist-ua.t08.f-1648-zhv"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Кого зображено на картині Яна Матейка поруч із Богданом Хмельницьким під Львовом?",
     "options": [
       {
@@ -796,7 +796,7 @@
     "topic": 8,
     "section": "s3",
     "facts": ["hist-ua.t08.f-1648-lviv"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Похід якого року позначено на картосхемі стрілкою?",
     "options": [
       {
@@ -830,7 +830,7 @@
     "topic": 8,
     "section": "s4",
     "facts": ["hist-ua.t08.f-1649"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яке місто козаки тримали в облозі влітку 1649 р. напередодні Зборівської битви?",
     "options": [
       {
@@ -860,7 +860,7 @@
     "topic": 8,
     "section": "s4",
     "facts": ["hist-ua.t08.f-1649"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто змусив Хмельницького піти на поступки після успіху під Зборовом?",
     "options": [
       {
@@ -890,7 +890,7 @@
     "topic": 8,
     "section": "s4",
     "facts": ["hist-ua.t08.p-yankazymyr"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Який король Речі Посполитої ледь не потрапив у полон під Зборовом?",
     "options": [
       {
@@ -920,7 +920,7 @@
     "topic": 8,
     "section": "s4",
     "facts": ["hist-ua.t08.t-zboriv"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яким був козацький реєстр за Зборівським договором?",
     "options": [
       {
@@ -950,7 +950,7 @@
     "topic": 8,
     "section": "s4",
     "facts": ["hist-ua.t08.t-zboriv"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Які воєводства опинилися під владою гетьмана за Зборівським договором?",
     "options": [
       {
@@ -980,7 +980,7 @@
     "topic": 8,
     "section": "s4",
     "facts": ["hist-ua.t08.t-zboriv"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Укажіть три умови Зборівського договору 1649 р.",
     "options": [
       {
@@ -1020,7 +1020,7 @@
     "topic": 8,
     "section": "s4",
     "facts": ["hist-ua.t08.t-zboriv"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яке значення мав Зборівський договір?",
     "options": [
       {
@@ -1050,7 +1050,7 @@
     "topic": 8,
     "section": "s4",
     "facts": ["hist-ua.t08.t-zboriv"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Як у Зборівському договорі розв’язали питання церковної унії?",
     "options": [
       {
@@ -1080,7 +1080,7 @@
     "topic": 8,
     "section": "s4",
     "facts": ["hist-ua.t08.p-kysil"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто був православним воєводою, що вів переговори з Хмельницьким від імені Речі Посполитої?",
     "options": [
       {
@@ -1110,7 +1110,7 @@
     "topic": 8,
     "section": "s4",
     "facts": ["hist-ua.t08.p-kysil"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чому Адама Кисіля називають «чужим серед своїх»?",
     "options": [
       {
@@ -1140,7 +1140,7 @@
     "topic": 8,
     "section": "s4",
     "facts": ["hist-ua.t08.p-kysil"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто з діячів доби Національно-визвольної війни зображений на портреті?",
     "options": [
       {
@@ -1171,7 +1171,7 @@
     "topic": 8,
     "section": "s4",
     "facts": ["hist-ua.t08.f-1649"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Який замок, що його 1649 р. облягали козаки, зображено?",
     "options": [
       {
@@ -1202,7 +1202,7 @@
     "topic": 8,
     "section": "s4",
     "facts": ["hist-ua.t08.t-zboriv"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Який договір відображає картосхема, якщо позначено землі під владою гетьмана?",
     "options": [
       {
@@ -1236,7 +1236,7 @@
     "topic": 8,
     "section": "s5",
     "facts": ["hist-ua.t08.f-1651"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що стало головною причиною поразки козаків під Берестечком?",
     "options": [
       {
@@ -1266,7 +1266,7 @@
     "topic": 8,
     "section": "s5",
     "facts": ["hist-ua.t08.p-bohun"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто вивів частину оточеного козацького війська з-під Берестечка?",
     "options": [
       {
@@ -1296,7 +1296,7 @@
     "topic": 8,
     "section": "s5",
     "facts": ["hist-ua.t08.f-1651"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Коли відбулася Берестецька битва?",
     "options": [
       {
@@ -1326,7 +1326,7 @@
     "topic": 8,
     "section": "s5",
     "facts": ["hist-ua.t08.t-bilots"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яким був козацький реєстр за Білоцерківським договором?",
     "options": [
       {
@@ -1356,7 +1356,7 @@
     "topic": 8,
     "section": "s5",
     "facts": ["hist-ua.t08.t-bilots"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яка територія залишалася під владою гетьмана за Білоцерківським договором?",
     "options": [
       {
@@ -1386,7 +1386,7 @@
     "topic": 8,
     "section": "s5",
     "facts": ["hist-ua.t08.t-bilots"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Укажіть три умови Білоцерківського договору 1651 р.",
     "options": [
       {
@@ -1426,7 +1426,7 @@
     "topic": 8,
     "section": "s5",
     "facts": ["hist-ua.t08.t-bilots"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яким був наслідок Білоцерківського договору для селян Правобережжя?",
     "options": [
       {
@@ -1456,7 +1456,7 @@
     "topic": 8,
     "section": "s5",
     "facts": ["hist-ua.t08.t-bilots"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чому поляки після перемоги під Берестечком погодилися на переговори?",
     "options": [
       {
@@ -1486,7 +1486,7 @@
     "topic": 8,
     "section": "s5",
     "facts": ["hist-ua.t08.p-bohun"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Як ставився Іван Богун до союзу з Москвою?",
     "options": [
       {
@@ -1521,7 +1521,7 @@
       "hist-ua.t08.t-berez",
       "hist-ua.t08.t-vilno"
     ],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Установіть відповідність між угодою та її умовою.",
     "left": [
       "Зборівський договір",
@@ -1547,7 +1547,7 @@
     "topic": 8,
     "section": "s5",
     "facts": ["hist-ua.t08.f-1651"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яку битву 1651 р. зобразив художник Франциск Смуглевич?",
     "options": [
       {
@@ -1578,7 +1578,7 @@
     "topic": 8,
     "section": "s5",
     "facts": ["hist-ua.t08.t-bilots"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "За яким договором під владою гетьмана лишалася тільки позначена територія?",
     "options": [
       {
@@ -1612,7 +1612,7 @@
     "topic": 8,
     "section": "s6",
     "facts": ["hist-ua.t08.t-viisko"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Якою була офіційна назва козацької держави середини XVII ст.?",
     "options": [
       {
@@ -1642,7 +1642,7 @@
     "topic": 8,
     "section": "s6",
     "facts": ["hist-ua.t08.t-hetmanshchyna"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яке місто стало столицею Гетьманщини за Богдана Хмельницького?",
     "options": [
       {
@@ -1672,7 +1672,7 @@
     "topic": 8,
     "section": "s6",
     "facts": ["hist-ua.t08.t-polk"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "На які одиниці поділялася територія Гетьманщини?",
     "options": [
       {
@@ -1702,7 +1702,7 @@
     "topic": 8,
     "section": "s6",
     "facts": ["hist-ua.t08.t-universal"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Як називалися розпорядчі документи гетьмана?",
     "options": [
       {
@@ -1732,7 +1732,7 @@
     "topic": 8,
     "section": "s6",
     "facts": ["hist-ua.t08.t-starrada"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Який орган поступово замінив Генеральну раду?",
     "options": [
       {
@@ -1767,7 +1767,7 @@
       "hist-ua.t08.t-kants",
       "hist-ua.t08.t-starrada"
     ],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Установіть відповідність між органом влади Гетьманщини та його характеристикою.",
     "left": [
       "Генеральна рада",
@@ -1798,7 +1798,7 @@
       "hist-ua.t08.t-polk",
       "hist-ua.t08.t-sotnia"
     ],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Установіть відповідність між посадою та обов’язками.",
     "left": ["генеральний писар", "генеральний обозний", "полковник", "кошовий отаман"],
     "right": [
@@ -1819,7 +1819,7 @@
     "topic": 8,
     "section": "s6",
     "facts": ["hist-ua.t08.t-obozny"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто в гетьманському уряді відповідав за артилерію?",
     "options": [
       {
@@ -1849,7 +1849,7 @@
     "topic": 8,
     "section": "s6",
     "facts": ["hist-ua.t08.t-sotnia"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто мав владу в сотнях Гетьманщини?",
     "options": [
       {
@@ -1879,7 +1879,7 @@
     "topic": 8,
     "section": "s6",
     "facts": ["hist-ua.t08.t-hetmanshchyna"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Які три ознаки державності мала Гетьманщина?",
     "options": [
       {
@@ -1918,7 +1918,7 @@
     "type": "single",
     "topic": 8,
     "section": "s6",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яким був статус Запорозької Січі в Гетьманщині?",
     "options": [
       {
@@ -1947,7 +1947,7 @@
     "type": "single",
     "topic": 8,
     "section": "s6",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто керував великими містами Гетьманщини, що мали магдебурзьке право?",
     "options": [
       {
@@ -1976,7 +1976,7 @@
     "type": "single",
     "topic": 8,
     "section": "s7",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Який стан здобув унаслідок війни особисту свободу?",
     "options": [
       {
@@ -2005,7 +2005,7 @@
     "type": "single",
     "topic": 8,
     "section": "s7",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Скільки станів налічувало суспільство Гетьманщини?",
     "options": [
       {
@@ -2034,7 +2034,7 @@
     "type": "single",
     "topic": 8,
     "section": "s7",
-    "status": "draft",
+    "status": "verified",
     "prompt": "На кого поступово перетворювалася козацька старшина?",
     "options": [
       {
@@ -2064,7 +2064,7 @@
     "topic": 8,
     "section": "s7",
     "facts": ["hist-ua.t08.t-pokozachennia"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Які три соціальні зміни відбулися внаслідок війни?",
     "options": [
       {
@@ -2104,7 +2104,7 @@
     "topic": 8,
     "section": "s8",
     "facts": ["hist-ua.t08.f-1652"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "У якій битві 1652 р. козаки разом із татарами розгромили польську армію?",
     "options": [
       {
@@ -2134,7 +2134,7 @@
     "topic": 8,
     "section": "s8",
     "facts": ["hist-ua.t08.f-1652"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Як відповів сейм на пропозицію переговорів після Батога?",
     "options": [
       {
@@ -2164,7 +2164,7 @@
     "topic": 8,
     "section": "s8",
     "facts": ["hist-ua.t08.f-1653"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чим завершилася облога під Жванцем 1653 р.?",
     "options": [
       {
@@ -2194,7 +2194,7 @@
     "topic": 8,
     "section": "s8",
     "facts": ["hist-ua.t08.f-1650"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "З якою метою Хмельницький організував молдавські походи?",
     "options": [
       {
@@ -2224,7 +2224,7 @@
     "topic": 8,
     "section": "s8",
     "facts": ["hist-ua.t08.p-tymish"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чиєю дочкою була Розанда, дружина Тимоша Хмельницького?",
     "options": [
       {
@@ -2254,7 +2254,7 @@
     "topic": 8,
     "section": "s8",
     "facts": ["hist-ua.t08.f-1653-tym"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яка подія поклала край молдавському проєктові Хмельницького?",
     "options": [
       {
@@ -2284,7 +2284,7 @@
     "topic": 8,
     "section": "s8",
     "facts": ["hist-ua.t08.f-1653"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Руїни якого замку над Дністром, пов’язаного з подіями 1653 р., зображено?",
     "options": [
       {
@@ -2315,7 +2315,7 @@
     "topic": 8,
     "section": "s8",
     "facts": ["hist-ua.t08.f-1652"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Напрямок якого походу позначено на картосхемі?",
     "options": [
       {
@@ -2354,7 +2354,7 @@
       "hist-ua.t08.f-1652",
       "hist-ua.t08.f-1653"
     ],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Розташуйте битви в хронологічній послідовності.",
     "items": ["Зборівська битва", "Облога Жванця", "Батозька битва", "Берестецька битва"],
     "answer": [0, 3, 2, 1],
@@ -2367,7 +2367,7 @@
     "type": "single",
     "topic": 8,
     "section": "s9",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яка держава 1650 р. прислала до Гетьманщини посла Альберто Віміні?",
     "options": [
       {
@@ -2396,7 +2396,7 @@
     "type": "single",
     "topic": 8,
     "section": "s9",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чому протестантські країни співчували боротьбі українців?",
     "options": [
       {
@@ -2425,7 +2425,7 @@
     "type": "single",
     "topic": 8,
     "section": "s9",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Який орган 1653 р. погодився взяти Гетьманщину під царську протекцію?",
     "options": [
       {
@@ -2455,7 +2455,7 @@
     "topic": 8,
     "section": "s9",
     "facts": ["hist-ua.t08.p-khmelnytsky"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чим Хмельницький змусив Москву пришвидшити рішення про союз?",
     "options": [
       {
@@ -2484,7 +2484,7 @@
     "type": "single",
     "topic": 8,
     "section": "s9",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чому союз Гетьманщини з Кримським ханством був ненадійним?",
     "options": [
       {
@@ -2513,7 +2513,7 @@
     "type": "matching",
     "topic": 8,
     "section": "s9",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Установіть відповідність між державою та її роллю у війні.",
     "left": ["Кримське ханство", "Венеція", "Московське царство", "Швеція"],
     "right": [
@@ -2534,7 +2534,7 @@
     "topic": 8,
     "section": "s9",
     "facts": ["hist-ua.t08.p-khmelnytsky"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що підтверджують літери й символи на цій козацькій хоругві зі шведського музею?",
     "options": [
       {
@@ -2565,7 +2565,7 @@
     "topic": 8,
     "section": "s10",
     "facts": ["hist-ua.t08.f-1654-rada"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Де в січні 1654 р. рада ухвалила рішення про перехід Гетьманщини під протекторат царя?",
     "options": [
       {
@@ -2595,7 +2595,7 @@
     "topic": 8,
     "section": "s10",
     "facts": ["hist-ua.t08.p-bohun"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто з полковників не склав присяги московському цареві?",
     "options": [
       {
@@ -2625,7 +2625,7 @@
     "topic": 8,
     "section": "s10",
     "facts": ["hist-ua.t08.p-buturlin"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Як пояснили московські посли відмову присягати від імені царя?",
     "options": [
       {
@@ -2655,7 +2655,7 @@
     "topic": 8,
     "section": "s10",
     "facts": ["hist-ua.t08.t-berez"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яким був козацький реєстр за «Березневими статтями» 1654 р.?",
     "options": [
       {
@@ -2685,7 +2685,7 @@
     "topic": 8,
     "section": "s10",
     "facts": ["hist-ua.t08.t-berez"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Укажіть три умови «Березневих статей».",
     "options": [
       {
@@ -2725,7 +2725,7 @@
     "topic": 8,
     "section": "s10",
     "facts": ["hist-ua.t08.t-protektorat"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яким терміном історики найчастіше характеризують українсько-московський договір 1654 р.?",
     "options": [
       {
@@ -2755,7 +2755,7 @@
     "topic": 8,
     "section": "s10",
     "facts": ["hist-ua.t08.t-berez"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чим відрізнялося бачення договору 1654 р. в Україні та в Москві?",
     "options": [
       {
@@ -2785,7 +2785,7 @@
     "topic": 8,
     "section": "s10",
     "facts": ["hist-ua.t08.t-berez"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яку вигоду дістала Москва від договору 1654 р.?",
     "options": [
       {
@@ -2815,7 +2815,7 @@
     "topic": 8,
     "section": "s10",
     "facts": ["hist-ua.t08.f-1654-rada"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Який чинник полегшував зближення Гетьманщини з Москвою?",
     "options": [
       {
@@ -2850,7 +2850,7 @@
       "hist-ua.t08.f-1654-st",
       "hist-ua.t08.f-1656"
     ],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Розташуйте події в хронологічній послідовності.",
     "items": [
       "Переяславська рада",
@@ -2869,7 +2869,7 @@
     "topic": 8,
     "section": "s11",
     "facts": ["hist-ua.t08.f-1656"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Між якими державами 1656 р. було укладено Віленське перемир’я?",
     "options": [
       {
@@ -2899,7 +2899,7 @@
     "topic": 8,
     "section": "s11",
     "facts": ["hist-ua.t08.t-vilno"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що означало Віленське перемир’я для Гетьманщини?",
     "options": [
       {
@@ -2929,7 +2929,7 @@
     "topic": 8,
     "section": "s11",
     "facts": ["hist-ua.t08.p-oleksii"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що пообіцяли цареві Олексію Михайловичу за Віленським перемир’ям?",
     "options": [
       {
@@ -2959,7 +2959,7 @@
     "topic": 8,
     "section": "s11",
     "facts": ["hist-ua.t08.p-zhdanovych", "hist-ua.t08.p-rakotsi"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто очолив козацькі полки в спільному з Дьордем II Ракоці поході на Польщу 1657 р.?",
     "options": [
       {
@@ -2989,7 +2989,7 @@
     "topic": 8,
     "section": "s11",
     "facts": ["hist-ua.t08.f-1657"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Коли помер гетьман Богдан Хмельницький?",
     "options": [
       {
@@ -3019,7 +3019,7 @@
     "topic": 8,
     "section": "s11",
     "facts": ["hist-ua.t08.p-khmelnytsky"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яку церкву, пов’язану з похованням Богдана Хмельницького, зображено?",
     "options": [
       {
@@ -3055,7 +3055,7 @@
       "hist-ua.t08.f-1656",
       "hist-ua.t08.f-1657"
     ],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Розташуйте події в хронологічній послідовності.",
     "items": [
       "Віленське перемир’я",
@@ -3074,7 +3074,7 @@
     "topic": 8,
     "section": "s11",
     "facts": ["hist-ua.t08.p-khmelnytsky"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Які три здобутки пов’язані з діяльністю Богдана Хмельницького?",
     "options": [
       {
@@ -3113,7 +3113,7 @@
     "type": "mapPick",
     "topic": 8,
     "section": "s12",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть на картосхемі Київське воєводство.",
     "layer": "t08-zboriv",
     "answer": "kyivske",
@@ -3126,7 +3126,7 @@
     "type": "mapPick",
     "topic": 8,
     "section": "s12",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть Брацлавське воєводство, що підлягало гетьманові за Зборівським договором.",
     "layer": "t08-zboriv",
     "answer": "bratslavske",
@@ -3139,7 +3139,7 @@
     "type": "mapPick",
     "topic": 8,
     "section": "s12",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть Чернігівське воєводство, яке гетьман утратив за Білоцерківським договором.",
     "layer": "t08-bila-tserkva",
     "answer": "chernihivske",
@@ -3152,7 +3152,7 @@
     "type": "mapPick",
     "topic": 8,
     "section": "s12",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть місце першої великої перемоги козаків 1648 р.",
     "layer": "t08-battles",
     "answer": "zhovti-vody",
@@ -3165,7 +3165,7 @@
     "type": "mapPick",
     "topic": 8,
     "section": "s12",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть місце битви, після якої 1648 р. козакам дісталися 90 гармат.",
     "layer": "t08-battles",
     "answer": "pyliavtsi",
@@ -3178,7 +3178,7 @@
     "type": "mapPick",
     "topic": 8,
     "section": "s12",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть місце найтяжчої поразки козаків 1651 р.",
     "layer": "t08-battles",
     "answer": "berestechko",
@@ -3191,7 +3191,7 @@
     "type": "mapPick",
     "topic": 8,
     "section": "s12",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть місце переможної битви 1652 р.",
     "layer": "t08-battles",
     "answer": "batih",
@@ -3204,7 +3204,7 @@
     "type": "mapPick",
     "topic": 8,
     "section": "s12",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть місце облоги польського табору 1653 р.",
     "layer": "t08-battles",
     "answer": "zhvanets",
@@ -3217,7 +3217,7 @@
     "type": "mapPick",
     "topic": 8,
     "section": "s12",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть державу, куди в 1650–1653 рр. ходив із військом Тиміш Хмельницький.",
     "layer": "t08-neighbors",
     "answer": "moldavia",
@@ -3230,7 +3230,7 @@
     "type": "mapPick",
     "topic": 8,
     "section": "s12",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть державу, що стала першим союзником Хмельницького.",
     "layer": "t08-neighbors",
     "answer": "krym",
@@ -3243,7 +3243,7 @@
     "type": "mapPick",
     "topic": 8,
     "section": "s12",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть державу, з якою 1654 р. уклали «Березневі статті».",
     "layer": "t08-neighbors",
     "answer": "moskva",
@@ -3256,7 +3256,7 @@
     "type": "mapPick",
     "topic": 8,
     "section": "s12",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть князівство Дьордя II Ракоці — союзника козаків у поході 1657 р.",
     "layer": "t08-neighbors",
     "answer": "transylvania",

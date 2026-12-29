@@ -5,7 +5,7 @@
     "topic": 10,
     "section": "s1",
     "facts": ["hist-ua.t10.f-1687", "hist-ua.t10.p-mazepa"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "За яких обставин Іван Мазепа став гетьманом?",
     "options": [
       {
@@ -35,7 +35,7 @@
     "topic": 10,
     "section": "s1",
     "facts": ["hist-ua.t10.f-1687", "hist-ua.t10.t-kolomatski"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Як називалася угода, яку Іван Мазепа підписав із московським урядом під час обрання?",
     "options": [
       {
@@ -65,7 +65,7 @@
     "topic": 10,
     "section": "s1",
     "facts": ["hist-ua.t10.t-kolomatski"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яке зобов’язання поклали на козацьку старшину Коломацькі статті?",
     "options": [
       {
@@ -95,7 +95,7 @@
     "topic": 10,
     "section": "s1",
     "facts": ["hist-ua.t10.t-kolomatski"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чому вимога Коломацьких статей дотримуватися «Вічного миру» була для гетьмана болючою?",
     "options": [
       {
@@ -125,7 +125,7 @@
     "topic": 10,
     "section": "s1",
     "facts": ["hist-ua.t10.t-kolomatski"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яке військо за Коломацькими статтями розмістили в гетьманській столиці?",
     "options": [
       {
@@ -155,7 +155,7 @@
     "topic": 10,
     "section": "s1",
     "facts": ["hist-ua.t10.t-kolomatski"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Які три положення містили Коломацькі статті (1687)?",
     "options": [
       {
@@ -195,7 +195,7 @@
     "topic": 10,
     "section": "s1",
     "facts": ["hist-ua.t10.t-kolomatski"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яке загальне спрямування мали Коломацькі статті?",
     "options": [
       {
@@ -225,7 +225,7 @@
     "topic": 10,
     "section": "s2",
     "facts": ["hist-ua.t10.p-mazepa"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яку повинність для селян Іван Мазепа обмежив двома днями на тиждень, фактично узаконивши її?",
     "options": [
       {
@@ -255,7 +255,7 @@
     "topic": 10,
     "section": "s2",
     "facts": ["hist-ua.t10.p-mazepa"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "За що запорожці називали Мазепу «вітчимом України»?",
     "options": [
       {
@@ -285,7 +285,7 @@
     "topic": 10,
     "section": "s2",
     "facts": ["hist-ua.t10.p-mazepa"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Завдяки чому Мазепі вдавалося обходити деякі московські заборони?",
     "options": [
       {
@@ -315,7 +315,7 @@
     "topic": 10,
     "section": "s2",
     "facts": ["hist-ua.t10.p-mazepa"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "У яких війнах Московської держави козаки Мазепи брали участь до початку Північної війни?",
     "options": [
       {
@@ -345,7 +345,7 @@
     "topic": 10,
     "section": "s2",
     "facts": ["hist-ua.t10.f-1701"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яка подія в історії освіти припала на 1701 р.?",
     "options": [
       {
@@ -375,7 +375,7 @@
     "topic": 10,
     "section": "s2",
     "facts": ["hist-ua.t10.p-mazepa"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яке місто було гетьманською столицею за Івана Мазепи?",
     "options": [
       {
@@ -405,7 +405,7 @@
     "topic": 10,
     "section": "s2",
     "facts": ["hist-ua.t10.p-mazepa"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що з переліченого належить до культурної політики Мазепи?",
     "options": [
       {
@@ -435,7 +435,7 @@
     "topic": 10,
     "section": "s2",
     "facts": ["hist-ua.t10.p-mazepa"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Кому Мазепа щедро роздавав землі й привілеї, формуючи еліту Гетьманщини?",
     "options": [
       {
@@ -465,7 +465,7 @@
     "topic": 10,
     "section": "s2",
     "facts": ["hist-ua.t10.p-mazepa", "hist-ua.t10.f-1701"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Які три твердження характеризують внутрішню політику Івана Мазепи?",
     "options": [
       {
@@ -505,7 +505,7 @@
     "topic": 10,
     "section": "s2",
     "facts": ["hist-ua.t10.m-myhura"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що уславлює гравюра Івана Мигури «І. Мазепа серед своїх добрих справ»?",
     "options": [
       {
@@ -536,7 +536,7 @@
     "topic": 10,
     "section": "s3",
     "facts": ["hist-ua.t10.f-1702", "hist-ua.t10.p-palii"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто очолив козацьке повстання 1702–1704 рр. на Правобережжі?",
     "options": [
       {
@@ -566,7 +566,7 @@
     "topic": 10,
     "section": "s3",
     "facts": ["hist-ua.t10.f-1699", "hist-ua.t10.f-1702"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що безпосередньо спричинило повстання 1702–1704 рр.?",
     "options": [
       {
@@ -596,7 +596,7 @@
     "topic": 10,
     "section": "s3",
     "facts": ["hist-ua.t10.f-1702"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Якої мети прагнули учасники Паліївщини?",
     "options": [
       {
@@ -626,7 +626,7 @@
     "topic": 10,
     "section": "s3",
     "facts": ["hist-ua.t10.f-1704"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Як Іван Мазепа скористався повстанням Палія?",
     "options": [
       {
@@ -656,7 +656,7 @@
     "topic": 10,
     "section": "s3",
     "facts": ["hist-ua.t10.p-palii"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що сталося з Семеном Палієм після 1704 р.?",
     "options": [
       {
@@ -686,7 +686,7 @@
     "topic": 10,
     "section": "s3",
     "facts": ["hist-ua.t10.f-1713"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Коли остаточно ліквідували козацтво на Правобережній Україні?",
     "options": [
       {
@@ -716,7 +716,7 @@
     "topic": 10,
     "section": "s3",
     "facts": ["hist-ua.t10.f-1711", "hist-ua.t10.f-1713"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Які два договори вирішили долю правобережного козацтва?",
     "options": [
       {
@@ -751,7 +751,7 @@
       "hist-ua.t10.f-1704",
       "hist-ua.t10.f-1713"
     ],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Розташуйте в хронологічній послідовності події на Правобережжі.",
     "items": [
       "Початок повстання Семена Палія",
@@ -770,7 +770,7 @@
     "topic": 10,
     "section": "s4",
     "facts": ["hist-ua.t10.f-1700"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Які держави були головними суперниками в Північній війні (1700–1721)?",
     "options": [
       {
@@ -800,7 +800,7 @@
     "topic": 10,
     "section": "s4",
     "facts": ["hist-ua.t10.f-1700"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чого прагнув Петро I у Північній війні?",
     "options": [
       {
@@ -830,7 +830,7 @@
     "topic": 10,
     "section": "s4",
     "facts": ["hist-ua.t10.f-1700"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чому участь у Північній війні викликала обурення козаків?",
     "options": [
       {
@@ -860,7 +860,7 @@
     "topic": 10,
     "section": "s4",
     "facts": ["hist-ua.t10.f-1700"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Які три наслідки мала Північна війна для Гетьманщини до 1708 р.?",
     "options": [
       {
@@ -900,7 +900,7 @@
     "topic": 10,
     "section": "s4",
     "facts": ["hist-ua.t10.f-1708"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чого Мазепа побоювався у разі перемоги Москви та її союзника Августа II?",
     "options": [
       {
@@ -930,7 +930,7 @@
     "topic": 10,
     "section": "s4",
     "facts": ["hist-ua.t10.f-1708"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Який статус Гетьманщини визначав українсько-шведський договір 1708 р.?",
     "options": [
       {
@@ -960,7 +960,7 @@
     "topic": 10,
     "section": "s4",
     "facts": ["hist-ua.t10.f-1708"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Які три умови містив українсько-шведський договір 1708 р.?",
     "options": [
       {
@@ -1000,7 +1000,7 @@
     "topic": 10,
     "section": "s4",
     "facts": ["hist-ua.t10.f-1708"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто доніс Петрові I про таємні переговори Мазепи?",
     "options": [
       {
@@ -1030,7 +1030,7 @@
     "topic": 10,
     "section": "s4",
     "facts": ["hist-ua.t10.f-1708"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Коли Мазепа з козаками приєднався до війська Карла XII?",
     "options": [
       {
@@ -1060,7 +1060,7 @@
     "topic": 10,
     "section": "s4",
     "facts": ["hist-ua.t10.f-1708"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чому більшість українців не підтримала союзу зі шведами?",
     "options": [
       {
@@ -1090,7 +1090,7 @@
     "topic": 10,
     "section": "s4",
     "facts": ["hist-ua.t10.f-1709", "hist-ua.t10.p-hordiienko"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто в березні 1709 р. привів до Мазепи запорожців?",
     "options": [
       {
@@ -1120,7 +1120,7 @@
     "topic": 10,
     "section": "s5",
     "facts": ["hist-ua.t10.f-1708-baturyn"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чим відповів Петро I на перехід Мазепи до шведів?",
     "options": [
       {
@@ -1150,7 +1150,7 @@
     "topic": 10,
     "section": "s5",
     "facts": ["hist-ua.t10.f-1708-baturyn"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто керував знищенням Батурина?",
     "options": [
       {
@@ -1180,7 +1180,7 @@
     "topic": 10,
     "section": "s5",
     "facts": ["hist-ua.t10.t-anafema"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що таке анафема, яку проголосили Мазепі?",
     "options": [
       {
@@ -1210,7 +1210,7 @@
     "topic": 10,
     "section": "s5",
     "facts": ["hist-ua.t10.f-1709-sich"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яку Січ московське військо зруйнувало 1709 р.?",
     "options": [
       {
@@ -1240,7 +1240,7 @@
     "topic": 10,
     "section": "s5",
     "facts": ["hist-ua.t10.f-1709-sich"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Де оселилися запорожці після зруйнування Січі 1709 р.?",
     "options": [
       {
@@ -1270,7 +1270,7 @@
     "topic": 10,
     "section": "s5",
     "facts": ["hist-ua.t10.f-1709"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Коли відбулася Полтавська битва?",
     "options": [
       {
@@ -1300,7 +1300,7 @@
     "topic": 10,
     "section": "s5",
     "facts": ["hist-ua.t10.f-1709"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чим завершилася Полтавська битва?",
     "options": [
       {
@@ -1330,7 +1330,7 @@
     "topic": 10,
     "section": "s5",
     "facts": ["hist-ua.t10.f-1709"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Який наслідок для України мала Полтавська битва?",
     "options": [
       {
@@ -1360,7 +1360,7 @@
     "topic": 10,
     "section": "s5",
     "facts": ["hist-ua.t10.f-1709"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що Полтавська битва означала для Швеції?",
     "options": [
       {
@@ -1390,7 +1390,7 @@
     "topic": 10,
     "section": "s5",
     "facts": ["hist-ua.t10.p-mazepa"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Де помер Іван Мазепа?",
     "options": [
       {
@@ -1420,7 +1420,7 @@
     "topic": 10,
     "section": "s5",
     "facts": ["hist-ua.t10.t-mazepyntsi"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Кого називали «мазепинцями»?",
     "options": [
       {
@@ -1450,7 +1450,7 @@
     "topic": 10,
     "section": "s5",
     "facts": ["hist-ua.t10.f-1708-skor"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Кого обрали гетьманом 1708 р. за вказівкою Петра I замість Мазепи?",
     "options": [
       {
@@ -1485,7 +1485,7 @@
       "hist-ua.t10.f-1709",
       "hist-ua.t10.f-1709-sich"
     ],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Розташуйте події в хронологічній послідовності.",
     "items": [
       "Знищення Батурина",
@@ -1509,7 +1509,7 @@
       "hist-ua.t10.f-1709-sich",
       "hist-ua.t10.f-1710"
     ],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Установіть відповідність між місцем і подією.",
     "left": ["Батурин", "Полтава", "Чортомлик", "Бендери"],
     "right": [
@@ -1530,7 +1530,7 @@
     "topic": 10,
     "section": "s6",
     "facts": ["hist-ua.t10.f-1710", "hist-ua.t10.p-orlyk"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Де і коли Пилипа Орлика обрали гетьманом?",
     "options": [
       {
@@ -1560,7 +1560,7 @@
     "topic": 10,
     "section": "s6",
     "facts": ["hist-ua.t10.p-orlyk"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Ким був Пилип Орлик за гетьманування Івана Мазепи?",
     "options": [
       {
@@ -1590,7 +1590,7 @@
     "topic": 10,
     "section": "s6",
     "facts": ["hist-ua.t10.f-1710", "hist-ua.t10.t-konstytutsiia"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Між ким укладено Конституцію Пилипа Орлика?",
     "options": [
       {
@@ -1620,7 +1620,7 @@
     "topic": 10,
     "section": "s6",
     "facts": ["hist-ua.t10.f-1710"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Який орган за Конституцією Орлика мав законодавчу владу?",
     "options": [
       {
@@ -1650,7 +1650,7 @@
     "topic": 10,
     "section": "s6",
     "facts": ["hist-ua.t10.f-1710"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Як Конституція 1710 р. розв’язувала питання державних грошей?",
     "options": [
       {
@@ -1680,7 +1680,7 @@
     "topic": 10,
     "section": "s6",
     "facts": ["hist-ua.t10.f-1710"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яку релігію Конституція Орлика визначала державною?",
     "options": [
       {
@@ -1710,7 +1710,7 @@
     "topic": 10,
     "section": "s6",
     "facts": ["hist-ua.t10.f-1710"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Які три положення містила Конституція Пилипа Орлика?",
     "options": [
       {
@@ -1750,7 +1750,7 @@
     "topic": 10,
     "section": "s6",
     "facts": ["hist-ua.t10.f-1711"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "На чию підтримку спирався Орлик у поході на Правобережжя 1711 р.?",
     "options": [
       {
@@ -1780,7 +1780,7 @@
     "topic": 10,
     "section": "s6",
     "facts": ["hist-ua.t10.f-1711"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чому похід Орлика на Правобережжя завершився невдачею?",
     "options": [
       {
@@ -1810,7 +1810,7 @@
     "topic": 10,
     "section": "s6",
     "facts": ["hist-ua.t10.p-orlyk"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чому Орлика називають гетьманом у вигнанні?",
     "options": [
       {
@@ -1840,7 +1840,7 @@
     "topic": 10,
     "section": "s6",
     "facts": ["hist-ua.t10.f-1710", "hist-ua.t10.t-konstytutsiia"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чому Конституція Пилипа Орлика не стала чинним законом для всієї України?",
     "options": [
       {
@@ -1870,7 +1870,7 @@
     "topic": 10,
     "section": "s7",
     "facts": ["hist-ua.t10.f-1709-ukaz", "hist-ua.t10.t-rishytelnyi-ukaz"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яку відповідь отримав Скоропадський на свої «Просительні статті»?",
     "options": [
       {
@@ -1900,7 +1900,7 @@
     "topic": 10,
     "section": "s7",
     "facts": ["hist-ua.t10.t-rezydent"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Для чого до гетьмана Скоропадського приставили міністра-резидента?",
     "options": [
       {
@@ -1930,7 +1930,7 @@
     "topic": 10,
     "section": "s7",
     "facts": ["hist-ua.t10.p-skoropadskyi"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Куди перенесли гетьманську резиденцію після знищення Батурина?",
     "options": [
       {
@@ -1960,7 +1960,7 @@
     "topic": 10,
     "section": "s7",
     "facts": ["hist-ua.t10.t-malorosiia"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що означала назва «Малоросія» в царських документах після 1667 р.?",
     "options": [
       {
@@ -1990,7 +1990,7 @@
     "topic": 10,
     "section": "s7",
     "facts": ["hist-ua.t10.t-zmoskovshchennia"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Як називають політику переведення підвладних народів на російську мову й культуру?",
     "options": [
       {
@@ -2020,7 +2020,7 @@
     "topic": 10,
     "section": "s7",
     "facts": ["hist-ua.t10.f-1720", "hist-ua.t10.t-zmoskovshchennia"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що передбачав указ Петра I 1720 р. про книгодрукування?",
     "options": [
       {
@@ -2050,7 +2050,7 @@
     "topic": 10,
     "section": "s7",
     "facts": ["hist-ua.t10.f-1709-ukaz"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яке економічне обмеження запровадив Петро I щодо Гетьманщини?",
     "options": [
       {
@@ -2080,7 +2080,7 @@
     "topic": 10,
     "section": "s7",
     "facts": ["hist-ua.t10.t-zmoskovshchennia", "hist-ua.t10.f-1720"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Які три заходи Петра I належали до культурно-церковних обмежень?",
     "options": [
       {
@@ -2120,7 +2120,7 @@
     "topic": 10,
     "section": "s7",
     "facts": ["hist-ua.t10.p-skoropadskyi"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чого домігся Скоропадський для Гетьманщини?",
     "options": [
       {
@@ -2155,7 +2155,7 @@
       "hist-ua.t10.t-kolomatski",
       "hist-ua.t10.f-1710"
     ],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Установіть відповідність між документом і гетьманом.",
     "left": [
       "Коломацькі статті",
@@ -2181,7 +2181,7 @@
     "topic": 10,
     "section": "s8",
     "facts": ["hist-ua.t10.f-1722", "hist-ua.t10.t-kolehiia"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "З якою метою Петро I створив 1722 р. Малоросійську колегію?",
     "options": [
       {
@@ -2211,7 +2211,7 @@
     "topic": 10,
     "section": "s8",
     "facts": ["hist-ua.t10.t-kolehiia"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "З кого складалася Перша Малоросійська колегія?",
     "options": [
       {
@@ -2241,7 +2241,7 @@
     "topic": 10,
     "section": "s8",
     "facts": ["hist-ua.t10.t-kolehiia"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Які три повноваження мала Перша Малоросійська колегія?",
     "options": [
       {
@@ -2281,7 +2281,7 @@
     "topic": 10,
     "section": "s8",
     "facts": ["hist-ua.t10.p-polubotok"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто став наказним гетьманом після смерті Скоропадського 1722 р.?",
     "options": [
       {
@@ -2311,7 +2311,7 @@
     "topic": 10,
     "section": "s8",
     "facts": ["hist-ua.t10.t-chelobytni", "hist-ua.t10.p-polubotok"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чого домагалася старшина в Коломацьких чолобитних 1723 р.?",
     "options": [
       {
@@ -2341,7 +2341,7 @@
     "topic": 10,
     "section": "s8",
     "facts": ["hist-ua.t10.p-polubotok"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Як Петро I відповів на чолобитні Полуботка та старшини?",
     "options": [
       {
@@ -2371,7 +2371,7 @@
     "topic": 10,
     "section": "s8",
     "facts": ["hist-ua.t10.p-polubotok"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яка легенда пов’язана з іменем Павла Полуботка?",
     "options": [
       {
@@ -2406,7 +2406,7 @@
       "hist-ua.t10.f-1727",
       "hist-ua.t10.f-1734-pravl"
     ],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Розташуйте події в хронологічній послідовності.",
     "items": [
       "Початок діяльності Правління Гетьманського уряду",
@@ -2425,7 +2425,7 @@
     "topic": 10,
     "section": "s9",
     "facts": ["hist-ua.t10.f-1727"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чому 1727 р. російський уряд скасував Малоросійську колегію?",
     "options": [
       {
@@ -2455,7 +2455,7 @@
     "topic": 10,
     "section": "s9",
     "facts": ["hist-ua.t10.p-apostol", "hist-ua.t10.t-rishytelni-punkty"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що змінили «Рішительні пункти» для Данила Апостола?",
     "options": [
       {
@@ -2485,7 +2485,7 @@
     "topic": 10,
     "section": "s9",
     "facts": ["hist-ua.t10.t-slidstvo"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Для чого провели «Генеральне слідство про маєтності»?",
     "options": [
       {
@@ -2515,7 +2515,7 @@
     "topic": 10,
     "section": "s9",
     "facts": ["hist-ua.t10.p-apostol"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Які три заходи здійснив гетьман Данило Апостол?",
     "options": [
       {
@@ -2555,7 +2555,7 @@
     "topic": 10,
     "section": "s9",
     "facts": ["hist-ua.t10.f-1734"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яку Січ заснували запорожці, повернувшись 1734 р. з Кримського ханства?",
     "options": [
       {
@@ -2585,7 +2585,7 @@
     "topic": 10,
     "section": "s9",
     "facts": ["hist-ua.t10.f-1734"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Навіщо біля Нової Січі збудували Новосіченський ретраншемент?",
     "options": [
       {
@@ -2615,7 +2615,7 @@
     "topic": 10,
     "section": "s9",
     "facts": ["hist-ua.t10.t-pravlinnia", "hist-ua.t10.f-1734-pravl"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто входив до Правління Гетьманського уряду?",
     "options": [
       {
@@ -2645,7 +2645,7 @@
     "topic": 10,
     "section": "s9",
     "facts": ["hist-ua.t10.t-pravlinnia"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Скільки років Гетьманщиною керувало Правління Гетьманського уряду?",
     "options": [
       {
@@ -2680,7 +2680,7 @@
       "hist-ua.t10.p-apostol",
       "hist-ua.t10.p-orlyk"
     ],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Установіть відповідність між гетьманом і фактом його діяльності.",
     "left": ["Іван Скоропадський", "Павло Полуботок", "Данило Апостол", "Пилип Орлик"],
     "right": [
@@ -2706,7 +2706,7 @@
       "hist-ua.t10.p-polubotok",
       "hist-ua.t10.f-1727"
     ],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Розташуйте гетьманів Лівобережжя за часом приходу до влади.",
     "items": ["Павло Полуботок", "Іван Мазепа", "Іван Скоропадський", "Данило Апостол"],
     "answer": [1, 2, 0, 3],
@@ -2720,7 +2720,7 @@
     "topic": 10,
     "section": "s10",
     "facts": ["hist-ua.t10.p-prokopovych"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто обґрунтовував божественне походження царської влади й підтримав реформи Петра I?",
     "options": [
       {
@@ -2750,7 +2750,7 @@
     "topic": 10,
     "section": "s10",
     "facts": ["hist-ua.t10.p-prokopovych"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Кому Феофан Прокопович присвятив трагікомедію «Володимир»?",
     "options": [
       {
@@ -2780,7 +2780,7 @@
     "topic": 10,
     "section": "s10",
     "facts": ["hist-ua.t10.t-litopysy"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чому присвячені козацькі літописи?",
     "options": [
       {
@@ -2815,7 +2815,7 @@
       "hist-ua.t10.m-myhura",
       "hist-ua.t10.p-kondzelevych"
     ],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Установіть відповідність між діячем культури і сферою творчості.",
     "left": ["Самійло Величко", "Іван Мигура", "Йов Кондзелевич", "Іван Величковський"],
     "right": [
@@ -2836,7 +2836,7 @@
     "topic": 10,
     "section": "s10",
     "facts": ["hist-ua.t10.t-litopysy"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Який із творів належить до козацьких літописів?",
     "options": [
       {
@@ -2866,7 +2866,7 @@
     "topic": 10,
     "section": "s10",
     "facts": ["hist-ua.t10.t-kolehium"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Які колегіуми діяли на Лівобережжі й Слобожанщині в першій половині XVIII ст.?",
     "options": [
       {
@@ -2896,7 +2896,7 @@
     "topic": 10,
     "section": "s10",
     "facts": ["hist-ua.t10.t-diaky"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто такі мандрівні дяки?",
     "options": [
       {
@@ -2926,7 +2926,7 @@
     "topic": 10,
     "section": "s11",
     "facts": ["hist-ua.t10.t-baroko"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яка риса притаманна козацькому бароко?",
     "options": [
       {
@@ -2956,7 +2956,7 @@
     "topic": 10,
     "section": "s11",
     "facts": ["hist-ua.t10.m-vydubychi"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яку пам’ятку зображено?",
     "options": [
       {
@@ -2987,7 +2987,7 @@
     "topic": 10,
     "section": "s11",
     "facts": ["hist-ua.t10.m-sorochyntsi"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "У якому населеному пункті стоїть зображена церква?",
     "options": [
       {
@@ -3018,7 +3018,7 @@
     "topic": 10,
     "section": "s11",
     "facts": ["hist-ua.t10.m-zhovkva"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чим особлива зображена споруда в Жовкві?",
     "options": [
       {
@@ -3049,7 +3049,7 @@
     "topic": 10,
     "section": "s11",
     "facts": ["hist-ua.t10.m-voznesinnia", "hist-ua.t10.p-kondzelevych"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто автор ікони «Вознесіння Богородиці» з іконостаса Манявського скиту?",
     "options": [
       {
@@ -3084,7 +3084,7 @@
       "hist-ua.t10.m-zhovkva",
       "hist-ua.t10.m-voznesinnia"
     ],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Установіть відповідність між пам’яткою та місцем, з яким вона пов’язана.",
     "left": [
       "Георгіївська церква",
@@ -3115,7 +3115,7 @@
       "hist-ua.t10.m-sorochyntsi",
       "hist-ua.t10.m-myhura"
     ],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Які три пам’ятки належать до стилю бароко?",
     "options": [
       {
@@ -3155,7 +3155,7 @@
     "topic": 10,
     "section": "s11",
     "facts": ["hist-ua.t10.f-1701", "hist-ua.t10.f-1732", "hist-ua.t10.m-myhura"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Розташуйте явища культури в хронологічній послідовності.",
     "items": [
       "Створення гравюри Мигури про Мазепу",
@@ -3173,7 +3173,7 @@
     "type": "mapPick",
     "topic": 10,
     "section": "s12",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть на картосхемі Лівобережну Гетьманщину.",
     "layer": "t10-states",
     "answer": "left",
@@ -3186,7 +3186,7 @@
     "type": "mapPick",
     "topic": 10,
     "section": "s12",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть землі, на яких розгорнулося повстання Семена Палія.",
     "layer": "t10-states",
     "answer": "right",
@@ -3199,7 +3199,7 @@
     "type": "mapPick",
     "topic": 10,
     "section": "s12",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть на картосхемі Слобожанщину.",
     "layer": "t10-states",
     "answer": "slob",
@@ -3212,7 +3212,7 @@
     "type": "mapPick",
     "topic": 10,
     "section": "s12",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть державу, на землях якої оселилися запорожці після 1709 р.",
     "layer": "t10-states",
     "answer": "krym",
@@ -3225,7 +3225,7 @@
     "type": "mapPick",
     "topic": 10,
     "section": "s12",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть гетьманську столицю, знищену 1708 р.",
     "layer": "t10-places",
     "answer": "baturyn",
@@ -3238,7 +3238,7 @@
     "type": "mapPick",
     "topic": 10,
     "section": "s12",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть місце битви 27 червня 1709 р.",
     "layer": "t10-places",
     "answer": "poltava",
@@ -3251,7 +3251,7 @@
     "type": "mapPick",
     "topic": 10,
     "section": "s12",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть Січ, яку московське військо зруйнувало 1709 р.",
     "layer": "t10-places",
     "answer": "sich",
@@ -3264,7 +3264,7 @@
     "type": "mapPick",
     "topic": 10,
     "section": "s12",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть місто, де обрали гетьманом Пилипа Орлика.",
     "layer": "t10-places",
     "answer": "bendery",
@@ -3277,7 +3277,7 @@
     "type": "mapPick",
     "topic": 10,
     "section": "s12",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть нову резиденцію гетьманів після 1708 р.",
     "layer": "t10-places",
     "answer": "hlukhiv",
@@ -3291,7 +3291,7 @@
     "topic": 10,
     "section": "s12",
     "facts": ["hist-ua.t10.m-zhovkva"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть місто, де збереглася оборонна синагога кінця XVII ст.",
     "layer": "t10-monuments",
     "answer": "zhovkva",
@@ -3305,7 +3305,7 @@
     "topic": 10,
     "section": "s12",
     "facts": ["hist-ua.t10.m-sorochyntsi"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть село з Преображенською церквою, збудованою за Данила Апостола.",
     "layer": "t10-monuments",
     "answer": "sorochyntsi",
@@ -3319,7 +3319,7 @@
     "topic": 10,
     "section": "s12",
     "facts": ["hist-ua.t10.f-1708"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що позначено стрілкою на картосхемі?",
     "options": [
       {
@@ -3353,7 +3353,7 @@
     "topic": 10,
     "section": "s12",
     "facts": ["hist-ua.t10.f-1709"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яку подію 1709 р. ілюструє стрілка?",
     "options": [
       {
@@ -3387,7 +3387,7 @@
     "topic": 10,
     "section": "s12",
     "facts": ["hist-ua.t10.f-1704"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Коли Мазепа приєднав до своїх володінь позначену територію?",
     "options": [
       {
@@ -3421,7 +3421,7 @@
     "topic": 10,
     "section": "s11",
     "facts": ["hist-ua.t10.m-voznesinnia"],
-    "status": "draft",
+    "status": "verified",
     "image": "t10-voznesinnia",
     "prompt": "Яку пам’ятку зображено?",
     "options": [

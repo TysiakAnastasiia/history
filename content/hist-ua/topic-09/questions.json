@@ -5,7 +5,7 @@
     "topic": 9,
     "section": "s1",
     "facts": ["hist-ua.t09.f-1657", "hist-ua.t09.p-vyhovsky"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чому 1657 р. булаву отримав Іван Виговський, а не син Богдана Хмельницького Юрій?",
     "options": [
       {
@@ -35,7 +35,7 @@
     "topic": 9,
     "section": "s1",
     "facts": ["hist-ua.t09.p-vyhovsky"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яку посаду обіймав Іван Виговський за життя Богдана Хмельницького?",
     "options": [
       {
@@ -65,7 +65,7 @@
     "topic": 9,
     "section": "s1",
     "facts": ["hist-ua.t09.p-vyhovsky"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "За яких обставин Іван Виговський потрапив на службу до Богдана Хмельницького?",
     "options": [
       {
@@ -95,7 +95,7 @@
     "topic": 9,
     "section": "s1",
     "facts": ["hist-ua.t09.f-1658-pushkar"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто 1658 р. очолив повстання проти гетьмана Виговського?",
     "options": [
       {
@@ -125,7 +125,7 @@
     "topic": 9,
     "section": "s1",
     "facts": ["hist-ua.t09.f-1658-pushkar"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто допоміг Виговському придушити повстання 1658 р.?",
     "options": [
       {
@@ -155,7 +155,7 @@
     "topic": 9,
     "section": "s1",
     "facts": ["hist-ua.t09.p-vyhovsky"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Якою була зовнішня політика Виговського на початку гетьманування?",
     "options": [
       {
@@ -185,7 +185,7 @@
     "topic": 9,
     "section": "s1",
     "facts": ["hist-ua.t09.p-vyhovsky"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "На кого спирався Виговський у внутрішній політиці?",
     "options": [
       {
@@ -215,7 +215,7 @@
     "topic": 9,
     "section": "s2",
     "facts": ["hist-ua.t09.f-1658"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яку угоду уклав Іван Виговський 1658 р.?",
     "options": [
       {
@@ -245,7 +245,7 @@
     "topic": 9,
     "section": "s2",
     "facts": ["hist-ua.t09.f-1658", "hist-ua.t09.t-vkr"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Ким мала стати Гетьманщина за Гадяцьким договором?",
     "options": [
       {
@@ -275,7 +275,7 @@
     "topic": 9,
     "section": "s2",
     "facts": ["hist-ua.t09.p-nemyrych"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто був автором ідеї Великого князівства Руського?",
     "options": [
       {
@@ -305,7 +305,7 @@
     "topic": 9,
     "section": "s2",
     "facts": ["hist-ua.t09.p-nemyrych"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яке віросповідання мав Юрій Немирич?",
     "options": [
       {
@@ -335,7 +335,7 @@
     "topic": 9,
     "section": "s2",
     "facts": ["hist-ua.t09.f-1658"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що Гадяцький договір передбачав щодо церкви?",
     "options": [
       {
@@ -365,7 +365,7 @@
     "topic": 9,
     "section": "s2",
     "facts": ["hist-ua.t09.f-1658"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яка умова Гадяцького договору обурила селян і міщан?",
     "options": [
       {
@@ -395,7 +395,7 @@
     "topic": 9,
     "section": "s2",
     "facts": ["hist-ua.t09.f-1658"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що здобувала освіта за Гадяцьким договором?",
     "options": [
       {
@@ -425,7 +425,7 @@
     "topic": 9,
     "section": "s2",
     "facts": ["hist-ua.t09.f-1658"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Від чого гетьман відмовлявся за Гадяцьким договором?",
     "options": [
       {
@@ -455,7 +455,7 @@
     "topic": 9,
     "section": "s2",
     "facts": ["hist-ua.t09.f-1658"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Укажіть три умови Гадяцького договору 1658 р.",
     "options": [
       {
@@ -495,7 +495,7 @@
     "topic": 9,
     "section": "s3",
     "facts": ["hist-ua.t09.f-1659"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яка битва відбулася 1659 р.?",
     "options": [
       {
@@ -525,7 +525,7 @@
     "topic": 9,
     "section": "s3",
     "facts": ["hist-ua.t09.f-1659"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто переміг у Конотопській битві?",
     "options": [
       {
@@ -555,7 +555,7 @@
     "topic": 9,
     "section": "s3",
     "facts": ["hist-ua.t09.f-1659", "hist-ua.t09.f-1658"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що безпосередньо спричинило московсько-українську війну 1658–1659 рр.?",
     "options": [
       {
@@ -585,7 +585,7 @@
     "topic": 9,
     "section": "s3",
     "facts": ["hist-ua.t09.f-1659"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чому перемога під Конотопом не врятувала Виговського?",
     "options": [
       {
@@ -615,7 +615,7 @@
     "topic": 9,
     "section": "s3",
     "facts": ["hist-ua.t09.p-vyhovsky"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чим завершилося гетьманування Івана Виговського?",
     "options": [
       {
@@ -645,7 +645,7 @@
     "topic": 9,
     "section": "s3",
     "facts": ["hist-ua.t09.f-1657", "hist-ua.t09.f-1658", "hist-ua.t09.f-1659"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Розташуйте події гетьманування Виговського в хронологічній послідовності.",
     "items": [
       "Укладення Гадяцького договору",
@@ -664,7 +664,7 @@
     "topic": 9,
     "section": "s4",
     "facts": ["hist-ua.t09.p-yurii"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто став гетьманом після Івана Виговського?",
     "options": [
       {
@@ -694,7 +694,7 @@
     "topic": 9,
     "section": "s4",
     "facts": ["hist-ua.t09.f-1659-stati"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що таке Переяславські статті 1659 р.?",
     "options": [
       {
@@ -724,7 +724,7 @@
     "topic": 9,
     "section": "s4",
     "facts": ["hist-ua.t09.f-1659-stati"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яке обмеження запроваджували Переяславські статті 1659 р.?",
     "options": [
       {
@@ -754,7 +754,7 @@
     "topic": 9,
     "section": "s4",
     "facts": ["hist-ua.t09.f-1660"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чим завершилася Чуднівська кампанія 1660 р.?",
     "options": [
       {
@@ -784,7 +784,7 @@
     "topic": 9,
     "section": "s4",
     "facts": ["hist-ua.t09.f-1660"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чим Слободищенська угода 1660 р. відрізнялася від Гадяцького договору?",
     "options": [
       {
@@ -814,7 +814,7 @@
     "topic": 9,
     "section": "s4",
     "facts": ["hist-ua.t09.f-1660"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто на Лівобережжі виступив проти Слободищенської угоди?",
     "options": [
       {
@@ -844,7 +844,7 @@
     "topic": 9,
     "section": "s4",
     "facts": ["hist-ua.t09.p-yurii"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Як закінчилося перше гетьманування Юрія Хмельницького?",
     "options": [
       {
@@ -874,7 +874,7 @@
     "topic": 9,
     "section": "s4",
     "facts": ["hist-ua.t09.f-1658", "hist-ua.t09.f-1659-stati", "hist-ua.t09.f-1660"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Установіть відповідність між угодою та її змістом.",
     "left": [
       "Гадяцький договір (1658)",
@@ -900,7 +900,7 @@
     "topic": 9,
     "section": "s5",
     "facts": ["hist-ua.t09.t-ruina"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Як називають період 60–80-х рр. XVII ст. в історії України?",
     "options": [
       {
@@ -930,7 +930,7 @@
     "topic": 9,
     "section": "s5",
     "facts": ["hist-ua.t09.t-ruina"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що було внутрішньою причиною Руїни?",
     "options": [
       {
@@ -960,7 +960,7 @@
     "topic": 9,
     "section": "s5",
     "facts": ["hist-ua.t09.t-ruina"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Укажіть три причини Руїни.",
     "options": [
       {
@@ -1000,7 +1000,7 @@
     "topic": 9,
     "section": "s5",
     "facts": ["hist-ua.t09.p-teteria"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Гетьманом якої частини України був Павло Тетеря?",
     "options": [
       {
@@ -1030,7 +1030,7 @@
     "topic": 9,
     "section": "s5",
     "facts": ["hist-ua.t09.p-teteria"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Кого кримський хан назвав «королівським гетьманом, а не козацьким»?",
     "options": [
       {
@@ -1065,7 +1065,7 @@
       "hist-ua.t09.p-briukhovetsky",
       "hist-ua.t09.p-mnohohrishny"
     ],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Установіть відповідність між гетьманом і роками його правління.",
     "left": ["Павло Тетеря", "Іван Брюховецький", "Дем’ян Многогрішний", "Іван Самойлович"],
     "right": ["1672–1687", "1663–1668", "1663–1665", "1669–1672", "1657–1659"],
@@ -1080,7 +1080,7 @@
     "topic": 9,
     "section": "s5",
     "facts": ["hist-ua.t09.p-teteria", "hist-ua.t09.p-briukhovetsky"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Які гетьмани правили одночасно на різних берегах Дніпра?",
     "options": [
       {
@@ -1110,7 +1110,7 @@
     "topic": 9,
     "section": "s6",
     "facts": ["hist-ua.t09.t-chorna-rada", "hist-ua.t09.f-1663"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чому раду 1663 р. назвали «чорною»?",
     "options": [
       {
@@ -1140,7 +1140,7 @@
     "topic": 9,
     "section": "s6",
     "facts": ["hist-ua.t09.f-1663"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Кого обрали гетьманом на «чорній раді» 1663 р.?",
     "options": [
       {
@@ -1170,7 +1170,7 @@
     "topic": 9,
     "section": "s6",
     "facts": ["hist-ua.t09.p-briukhovetsky"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що Іван Брюховецький зробив першим з українських гетьманів?",
     "options": [
       {
@@ -1200,7 +1200,7 @@
     "topic": 9,
     "section": "s6",
     "facts": ["hist-ua.t09.f-1665"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що передбачали Московські статті 1665 р.?",
     "options": [
       {
@@ -1230,7 +1230,7 @@
     "topic": 9,
     "section": "s6",
     "facts": ["hist-ua.t09.f-1667"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Між ким було укладено Андрусівське перемир’я?",
     "options": [
       {
@@ -1260,7 +1260,7 @@
     "topic": 9,
     "section": "s6",
     "facts": ["hist-ua.t09.f-1667"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Коли укладено Андрусівське перемир’я?",
     "options": [
       {
@@ -1290,7 +1290,7 @@
     "topic": 9,
     "section": "s6",
     "facts": ["hist-ua.t09.f-1667"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто мав контролювати Запорозьку Січ за Андрусівським перемир’ям?",
     "options": [
       {
@@ -1320,7 +1320,7 @@
     "topic": 9,
     "section": "s6",
     "facts": ["hist-ua.t09.f-1667"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яку долю Києва визначило Андрусівське перемир’я?",
     "options": [
       {
@@ -1350,7 +1350,7 @@
     "topic": 9,
     "section": "s6",
     "facts": ["hist-ua.t09.p-briukhovetsky"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чому 1668 р. козаки вбили Брюховецького?",
     "options": [
       {
@@ -1380,7 +1380,7 @@
     "topic": 9,
     "section": "s6",
     "facts": ["hist-ua.t09.f-1667"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Укажіть три умови Андрусівського перемир’я.",
     "options": [
       {
@@ -1420,7 +1420,7 @@
     "topic": 9,
     "section": "s7",
     "facts": ["hist-ua.t09.p-doroshenko", "hist-ua.t09.f-1668"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто 1668 р. об’єднав Право- і Лівобережжя?",
     "options": [
       {
@@ -1450,7 +1450,7 @@
     "topic": 9,
     "section": "s7",
     "facts": ["hist-ua.t09.f-1669"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Протекторат якої держави визнала Гетьманщина за Корсунською угодою 1669 р.?",
     "options": [
       {
@@ -1480,7 +1480,7 @@
     "topic": 9,
     "section": "s7",
     "facts": ["hist-ua.t09.f-1669"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яка умова Корсунської угоди 1669 р. була вигідною для Гетьманщини?",
     "options": [
       {
@@ -1510,7 +1510,7 @@
     "topic": 9,
     "section": "s7",
     "facts": ["hist-ua.t09.p-doroshenko"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Укажіть три заходи внутрішньої політики Петра Дорошенка.",
     "options": [
       {
@@ -1550,7 +1550,7 @@
     "topic": 9,
     "section": "s7",
     "facts": ["hist-ua.t09.t-serdiuky"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Навіщо Дорошенко створив корпус сердюків?",
     "options": [
       {
@@ -1580,7 +1580,7 @@
     "topic": 9,
     "section": "s7",
     "facts": ["hist-ua.t09.f-1672"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що передала Польща Туреччині за Бучацьким миром 1672 р.?",
     "options": [
       {
@@ -1610,7 +1610,7 @@
     "topic": 9,
     "section": "s7",
     "facts": ["hist-ua.t09.p-doroshenko"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чому правобережне населення відвернулося від Дорошенка?",
     "options": [
       {
@@ -1640,7 +1640,7 @@
     "topic": 9,
     "section": "s7",
     "facts": ["hist-ua.t09.p-doroshenko"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Як склалася доля Дорошенка після зречення?",
     "options": [
       {
@@ -1670,7 +1670,7 @@
     "topic": 9,
     "section": "s7",
     "facts": ["hist-ua.t09.p-doroshenko"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Кому належить думка: «…не тільки з християнами, але й з бусурманськими народами намагався поводитися прихильно та гідно, щоб Україну бачити в бажаному мирі…»?",
     "options": [
       {
@@ -1705,7 +1705,7 @@
       "hist-ua.t09.f-1669",
       "hist-ua.t09.f-1672"
     ],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Розташуйте події гетьманування Дорошенка в хронологічній послідовності.",
     "items": [
       "Обрання гетьманом Правобережжя",
@@ -1724,7 +1724,7 @@
     "topic": 9,
     "section": "s8",
     "facts": ["hist-ua.t09.p-mnohohrishny"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "За яких обставин Многогрішний став гетьманом?",
     "options": [
       {
@@ -1754,7 +1754,7 @@
     "topic": 9,
     "section": "s8",
     "facts": ["hist-ua.t09.f-1669-hlukhiv"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яка умова Глухівських статей 1669 р. була поступкою Гетьманщині?",
     "options": [
       {
@@ -1784,7 +1784,7 @@
     "topic": 9,
     "section": "s8",
     "facts": ["hist-ua.t09.p-mnohohrishny"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яке місто стало резиденцією лівобережного гетьмана за Многогрішного?",
     "options": [
       {
@@ -1814,7 +1814,7 @@
     "topic": 9,
     "section": "s8",
     "facts": ["hist-ua.t09.p-mnohohrishny"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чого домігся Многогрішний щодо Києва?",
     "options": [
       {
@@ -1844,7 +1844,7 @@
     "topic": 9,
     "section": "s8",
     "facts": ["hist-ua.t09.p-mnohohrishny"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чим завершилося гетьманування Многогрішного?",
     "options": [
       {
@@ -1879,7 +1879,7 @@
       "hist-ua.t09.f-1669-hlukhiv",
       "hist-ua.t09.f-1672-konotop"
     ],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Установіть відповідність між статтями та гетьманом, який їх підписав.",
     "left": [
       "Переяславські (1659)",
@@ -1910,7 +1910,7 @@
       "hist-ua.t09.f-1669-hlukhiv",
       "hist-ua.t09.f-1672-konotop"
     ],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Розташуйте українсько-московські статті за часом підписання.",
     "items": [
       "Переяславські статті Юрія Хмельницького",
@@ -1929,7 +1929,7 @@
     "topic": 9,
     "section": "s9",
     "facts": ["hist-ua.t09.f-1672-konotop"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Як Конотопські статті 1672 р. обмежили гетьмана?",
     "options": [
       {
@@ -1959,7 +1959,7 @@
     "topic": 9,
     "section": "s9",
     "facts": ["hist-ua.t09.f-1674"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Який титул здобув Самойлович 1674 р.?",
     "options": [
       {
@@ -1989,7 +1989,7 @@
     "topic": 9,
     "section": "s9",
     "facts": ["hist-ua.t09.t-velykyi-zghin"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що таке «Великий згін»?",
     "options": [
       {
@@ -2019,7 +2019,7 @@
     "topic": 9,
     "section": "s9",
     "facts": ["hist-ua.t09.t-velykyi-zghin"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Який гетьман організував «Великий згін»?",
     "options": [
       {
@@ -2049,7 +2049,7 @@
     "topic": 9,
     "section": "s9",
     "facts": ["hist-ua.t09.f-1686"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Коли укладено «Вічний мир» між Московським царством і Річчю Посполитою?",
     "options": [
       {
@@ -2079,7 +2079,7 @@
     "topic": 9,
     "section": "s9",
     "facts": ["hist-ua.t09.f-1686"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що змінилося для Запорожжя за «Вічним миром»?",
     "options": [
       {
@@ -2109,7 +2109,7 @@
     "topic": 9,
     "section": "s9",
     "facts": ["hist-ua.t09.f-1686"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Як Москва залишила за собою Київ 1686 р.?",
     "options": [
       {
@@ -2139,7 +2139,7 @@
     "topic": 9,
     "section": "s9",
     "facts": ["hist-ua.t09.f-1686-mytr"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що сталося з Київською митрополією 1686 р.?",
     "options": [
       {
@@ -2169,7 +2169,7 @@
     "topic": 9,
     "section": "s9",
     "facts": ["hist-ua.t09.f-1686-mytr"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Який митрополит присягнув московському патріархові?",
     "options": [
       {
@@ -2199,7 +2199,7 @@
     "topic": 9,
     "section": "s9",
     "facts": ["hist-ua.t09.f-1687"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чому провалився Кримський похід 1687 р.?",
     "options": [
       {
@@ -2229,7 +2229,7 @@
     "topic": 9,
     "section": "s9",
     "facts": ["hist-ua.t09.p-samoilovych"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Як закінчилося гетьманування Івана Самойловича?",
     "options": [
       {
@@ -2259,7 +2259,7 @@
     "topic": 9,
     "section": "s9",
     "facts": ["hist-ua.t09.f-1686"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Укажіть три положення «Вічного миру» 1686 р.",
     "options": [
       {
@@ -2304,7 +2304,7 @@
       "hist-ua.t09.f-1681",
       "hist-ua.t09.f-1686"
     ],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Розташуйте міжнародні угоди щодо України в хронологічній послідовності.",
     "items": ["Корсунська угода", "Андрусівське перемир’я", "Бахчисарайський мир", "«Вічний мир»"],
     "answer": [1, 0, 2, 3],
@@ -2323,7 +2323,7 @@
       "hist-ua.t09.f-1681",
       "hist-ua.t09.f-1686"
     ],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Установіть відповідність між угодою та її наслідком.",
     "left": [
       "Андрусівське перемир’я (1667)",
@@ -2349,7 +2349,7 @@
     "topic": 9,
     "section": "s10",
     "facts": ["hist-ua.t09.t-chyhyrynski"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що таке Чигиринські походи?",
     "options": [
       {
@@ -2379,7 +2379,7 @@
     "topic": 9,
     "section": "s10",
     "facts": ["hist-ua.t09.f-1677", "hist-ua.t09.p-yurii"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Кого турки поставили гетьманом перед Чигиринськими походами?",
     "options": [
       {
@@ -2409,7 +2409,7 @@
     "topic": 9,
     "section": "s10",
     "facts": ["hist-ua.t09.f-1677"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чим закінчилася облога Чигирина 1677 р.?",
     "options": [
       {
@@ -2439,7 +2439,7 @@
     "topic": 9,
     "section": "s10",
     "facts": ["hist-ua.t09.f-1678"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що сталося з Чигирином 1678 р.?",
     "options": [
       {
@@ -2469,7 +2469,7 @@
     "topic": 9,
     "section": "s10",
     "facts": ["hist-ua.t09.f-1681"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Які держави уклали Бахчисарайський мир 1681 р.?",
     "options": [
       {
@@ -2499,7 +2499,7 @@
     "topic": 9,
     "section": "s10",
     "facts": ["hist-ua.t09.f-1681"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що отримала Туреччина за Бахчисарайським миром?",
     "options": [
       {
@@ -2529,7 +2529,7 @@
     "topic": 9,
     "section": "s10",
     "facts": ["hist-ua.t09.p-yurii"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що сталося з Юрієм Хмельницьким після Бахчисарайського миру?",
     "options": [
       {
@@ -2559,7 +2559,7 @@
     "topic": 9,
     "section": "s10",
     "facts": ["hist-ua.t09.t-ruina"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яким був наслідок Руїни для Правобережжя?",
     "options": [
       {
@@ -2594,7 +2594,7 @@
       "hist-ua.t09.f-1681",
       "hist-ua.t09.f-1687"
     ],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Розташуйте події в хронологічній послідовності.",
     "items": [
       "Зруйнування Чигирина",
@@ -2613,7 +2613,7 @@
     "topic": 9,
     "section": "s10",
     "facts": ["hist-ua.t09.f-1681"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Укажіть три положення Бахчисарайського миру 1681 р.",
     "options": [
       {
@@ -2653,7 +2653,7 @@
     "topic": 9,
     "section": "s11",
     "facts": ["hist-ua.t09.t-slobozhanshchyna"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Кому підпорядковувалася Слобожанщина?",
     "options": [
       {
@@ -2683,7 +2683,7 @@
     "topic": 9,
     "section": "s11",
     "facts": ["hist-ua.t09.t-sloboda"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Звідки походить назва «Слобожанщина»?",
     "options": [
       {
@@ -2713,7 +2713,7 @@
     "topic": 9,
     "section": "s11",
     "facts": ["hist-ua.t09.t-slobozhanshchyna"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Скільки козацьких полків було на Слобожанщині?",
     "options": [
       {
@@ -2743,7 +2743,7 @@
     "topic": 9,
     "section": "s11",
     "facts": ["hist-ua.t09.t-slobozhanshchyna"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Укажіть три міста — центри слобідських полків.",
     "options": [
       {
@@ -2783,7 +2783,7 @@
     "topic": 9,
     "section": "s11",
     "facts": ["hist-ua.t09.t-slobozhanshchyna"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чим управління Слобожанщиною відрізнялося від Гетьманщини?",
     "options": [
       {
@@ -2813,7 +2813,7 @@
     "topic": 9,
     "section": "s11",
     "facts": ["hist-ua.t09.f-1654"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто переважно заселяв Слобожанщину в середині XVII ст.?",
     "options": [
       {
@@ -2843,7 +2843,7 @@
     "topic": 9,
     "section": "s11",
     "facts": ["hist-ua.t09.t-chortomlyk"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яка Січ існувала у 1652–1709 рр.?",
     "options": [
       {
@@ -2873,7 +2873,7 @@
     "topic": 9,
     "section": "s11",
     "facts": ["hist-ua.t09.t-chortomlyk"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Навіщо Москва підтримувала опозицію запорожців до гетьманів?",
     "options": [
       {
@@ -2903,7 +2903,7 @@
     "topic": 9,
     "section": "s11",
     "facts": ["hist-ua.t09.p-sirko"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Ким був Іван Сірко?",
     "options": [
       {
@@ -2933,7 +2933,7 @@
     "topic": 9,
     "section": "s11",
     "facts": ["hist-ua.t09.p-sirko"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чому Івана Сірка 1672 р. заслали до Сибіру?",
     "options": [
       {
@@ -2968,7 +2968,7 @@
       "hist-ua.t09.p-samoilovych",
       "hist-ua.t09.p-doroshenko"
     ],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Установіть відповідність між діячем та його характеристикою.",
     "left": ["Іван Сірко", "Юрій Немирич", "Петро Дорошенко", "Іван Самойлович"],
     "right": [
@@ -2989,7 +2989,7 @@
     "topic": 9,
     "section": "s12",
     "facts": ["hist-ua.t09.m-troitsky"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "У якому місті розташований Троїцький собор Троїцько-Іллінського монастиря?",
     "options": [
       {
@@ -3019,7 +3019,7 @@
     "topic": 9,
     "section": "s12",
     "facts": ["hist-ua.t09.m-pokrovsky"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яка пам’ятка українського бароко 1689 р. збереглася на Слобожанщині?",
     "options": [
       {
@@ -3049,7 +3049,7 @@
     "topic": 9,
     "section": "s12",
     "facts": ["hist-ua.t09.m-hondius"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чим унікальна гравюра В. Гондіуса?",
     "options": [
       {
@@ -3079,7 +3079,7 @@
     "topic": 9,
     "section": "s12",
     "facts": ["hist-ua.t09.m-pokrova"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Чий портрет є на козацькій іконі Покрови Богородиці першої половини XVIII ст.?",
     "options": [
       {
@@ -3109,7 +3109,7 @@
     "topic": 9,
     "section": "s12",
     "facts": ["hist-ua.t09.m-sofia-bell"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "У якому стилі зведено дзвіницю Софійського собору в Києві?",
     "options": [
       {
@@ -3144,7 +3144,7 @@
       "hist-ua.t09.m-pokrovsky",
       "hist-ua.t09.m-hondius"
     ],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Установіть відповідність між пам’яткою та ознакою.",
     "left": [
       "Дзвіниця Софійського собору",
@@ -3170,7 +3170,7 @@
     "topic": 9,
     "section": "s12",
     "facts": ["hist-ua.t09.m-troitsky"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яку пам’ятку зображено?",
     "options": [
       {
@@ -3201,7 +3201,7 @@
     "topic": 9,
     "section": "s12",
     "facts": ["hist-ua.t09.m-pokrovsky"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "У якому місті стоїть зображений собор?",
     "options": [
       {
@@ -3232,7 +3232,7 @@
     "topic": 9,
     "section": "s12",
     "facts": ["hist-ua.t09.m-sofia-bell"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що зображено на світлині?",
     "options": [
       {
@@ -3263,7 +3263,7 @@
     "topic": 9,
     "section": "s12",
     "facts": ["hist-ua.t09.m-pokrova"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Який сюжет зображено на іконі?",
     "options": [
       {
@@ -3294,7 +3294,7 @@
     "topic": 9,
     "section": "s12",
     "facts": ["hist-ua.t09.m-hondius"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Хто автор зображеної гравюри?",
     "options": [
       {
@@ -3325,7 +3325,7 @@
     "topic": 9,
     "section": "s7",
     "facts": ["hist-ua.t09.p-doroshenko"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Що пов’язано з діяльністю зображеного гетьмана — Петра Дорошенка?",
     "options": [
       {
@@ -3355,7 +3355,7 @@
     "type": "mapPick",
     "topic": 9,
     "section": "s13",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть на картосхемі Велике князівство Руське за Гадяцьким договором.",
     "layer": "t09-hadiach",
     "answer": "vkr",
@@ -3368,7 +3368,7 @@
     "type": "mapPick",
     "topic": 9,
     "section": "s13",
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть Велике князівство Литовське — члена федерації за Гадяцьким договором.",
     "layer": "t09-hadiach",
     "answer": "vkl",
@@ -3382,7 +3382,7 @@
     "topic": 9,
     "section": "s13",
     "facts": ["hist-ua.t09.f-1667"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть землі, що за Андрусівським перемир’ям відійшли Речі Посполитій.",
     "layer": "t09-podil",
     "answer": "pravo",
@@ -3396,7 +3396,7 @@
     "topic": 9,
     "section": "s13",
     "facts": ["hist-ua.t09.f-1667"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть Гетьманщину, що 1667 р. залишилася за Московською державою.",
     "layer": "t09-podil",
     "answer": "livo",
@@ -3410,7 +3410,7 @@
     "topic": 9,
     "section": "s13",
     "facts": ["hist-ua.t09.t-slobozhanshchyna"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть край п’яти козацьких полків, яким керував білгородський воєвода.",
     "layer": "t09-podil",
     "answer": "slobozh",
@@ -3424,7 +3424,7 @@
     "topic": 9,
     "section": "s13",
     "facts": ["hist-ua.t09.t-chortomlyk"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть територію, яку 1667 р. поставили під спільний контроль двох держав.",
     "layer": "t09-podil",
     "answer": "zaporizhzhia",
@@ -3438,7 +3438,7 @@
     "topic": 9,
     "section": "s13",
     "facts": ["hist-ua.t09.f-1672"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть воєводство, яке Польща віддала Туреччині за Бучацьким миром.",
     "layer": "t09-pravoberezhzhia",
     "answer": "podillia",
@@ -3452,7 +3452,7 @@
     "topic": 9,
     "section": "s13",
     "facts": ["hist-ua.t09.f-1672"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть землі, що лишилися під владою Дорошенка за Бучацьким миром.",
     "layer": "t09-pravoberezhzhia",
     "answer": "dorosh",
@@ -3466,7 +3466,7 @@
     "topic": 9,
     "section": "s13",
     "facts": ["hist-ua.t09.f-1659"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть місце перемоги Виговського над московською армією 1659 р.",
     "layer": "t09-places",
     "answer": "konotop",
@@ -3480,7 +3480,7 @@
     "topic": 9,
     "section": "s13",
     "facts": ["hist-ua.t09.f-1669"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть місто, де козацька рада ухвалила союз із Туреччиною 1669 р.",
     "layer": "t09-places",
     "answer": "korsun",
@@ -3494,7 +3494,7 @@
     "topic": 9,
     "section": "s13",
     "facts": ["hist-ua.t09.f-1678"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Покажіть гетьманську столицю, зруйновану 1678 р.",
     "layer": "t09-places",
     "answer": "chyhyryn",
@@ -3508,7 +3508,7 @@
     "topic": 9,
     "section": "s13",
     "facts": ["hist-ua.t09.f-1668"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Який похід позначено на картосхемі?",
     "options": [
       {
@@ -3542,7 +3542,7 @@
     "topic": 9,
     "section": "s13",
     "facts": ["hist-ua.t09.t-chyhyrynski"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Які події позначено стрілкою на картосхемі?",
     "options": [
       {
@@ -3576,7 +3576,7 @@
     "topic": 9,
     "section": "s13",
     "facts": ["hist-ua.t09.f-1658"],
-    "status": "draft",
+    "status": "verified",
     "prompt": "Яку державу позначено на картосхемі?",
     "options": [
       {
